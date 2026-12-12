@@ -153,6 +153,13 @@ Health accounts · 5 min read Published November 16, 2026
 HSA or FSA? Start with eligibility, then compare tax benefits, rollover rules, access to money and the medical bills you actually expect.
 [Read the full guide →](https://paulonmoney.com/articles/hsa-vs-fsa/)
 
+Stock analysis · 8 min read Published December 12, 2026
+
+#### [Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/)
+
+Why is Nvidia stock dropping? See what NVDA needs to earn to justify $127.53, compare five price scenarios and check the extra week in Nvidia’s outlook.
+[Read the full guide →](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/)
+
 Educational information only, not financial, tax, legal, or medical advice.
 
 © 2026 Paul On Money · [About](https://paulonmoney.com/about/)
@@ -1129,6 +1136,218 @@ Evidence checked 2026-11-16
 [HealthCare.gov: Premium glossary](https://www.healthcare.gov/glossary/premium/) Checked 2026-11-16
 
 Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
+
+Educational information only, not financial, tax, legal, or medical advice.
+
+© 2026 Paul On Money
+
+Google Analytics uses its standard pseudonymous browser identifier to measure page views and broad article, video, and tool actions. Calculator entries, results, entered text, and health or financial details are not sent.
+
+---
+
+## Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash | Paul On Money
+
+Canonical URL: https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/
+
+Description: Why is Nvidia stock dropping? See what NVDA needs to earn to justify $127.53, compare five price scenarios and check the extra week in Nvidia’s outlook.
+
+[Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
+Published 2026-12-12
+
+Paul On Money · stock analysis
+
+### Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash
+
+Why is Nvidia stock dropping? See what NVDA needs to earn to justify $127.53, compare five price scenarios and check the extra week in Nvidia’s outlook.
+
+Image: Dave looks worried as Lisa compares their two stock purchase receipts at a diner.
+
+Dave and Lisa bought the same 100 shares at different prices. What would it take for each to break even?
+
+#### Watch the video
+
+▶
+
+Uploaded December 12, 2026 · Runtime 13:46. Select play to load the YouTube player. You can also [open the video directly on YouTube](https://www.youtube.com/watch?v=QPTjA_Ud67w).
+
+Plain answer
+
+I wouldn’t call a bottom yet. Nvidia’s customers face financing risks, and the company faces uncertainty over export controls. The stock looks cheap at 8× earnings only if you use a forecast for the year ending January 2028. Here’s what happens if those earnings disappoint.
+
+#### What happened to the $3,952 rally?
+
+Disclosure — I own Nvidia stock as of December 12, 2026. I’m using unadjusted closing prices throughout. Dave and Lisa are fictional investors.
+
+Imagine owning 100 shares of Nvidia over Thanksgiving. On November 20, they closed at $125.53 each. On November 23, the day the board brought Jensen Huang back as CEO, they closed at $165.05. Your account was up $3,952 in one trading day. [\[1\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-prices) [\[2\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-board)
+
+By December 10, the shares closed at $125.57. Compared with November 20, you were ahead four cents a share. Four bucks. I hope you kept the receipt for that vacation. [\[1\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-prices)
+
+That round trip is why I’m cautious about calling a bottom. The board could settle who runs the company in a single vote. It couldn’t settle how much customers can afford to spend next year.
+
+#### Why is Nvidia stock dropping?
+
+At $127.53 on December 11, Nvidia had lost nearly 47% from its October 6 close of $239.24. I can’t assign a slice of that decline to each headline. I can separate two risks that matter to future earnings. [\[1\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-prices)
+
+First, Nvidia is reviewing deliveries of controlled products to a customer in Taiwan. The company said penalties are possible and could be material. It couldn’t estimate a loss. Putting a specific fine in a valuation today would give a guess the appearance of a bill. [\[3\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-filing)
+
+Second, someone has to finance all those data centers. Reuters reported that financing trouble at Nscale put a project involving Dell on hold. A developer can want the servers, sign agreements and still struggle to pay for the build. A delay can move demand into a later quarter. A cancellation can erase it. The timing matters here. A project delay reported in December can’t explain the start of a slide in October. [\[4\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-project) [\[3\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-filing)
+
+Is the AI bubble bursting? One stalled project is thin evidence for that conclusion. I’d get more concerned if several unrelated customers pushed out orders and Nvidia started cutting its sales outlook.
+
+#### How can NVDA trade at both 8× and 14× earnings?
+
+Take the December 11 closing price and divide it by the $9.31 per share Nvidia earned over the previous four quarters in my analysis. You get 13.7 times earnings. Now leave the price alone and change just one number. [\[1\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-prices) [\[5\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-video)
+
+The December 10 snapshot I used for the video put the average of 34 analyst estimates at $16.42 per share for the fiscal year ending in January 2028. Divide $127.53 by that figure and you get 7.8 times earnings. That’s where the 8× headline comes from. [\[5\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-video)
+
+That estimate is a forecast, and analysts may adjust expenses differently from the reported accounts. I’d ask anyone pitching the stock at eight times earnings which year they’re using and what they’ve left out.
+
+Image: At $127.53, NVDA costs 7.8 times the average earnings estimate and 10.3 times the low estimate.
+
+Same share price, same fiscal year. Only the earnings estimate changes. [\[5\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-video)
+
+The lowest estimate in that same group was $12.35. Use it and the multiple jumps to 10.3. That’s a big difference for two people who agree on the stock price, the company and even the year. And the lowest analyst estimate is just the lowest in that sample. Earnings could still come in below it. [\[5\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-video)
+
+#### Nvidia stock forecast for two very different buyers
+
+Dave and Lisa are fictional investors. Each owns 100 shares. Dave paid $239.24 a share in October. Lisa paid $127.53 in December. Now suppose Nvidia earns $14 per share for the year ending January 2028, about 15% below that analyst average. What would buyers pay for those earnings? [\[1\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-prices) [\[5\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-video)
+
+Table: Hypothetical gain or loss on 100 shares, before dividends, fees and taxes
+| Earnings × multiple | Share price | Lisa | Dave |
+| $14 × 17 | $238 | +$11,047 | −$124 |
+| $14 × 12 | $168 | +$4,047 | −$7,124 |
+| $14 × 9 | $126 | −$153 | −$11,324 |
+| $8 × 12 | $96 | −$3,153 | −$14,324 |
+| $8 × 9 | $72 | −$5,553 | −$16,724 |
+
+Image: At $168 a share, Dave loses $7,124 and Lisa gains $4,047.
+
+Both accounts show $16,800. The difference is on the original receipts. [\[5\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-video)
+
+Look at the $168 row. Lisa can make more than four thousand dollars even if Nvidia misses the earnings estimate. Dave can sit through the very same recovery and still be down more than seven thousand.
+
+Now look at $126. Nvidia earns the same $14, but buyers pay less for each dollar of profit. Maybe they think the big customers have already ordered enough hardware for a while. That one change wipes out Lisa’s gain.
+
+For the $72 stress test, both things go wrong. Earnings fall to $8 and buyers pay only nine times that amount. That would cost Lisa about 44% of her investment. I picked $72 to show how those risks interact. There’s no guarantee the price would stop there.
+
+#### What does Nvidia have to earn for you to break even?
+
+You can run this calculation backward. Start with what you paid and pick a price-to-earnings multiple you think another buyer might pay when you sell. Divide your purchase price by that multiple. The answer is the annual earnings per share you’d need to get your money back.
+
+Lisa’s break-even calculation at 9× earnings
+$127.53 ÷ 9 = $14.17 per share
+
+Table: Annual earnings per share needed to recover the purchase price, rounded to cents
+| Future P/E | Lisa paid $127.53 | Dave paid $239.24 |
+| 9× | $14.17 | $26.58 |
+| 12× | $10.63 | $19.94 |
+| 17× | $7.50 | $14.07 |
+
+Here’s the surprise for Dave. Even if Nvidia earns the full $16.42 analysts expect, at 12 times earnings his shares would trade at $197.04. He’d still be down $4,220 on 100 shares. For Dave to break even on those earnings, someone has to pay about 14.6 times them.
+
+Lisa has a different problem. At nine times earnings, the difference between her $14 assumption and break-even is just 17 cents a share in annual profit. That’s how close a seemingly conservative forecast can come to losing money.
+
+Every $1 change in earnings moves the estimated share price by $12 at a fixed multiple of 12. For 100 shares, that’s $1,200. Meanwhile, if earnings stay at $14, each one-point change in the multiple moves the position by $1,400. You can be right about the business and still be wrong about the stock.
+
+One more wrinkle. Dave’s receipt tells us his gain or loss. It doesn’t tell him whether to hold. At $127.53, both investors have $12,753 tied up in Nvidia. Before taxes, either could sell and put that money somewhere else. If Dave had the cash today, would he buy those shares back?
+
+#### What would your shares be worth?
+
+Try Lisa’s $127.53 purchase with the Base scenario. Then switch to Dave. The future price stays at $168, but the gain turns into a loss. Change the inputs to test your own numbers.
+
+Bear uses $8 of earnings at 9×. Base and Bull both use $14, at 12× and 17× respectively. The last two isolate what happens when investors pay more for the same profits. These are examples for the year ending January 2028. The labels don’t assign probabilities. [\[5\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-video)
+
+Start with a purchase price
+
+Price paid ($)
+
+Shares owned
+
+Try an earnings scenario
+
+Earnings per share ($)
+
+Future P/E multiple
+
+Target total return (%)
+
+Enter 20 for a 20% gain over the full holding period.
+
+Purchase cost
+
+Future position value
+
+Break-even earnings per share
+
+Table: Share price at different earnings and P/E multiples
+
+Rows show earnings per share. Columns show the P/E multiple. Select a price to try that combination. Gold marks your selection.
+
+Reset calculator
+
+Hypothetical scenarios in US dollars. Excludes dividends, fees and taxes. No live quotes. Your entries stay on this page and leave when you close it.
+
+Try setting a 20% target. At a future price of $168, the most you could pay today to earn that return is $140. Double your share count and the dollar gain doubles, but that $140 limit stays put.
+
+#### What an extra week does to the earnings story
+
+Imagine your boss gives you a bigger paycheck. Then you check the stub and realize it covers an extra week. Before you celebrate the raise, you’d probably check your hourly rate. I do the same thing with Nvidia’s outlook.
+
+Nvidia reported $115.844 billion in revenue and $86.676 billion in gross profit for the third quarter. The next quarter has 14 weeks instead of 13. Management’s revenue midpoint is $130 billion, with a projected gross margin of 71% to 72%. [\[6\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-results)
+
+Table: Quarterly totals and weekly averages in billions of dollars. The forecast uses a 71.5% margin. [\[6\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-results)
+| Measure | Q3 actual | Q4 midpoint |
+| Weeks | 13 | 14 |
+| Revenue | $115.84 | $130.00 |
+| Revenue per week | $8.91 | $9.29 |
+| Gross profit | $86.68 | $92.95 |
+| Gross profit per week | $6.67 | $6.64 |
+
+Quarterly sales rise about 12% in that comparison. Sales per week rise about 4%. A smaller share of each sales dollar remains after the cost of the products, so weekly gross profit comes out a little lower. Operating expenses and taxes still come out later.
+
+Here’s the number I’d put beside the next earnings release. At a 71.5% gross margin, Nvidia needs about $130.55 billion in sales to match the prior quarter’s weekly gross profit. That’s just $550 million above the midpoint, well inside Nvidia’s forecast range of plus or minus 3%. [\[6\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-results)
+
+At a 72% margin, the same hurdle drops to about $129.64 billion. So Nvidia could hit $130 billion in sales and land on either side of the line. That’s why I’ll check the margin before drawing a conclusion from the sales headline.
+
+#### What would make me call a bottom?
+
+I’d give a bounce more credit if the next pullback held above $124 and buyers then pushed the closing price above $134.39, the December 9 high. Those are reference points. The stock already traded as low as $123.88 on December 11. [\[1\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-prices)
+
+- On earnings day, multiply revenue by the reported gross margin and divide by 14. Compare that result with $6.67 billion per week.
+
+- Check whether delayed projects have secured funding and restarted construction. A new target date alone tells you very little about who will pay.
+
+- Compare updated estimates for the same fiscal year ending January 2028. Switching to a later year can make the multiple look lower without improving the original forecast.
+
+For a longer holding period, I care more about what happens to the earnings estimate. Say Lisa has a standing plan to buy more at $100. If $14 in earnings still looks reasonable, she’d pay about 7.1 times earnings. If the outlook has fallen to $8, she’d pay 12.5 times.
+
+##### The question I’d put on Lisa’s buy order
+
+If Nvidia hits $100, what happened on the way down? Write down the earnings you expect before you decide what you’re willing to pay.
+
+Evidence checked 2026-12-12
+
+#### Sources and notes
+
+- 1
+[Stock Analysis • NVDA daily prices, unadjusted closes](https://stockanalysis.com/stocks/nvda/history/) Checked 2026-12-12
+
+- 2
+[Nvidia • Board announcement, November 23](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm) Checked 2026-12-12
+
+- 3
+[Nvidia • Quarterly filing, including Note 10 and risk factors](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) Checked 2026-12-12
+
+- 4
+[Reuters • Dell and the Nscale project delay, December 11](https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/) Checked 2026-12-12
+
+- 5
+[Paul On Money • Earnings inputs and scenario walkthrough, beginning at 1:36](https://www.youtube.com/watch?v=QPTjA_Ud67w&t=96s) Checked 2026-12-12
+
+- 6
+[Nvidia • Fiscal 2027 third-quarter results and fourth-quarter outlook](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027) Checked 2026-12-12
+
+Prices and estimates reflect the dates cited above. Calculator results are hypothetical and exclude taxes, fees and dividends.
 
 Educational information only, not financial, tax, legal, or medical advice.
 

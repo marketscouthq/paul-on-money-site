@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "723597f33933b7122f688a2c224451df5842d08b0ce80d139b62e952c86be019",
+  "treeSha256": "1343839834697792987a0c4bd9b74a5cce4765a67c290314c9facc431eade681",
   "files": [
     {
       "path": "_headers",
@@ -34,8 +34,13 @@
     },
     {
       "path": "articles/index.html",
-      "bytes": 7811,
-      "sha256": "f925b113e1141f1a765c3239d0eb45334a2299ce82c34c3de7c1cb35b78146c0"
+      "bytes": 9118,
+      "sha256": "7e3a60169782e125270b360f4307160e05e135046ced13f3de4c90dbf5d14496"
+    },
+    {
+      "path": "articles/why-is-nvidia-stock-dropping/index.html",
+      "bytes": 35304,
+      "sha256": "504e820faa90de45b8f4140e1c81202dbcad7415a103b2b3df92776d67aa877a"
     },
     {
       "path": "assets/bill-timing.svg",
@@ -168,6 +173,46 @@
       "sha256": "a30ddcd349703aff7464c34bef3fffdff405ee50c113440d7c8693c02d210972"
     },
     {
+      "path": "assets/nvda-020.webp",
+      "bytes": 76690,
+      "sha256": "24934e72c1a62f6a375a3f0935381350af9e1729ce90403d79d9760935f1a6d6"
+    },
+    {
+      "path": "assets/nvda-075.webp",
+      "bytes": 80204,
+      "sha256": "e616fdfb54b11c58764d634dafa39521b5d384d9268ded10fced1a9563114a49"
+    },
+    {
+      "path": "assets/nvda-diner-1200.webp",
+      "bytes": 247420,
+      "sha256": "bf0f51e19c344a9aae93f5b8167711f5169b78b3c623c4ba642ff148e3a6dbf1"
+    },
+    {
+      "path": "assets/nvda-diner-480.webp",
+      "bytes": 61252,
+      "sha256": "90a6ba56041852f0413b849f0dd02c36069e495bc8987b0af48670490c6fcdb9"
+    },
+    {
+      "path": "assets/nvda-diner-768.webp",
+      "bytes": 128648,
+      "sha256": "65e4f2ad2d65648b91e43a8a1d60ad18663a77539cf271a1db0e667ae537cbde"
+    },
+    {
+      "path": "assets/nvda-diner.png",
+      "bytes": 1487386,
+      "sha256": "34387e99dcffd40d5800ff6d567d26aedd78c22a8215799fbcfc0d721101addb"
+    },
+    {
+      "path": "assets/nvda-poster.webp",
+      "bytes": 189846,
+      "sha256": "c074ec1d462ba74da82150c96d6facfd7d2a9e08f9b9e0dcbd1210916cd00141"
+    },
+    {
+      "path": "assets/nvda-share.png",
+      "bytes": 962026,
+      "sha256": "5473288334d993caa3e4acb6c7427bd0d3fa9cda971451ce103a040f45706577"
+    },
+    {
       "path": "calculator-app.mjs",
       "bytes": 22725,
       "sha256": "807c08c2fee6254176b8114ff3bd7bba0091750282a705dcccbf1fb0cb378faa"
@@ -189,13 +234,13 @@
     },
     {
       "path": "llms-full.txt",
-      "bytes": 76218,
-      "sha256": "1af33b50a0f8b75091a322412a2cd228fff44ed98c51734a21547ea8debe4516"
+      "bytes": 91870,
+      "sha256": "e081a1ac882c461af1e8bcdb1bd7052ba3d0e69b5e5bf28ab7c03c27f184045a"
     },
     {
       "path": "llms.txt",
-      "bytes": 2084,
-      "sha256": "1db1f806eca041363860a16d07c686c58ac07797da38b3ee2e8f04bb969ff209"
+      "bytes": 2392,
+      "sha256": "91c8dffc89b82ff6e3c3ff1e6c36fd9ef186e9a86a43aca3c91509c0ef843265"
     },
     {
       "path": "robots.txt",
@@ -214,8 +259,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 626,
-      "sha256": "ef64f97f229df42cac520d544e50d40f25baa8fdd92c07d7d8dc7c9d5de104b5"
+      "bytes": 713,
+      "sha256": "c09f10dffef320fb8e1f34ba9153e941f2c5c21e2c19e49f4a7465da833c1a2d"
     },
     {
       "path": "tools/health-plan-comparison/index.html",
