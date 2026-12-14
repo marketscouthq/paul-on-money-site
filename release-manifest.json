@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "706458471f33730fac9d0b66ed09cf2b1c0e80e591eedb52adf00f1b84fdac4d",
+  "treeSha256": "0e467281c84576bd5add32db717805fd46dd2beb5f884f95f37bb4f0455c15ed",
   "files": [
     {
       "path": "_headers",
@@ -9,8 +9,8 @@
     },
     {
       "path": "about/index.html",
-      "bytes": 5989,
-      "sha256": "414cbb847521f95cde937fd95d6bc69bfc7cb45363c08bc117f45e8a02f20549"
+      "bytes": 6541,
+      "sha256": "f470fb19f6a82b18ef99eecc51c1f93459d088b244d0b4023d118a1f96505a42"
     },
     {
       "path": "analytics.mjs",
@@ -19,33 +19,33 @@
     },
     {
       "path": "articles/hdhp-vs-ppo-cheaper-plan/index.html",
-      "bytes": 52290,
-      "sha256": "da58df22979555caa14e7804cb9b8fa00841f643b80c0f7f330a8d0ba01879e6"
+      "bytes": 52858,
+      "sha256": "731a8ca8e373a2a2ff058ae2e92b97891ab1801deb2a21cef2e7067ba59f7512"
     },
     {
       "path": "articles/hmo-vs-ppo/index.html",
-      "bytes": 25009,
-      "sha256": "789113a8f49574075f7d5c89823c4470d9f2d76a89eae8a9ed615b7e5b274835"
+      "bytes": 25577,
+      "sha256": "66b5c9b86368762ee2efb4793b3c2a1e02c9e4fb57a1788251428489e44fdaf4"
     },
     {
       "path": "articles/hsa-vs-fsa/index.html",
-      "bytes": 22614,
-      "sha256": "4c0e8b6df23f9ce6ed4b1963b226df9e50a54ea47ac3fba332dafcd5fd9d7780"
+      "bytes": 23182,
+      "sha256": "a4f310997324e54968190805cc0a478c11e59752ae7d8d0e3221e3a8db8b79b5"
     },
     {
       "path": "articles/index.html",
-      "bytes": 10683,
-      "sha256": "368885ae539574380a64df36b3a78c85d3cc05a6ba9c4d2726374c037e6d0475"
+      "bytes": 11251,
+      "sha256": "f25fe49dc48df57f27ea4132e28881d453cb46de2a1e64670a56499dccb657a4"
     },
     {
       "path": "articles/micron-stock-analysis-134-billion-contracts/index.html",
-      "bytes": 34370,
-      "sha256": "691da8f1b2d8b27d7ad6db5f6d81497b231e11dbbead09d79c140a2a84b8882e"
+      "bytes": 49972,
+      "sha256": "2fffaa11d01fa0ed5766bbe65500834de47f317c74f24d3e443f9527718f9831"
     },
     {
       "path": "articles/why-is-nvidia-stock-dropping/index.html",
-      "bytes": 35918,
-      "sha256": "2124cc4dc55c1a4906f5e1e017d44d02f3a4480a495ce6a47667988f5f1ede8c"
+      "bytes": 51564,
+      "sha256": "0d68b6f86dac7ebf9fbfd58d28febb230b769408b42104f08034dff97c9a4ece"
     },
     {
       "path": "assets/bill-timing.svg",
@@ -254,8 +254,8 @@
     },
     {
       "path": "calculator-app.mjs",
-      "bytes": 22725,
-      "sha256": "807c08c2fee6254176b8114ff3bd7bba0091750282a705dcccbf1fb0cb378faa"
+      "bytes": 28245,
+      "sha256": "1f01e6843694136303809fd1d2d2ff25f31982c1440abde90b01dd5341e2b5aa"
     },
     {
       "path": "calculator-core.mjs",
@@ -264,18 +264,18 @@
     },
     {
       "path": "calculator.css",
-      "bytes": 13796,
-      "sha256": "b4f3903503306ee14da90360464759832e93275d146035a6203b9a199677f92a"
+      "bytes": 17388,
+      "sha256": "2d64e28385cfb2072a6ef0b88b11bea599a1beb96da7a64f6f4b5482ae1412b6"
     },
     {
       "path": "index.html",
-      "bytes": 17857,
-      "sha256": "f3e440eb5332c5f06e0b171497b91daa99561ee057b3e420542d75b625819cfe"
+      "bytes": 17047,
+      "sha256": "46c41488310692d065abdbe96305be6e066178d5690b993ecacb30770a689d39"
     },
     {
       "path": "llms-full.txt",
-      "bytes": 112771,
-      "sha256": "a21b072ff9b09eba4b559b8ade81d84663e108b8c7bd74c17f7ef0fe64ce4251"
+      "bytes": 116435,
+      "sha256": "c5cccf8c2cc35a4fc138bc6e19ba39a5a7294d2f8e0c57ca9d89cefdb9b95a48"
     },
     {
       "path": "llms.txt",
@@ -289,13 +289,13 @@
     },
     {
       "path": "site.css",
-      "bytes": 37736,
-      "sha256": "6e7ee3357fac6eb6048101024ff86aeb0fd40699fbddc4d0cb353a13642a2f18"
+      "bytes": 38582,
+      "sha256": "abca2bde0de9ce38763a03c090729721d88a69f58d3f4d8521e12a2dfd40cd62"
     },
     {
       "path": "site.js",
-      "bytes": 2556,
-      "sha256": "0b394a0db69ad77a3865f72cab3c97a183e84e80023e9b198ea69dfc5223a091"
+      "bytes": 2819,
+      "sha256": "bc812058a1cfca04121e81d56d523e55fac8d097967a76351596db11eb1d5aa8"
     },
     {
       "path": "sitemap.xml",
@@ -304,18 +304,18 @@
     },
     {
       "path": "tools/health-plan-comparison/index.html",
-      "bytes": 38758,
-      "sha256": "3e688471b5f3ccf3d5a72ada44c1e6cd5c0f2bd265b8459b1714fc9928fa840b"
+      "bytes": 41696,
+      "sha256": "e0ba9764a19decc23eebb5fb4b18f1032483f475fd1f1a989a60dbd8a85ef6d2"
     },
     {
       "path": "tools/index.html",
-      "bytes": 5214,
-      "sha256": "94ce7e69f398c9289d8ddb9528b2099376c48dbdc5f0aa7b1277228ed65031b6"
+      "bytes": 5794,
+      "sha256": "ac5671dea584dc0765eb254849fb14735098d71f9e2bee1c5bd03953e87bea22"
     },
     {
       "path": "tools/stock-valuation/index.html",
-      "bytes": 30730,
-      "sha256": "d3e924a59c31c251b11c1fac12f80a2721ea3cc40c7aed24c477fa73385917c4"
+      "bytes": 31346,
+      "sha256": "9d432e04ba439c940afc1bb96dfaeb2d0e59d5c13007b9d19d55782ff44352a5"
     }
   ]
 }

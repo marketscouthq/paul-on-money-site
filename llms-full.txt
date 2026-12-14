@@ -178,10 +178,10 @@ Canonical URL: https://paulonmoney.com/tools/
 
 Description: Free educational money tools from Paul On Money.
 
-[Home](https://paulonmoney.com/) / Tools
+[Home](https://paulonmoney.com/) / Calculators
 Free and browser-based
 
-Free tools
+Free calculators
 
 ### Make the tradeoff visible.
 
@@ -215,7 +215,7 @@ Canonical URL: https://paulonmoney.com/tools/stock-valuation/
 
 Description: Compare bear, base and bull stock valuations using EPS growth and future P/E. Calculate annualized returns and the price that meets your annual target.
 
-[Home](https://paulonmoney.com/) / [Tools](https://paulonmoney.com/tools/) / Stock valuation
+[Home](https://paulonmoney.com/) / [Calculators](https://paulonmoney.com/tools/) / Stock valuation
 
 Free stock valuation calculator
 
@@ -357,14 +357,14 @@ Canonical URL: https://paulonmoney.com/tools/health-plan-comparison/
 
 Description: Compare an employer PPO and high-deductible health plan with an HSA using your premiums, plan-approved in-network care, HSA deposits, and bill timing.
 
-[Home](https://paulonmoney.com/) / [Tools](https://paulonmoney.com/tools/) / Health plans
+[Home](https://paulonmoney.com/) / [Calculators](https://paulonmoney.com/tools/) / Health plans
 Free · runs in your browser
 
 Work benefits · 2027 HSA limits
 
-### Compare the cost. Then check the cash.
+### PPO or HDHP with an HSA? Which costs less?
 
-Compare two health plans over a year, then explore HSA tax assumptions, bill timing, and a separate long-term balance illustration.
+See which plan costs less in a light or expensive year, when the answer changes, and whether you could cover a bill before your HSA fills up.
 
 Calculator math runs in this browser. Google Analytics uses its standard pseudonymous browser identifier for page visits and broad tool actions; it never receives your calculator entries, assumptions, or results.
 
@@ -372,7 +372,17 @@ Image: Illustration of a person weighing the costs of a high-deductible health p
 
 PPO or HDHP? Compare the whole plan.
 
+#### Start with your benefits guide or try an example
+
+For each plan, find your monthly premium, deductible, coinsurance and in-network out-of-pocket maximum. Check how much your employer puts into the HSA.
+
+[Enter my plans](https://paulonmoney.com/tools/health-plan-comparison/#plan-heading)
+
+Try the video example
+
 Try a fictional example ↗
+
+The video example uses self-only coverage and $5,000 of covered care. The fictional example uses different plans. Loading either replaces your entries.
 
 Fictional example loaded. These amounts are made up, not your plan. Edit any number to use your own assumptions, or choose Clear numbers to start over.
 
@@ -438,7 +448,11 @@ Medium-use year · $5,000
 
 High-cost year · $11,400
 
-Try all three to see how the comparison changes. These are sample yearly totals, not prices for specific visits or a prediction of your health costs.
+Choose one amount. The results compare all three automatically. These are sample yearly totals, not prices for specific visits or a prediction of your health costs.
+
+Compare yearly costs →
+
+You can stop here. The sections below add tax savings, a bill check and an HSA growth illustration.
 
 Optional: add your own HSA deposits and tax assumptions
 
@@ -533,15 +547,25 @@ The calculator uses your entries only for the calculations shown here. It makes 
 
 Your estimate
 
-#### Compare the year
+#### Your annual cost comparison
 
 Enter the plan numbers and care estimate, then choose “Compare these plans.”
 
-Before choosing, check that the doctors and facilities you use are in-network, how prescriptions and visits are covered, whether you could handle the bill before savings build up, and the HSA's eligibility and investment fees. The lower cost estimate alone does not decide plan fit.
+PPO · net yearly cost
 
-Plan A · PPO estimated net yearly cost
+HDHP · net yearly cost
 
-Plan B · HDHP/HSA estimated net yearly cost
+##### What if your care needs change?
+
+Compare yearly costs using the same plan terms and HSA assumptions. Select a care amount to update the full results. Covered care is the insurer’s allowed amount before insurance pays.
+
+Care PPO HDHP Lower by
+
+###### Where do the plans break even?
+
+[Change plan details](https://paulonmoney.com/tools/health-plan-comparison/#plan-heading) · [Edit care amount](https://paulonmoney.com/tools/health-plan-comparison/#care-heading) · [Check an early bill](https://paulonmoney.com/tools/health-plan-comparison/#bill-details)
+
+This is an estimate, not an enrollment recommendation. Before choosing, check that the doctors and facilities you use are in-network, how prescriptions and visits are covered, whether you could handle the bill before savings build up, and the HSA's eligibility and investment fees. The lower cost estimate alone does not decide plan fit.
 
 ##### Annual cost comparison
 
@@ -1431,41 +1455,79 @@ One more wrinkle. Dave’s receipt tells us his gain or loss. It doesn’t tell 
 
 #### What would your shares be worth?
 
-Try Lisa’s $127.53 purchase with the Base scenario. Then switch to Dave. The future price stays at $168, but the gain turns into a loss. Change the inputs to test your own numbers.
+Start with Lisa’s $127.53 cost basis in the Base case. Then select Dave’s $239.24 cost basis. The future price stays at $168, but the gain turns into a loss. Change the inputs to test your own numbers.
 
 Bear uses $8 of earnings at 9×. Base and Bull both use $14, at 12× and 17× respectively. The last two isolate what happens when investors pay more for the same profits. These are examples for the year ending January 2028. The labels don’t assign probabilities. [\[5\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-video)
 
-Start with a purchase price
+#### Look up a stock (optional)
 
-Price paid ($)
+Ticker or exchange and ticker
 
-Shares owned
+Look up
 
-Try an earnings scenario
+Try AAPL. Select Look up, then type the price and EPS from the quote into step 1. Look up sends the ticker to TradingView. Your calculator entries stay here.
 
-Earnings per share ($)
+Quote
 
-Future P/E multiple
+Chart
 
-Target total return (%)
+Clear
 
-Enter 20 for a 20% gain over the full holding period.
+Scroll sideways to find EPS. Enter the price and EPS manually.
 
-Purchase cost
+by TradingView
 
-Future position value
+Quotes may be delayed. Check the company and currency, then enter the figures you want to test in US dollars. The calculator does not import quotes.
 
-Break-even earnings per share
+####
 
-Table: Share price at different earnings and P/E multiples
+Reference price ($)
 
-Rows show earnings per share. Columns show the P/E multiple. Select a price to try that combination. Gold marks your selection.
+Trailing EPS ($, optional)
 
-Reset calculator
+#### 2. Set your goal
 
-Hypothetical scenarios in US dollars. Excludes dividends, fees and taxes. No live quotes. Your entries stay on this page and leave when you close it.
+Enter 20 for a 20% annual target. One year reproduces the article’s total return example. Changing the holding period changes the annualized return and maximum entry price. The fiscal-year earnings estimates stay fixed.
 
-Try setting a 20% target. At a future price of $168, the most you could pay today to earn that return is $140. Double your share count and the dollar gain doubles, but that $140 limit stays put.
+Holding period (years)
+
+Annual target (%)
+
+Number of shares
+
+Cost basis per share ($)
+
+Choose a purchase price below or enter your average cost per share. Clear the basis to see only the return from the reference price.
+
+#### 3. Review your results
+
+Bear
+
+Base
+
+Bull
+
+**Future share price:**
+
+**Annualized return:**
+
+**Maximum entry price:**
+
+#### 4. Compare and adjust
+
+| Scenario | Bear | Base | Bull |
+
+Reset to video assumptions
+
+Maximum entry is the most you could pay per share to meet your target if the scenario plays out. Returns exclude dividends, fees and taxes. Dollar gains and losses use your share count. Only the return from the reference price is annualized.
+
+Try other EPS and P/E combinations
+
+Select a price to copy that row’s earnings and that column’s multiple into the highlighted scenario. The grid uses the article’s original assumptions.
+
+For a different company or a growth-based forecast, use the [stock valuation calculator](https://paulonmoney.com/tools/stock-valuation/). Calculator inputs stay in your browser.
+
+Try a 20% annual target over one year. At a future price of $168, the most you could pay today to earn that return is $140. Double your share count and the dollar gain doubles, but that $140 limit stays put.
 
 #### What an extra week does to the earnings story
 
@@ -1654,37 +1716,75 @@ Table: Five hypothetical MU outcomes for 10 shares purchased at $750 each, exclu
 | Higher earnings | $100 | 10× | $1,000 | +$2,500 |
 | Bull | $100 | 12× | $1,200 | +$4,500 |
 
-Start with a purchase price
+#### Look up a stock (optional)
 
-Price paid ($)
+Ticker or exchange and ticker
 
-Shares owned
+Look up
 
-Try an earnings scenario
+Try AAPL. Select Look up, then type the price and EPS from the quote into step 1. Look up sends the ticker to TradingView. Your calculator entries stay here.
 
-Earnings per share ($)
+Quote
 
-Future P/E multiple
+Chart
 
-Target total return (%)
+Clear
 
-Enter 20 for a 20% gain over the full holding period.
+Scroll sideways to find EPS. Enter the price and EPS manually.
 
-Purchase cost
+by TradingView
 
-Future position value
+Quotes may be delayed. Check the company and currency, then enter the figures you want to test in US dollars. The calculator does not import quotes.
 
-Break-even earnings per share
+####
 
-Table: Share price at different earnings and P/E multiples
+Reference price ($)
 
-Rows show earnings per share. Columns show the P/E multiple. Select a price to try that combination. Gold marks your selection.
+Trailing EPS ($, optional)
 
-Reset calculator
+#### 2. Set your goal
 
-Hypothetical scenarios in US dollars. Excludes dividends, fees and taxes. No live quotes. Your entries stay on this page and leave when you close it.
+Enter 20 for a 20% annual target. One year reproduces the article’s total return example. Changing the holding period changes the annualized return and maximum entry price. The fiscal-year earnings estimates stay fixed.
 
-To isolate the earnings risk, keep the multiple at 10× and select $50 of earnings in the calculator. The implied share price falls to $500. On ten shares bought at $750, that’s a $2,500 loss.
+Holding period (years)
+
+Annual target (%)
+
+Number of shares
+
+Cost basis per share ($)
+
+Choose a purchase price below or enter your average cost per share. Clear the basis to see only the return from the reference price.
+
+#### 3. Review your results
+
+Bear
+
+Base
+
+Bull
+
+**Future share price:**
+
+**Annualized return:**
+
+**Maximum entry price:**
+
+#### 4. Compare and adjust
+
+| Scenario | Bear | Base | Bull |
+
+Reset to video assumptions
+
+Maximum entry is the most you could pay per share to meet your target if the scenario plays out. Returns exclude dividends, fees and taxes. Dollar gains and losses use your share count. Only the return from the reference price is annualized.
+
+Try other EPS and P/E combinations
+
+Select a price to copy that row’s earnings and that column’s multiple into the highlighted scenario. The grid uses the article’s original assumptions.
+
+For a different company or a growth-based forecast, use the [stock valuation calculator](https://paulonmoney.com/tools/stock-valuation/). Calculator inputs stay in your browser.
+
+To isolate the earnings risk, change Base EPS from $75 to $50 and leave the multiple at 10×. The implied share price falls to $500. On ten shares bought at $750, that’s a $2,500 loss.
 
 Want a 20% gain on $750? You need a $900 sale price. At 10×, that takes $90 in annual earnings per share. At 8×, you need $112.50. That’s the question I’d ask before calling MU cheap. Which earnings figure am I counting on, and for how long? These examples exclude dividends, fees and taxes.
 

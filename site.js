@@ -48,7 +48,12 @@
         card.hidden = selected === 'all' ? card.hasAttribute('data-featured') : card.dataset.group !== selected;
       }
     });
-    document.querySelector('.find').addEventListener('click', () => input.focus({preventScroll:true}));
+    const focusSearch = () => {
+      if (window.location.hash === '#questions') input.focus({preventScroll:true});
+    };
+    window.addEventListener('pageshow', () => requestAnimationFrame(focusSearch));
+    window.addEventListener('hashchange', focusSearch);
+    document.querySelector('.find').addEventListener('click', () => requestAnimationFrame(focusSearch));
   }
   button.addEventListener('click', findPath);
   input.addEventListener('keydown', event => { if (event.key === 'Enter') { event.preventDefault(); findPath(); } });

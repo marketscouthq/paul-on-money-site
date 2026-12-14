@@ -12,6 +12,7 @@ let hasProjected = false;
 let hasCalculated = false;
 let videoSampleLoaded = false;
 let videoSampleEdited = false;
+const planInvalidFields = new Set();
 
 // Paul-approved public video sample. Keep these plan-only values in parity with
 // the canonical 2027 self-only, in-network preset; tests enforce the mapping.
@@ -40,15 +41,43 @@ function clearErrors() {
   const box = $('errors');
   box.replaceChildren();
   box.hidden = true;
+  for (const id of planInvalidFields) $(id)?.removeAttribute('aria-invalid');
+  planInvalidFields.clear();
+}
+
+function revealField(id) {
+  const field = $(id);
+  if (!field) return;
+  let parent = field.parentElement;
+  while (parent) {
+    if (parent.tagName === 'DETAILS') parent.open = true;
+    parent = parent.parentElement;
+  }
+  field.focus();
 }
 
 function showErrors(errors, focus = false) {
   const box = $('errors');
   box.replaceChildren();
+  for (const id of planInvalidFields) $(id)?.removeAttribute('aria-invalid');
+  planInvalidFields.clear();
   if (!errors.length) { box.hidden = true; return; }
   const title = document.createElement('h3'); title.textContent = 'Check these entries'; box.append(title);
   const list = document.createElement('ul');
-  for (const error of errors) { const item = document.createElement('li'); item.textContent = error.message; list.append(item); }
+  for (const error of errors) {
+    const item = document.createElement('li');
+    const field = $(error.field);
+    if (field) {
+      const link = document.createElement('a');
+      link.setAttribute('href', `#${error.field}`);
+      link.textContent = error.message;
+      link.addEventListener('click', event => { event.preventDefault(); revealField(error.field); });
+      item.append(link);
+      field.setAttribute('aria-invalid', 'true');
+      planInvalidFields.add(error.field);
+    } else item.textContent = error.message;
+    list.append(item);
+  }
   box.append(list); box.hidden = false;
   if (focus) box.focus();
 }
@@ -120,12 +149,84 @@ function renderTaxChart(result) {
   wrap.hidden = false; empty.hidden = true;
 }
 
-function displayResult(result, bill) {
+// The cost difference is linear between each deductible and coinsurance cap.
+// Keep every crossing, including an interval where the two costs coincide.
+function breakEvenRanges(input, estimate) {
+  const knots = new Set([0]);
+  for (const plan of Object.values(input.plans)) {
+    const d = Number(plan.deductible), rate = Number(plan.coinsurance);
+    knots.add(d);
+    if (rate > 0) knots.add(d + (Number(plan.maximum) - d) / rate);
+  }
+  const points = [...knots].sort((a,b)=>a-b);
+  if (!points.every(Number.isFinite)) return null;
+  const delta = points.map(x=>estimate(x).difference);
+  if (!delta.every(Number.isFinite)) return null;
+  const ties = [];
+  const equal = n=>Math.abs(n)<1e-7;
+  for(let i=0;i<points.length;i++) {
+    const x=points[i], y=points[i+1], a=delta[i], b=delta[i+1];
+    if(equal(a)) {
+      const end = y===undefined ? Infinity : equal(b) ? y : x;
+      if(ties.length && ties.at(-1)[1]===x) ties.at(-1)[1]=end;
+      else ties.push([x,end]);
+    } else if(y!==undefined && !equal(b) && a*b<0) {
+      const cross=x+(y-x)*Math.abs(a)/(Math.abs(a)+Math.abs(b));
+      ties.push([cross,cross]);
+    }
+  }
+  return ties;
+}
+
+const careIds=['care-scenario-light','care-scenario-medium','care-scenario-high'];
+const careAmounts=careIds.map(id=>Number($(id).getAttribute('data-care-scenario')));
+careAmounts.push(15000);
+const planName={A:'PPO',B:'HDHP'};
+const scenarioButtons=careAmounts.map((amount,i)=>{
+  const button=document.createElement('button');
+  button.type='button';button.className='care-line';
+  button.addEventListener('click',()=>{
+    setValue('allowed',amount);
+    setCareScenarioSelection(careIds[i] || null);
+    calculatePlan(false);
+  });
+  $('care-options').append(button);
+  return button;
+});
+function showCareComparison(input,result) {
+  const estimate=allowed=>comparePlans({...input,allowed});
+  const original=Number(input.allowed);
+  const source=videoSampleLoaded ? (videoSampleEdited?'Edited video plans':'Video sample plans') : exampleMode?'Fictional example':'Your estimate';
+  $('care-context').textContent=source+' · '+money(original)+' of covered care'+(result.taxEnabled?' · includes estimated tax savings':'');
+  scenarioButtons.forEach((button,i)=>{
+    const amount=careAmounts[i], row=estimate(amount);
+    button.setAttribute('aria-pressed',String(amount===original));
+    const savings=row.relation==='tie'?'Tie':planName[row.relation]+' '+money(Math.abs(row.difference));
+    const costs=[money(amount),money(row.A.economicCost),money(row.B.economicCost),savings];
+    button.setAttribute('aria-label',costs[0]+' covered care, PPO '+costs[1]+', HDHP '+costs[2]+', '+(row.relation==='tie'?'equal costs':planName[row.relation]+' lower by '+money(Math.abs(row.difference))));
+    button.replaceChildren(...costs.map(text=>{const span=document.createElement('span');span.textContent=text;return span;}));
+  });
+  const ties=breakEvenRanges(input,estimate);
+  const ranges=ties?.map(([x,y])=>x===y?money(x):y===Infinity?money(x)+' and up':money(x)+' to '+money(y));
+  $('care-crossings').textContent=!ties ? 'Try smaller plan amounts.' :
+    !ties.length ? 'The '+planName[result.difference<0?'B':'A']+' has a lower net cost throughout this simplified model.' :
+    ties[0][0]===0 && ties[0][1]===Infinity ? 'Both plans have the same estimated cost at every care level.' :
+    'Estimated yearly costs match at about '+ranges.join(' and ')+' of covered care. Different deductibles, coinsurance rates and spending caps can change which plan costs less.';
+  const cap=Number(input.plans.B.maximum);
+  const gap=result.firstYearPlan?.gapToLimit;
+  $('care-cash').textContent='The HDHP’s in-network out-of-pocket limit is '+money(cap)+', before premiums. '+
+    (gap==null?'Check whether you could cover an early bill before employer deposits arrive.':
+    gap>0?'Even after all deposits, you’d need another '+money(gap)+' to cover that limit. Check when the funds arrive.':
+    'Your modeled HSA balance covers that limit after all deposits arrive. Earlier bills may still require cash.');
+}
+
+function displayResult(result, bill, input) {
+  showCareComparison(input,result);
   $('result-empty').hidden = true; $('result-output').hidden = false;
   const relation = result.relation === 'tie'
     ? 'The estimated costs are about the same with the amounts entered.'
-    : `Plan ${result.relation} has the lower estimated yearly cost by about ${money(Math.abs(result.difference))}.`;
-  $('comparison').textContent = relation + ' This is an estimate, not an enrollment recommendation.';
+    : `The ${planName[result.relation]} costs about ${money(Math.abs(result.difference))} less per year.`;
+  $('comparison').textContent = relation;
   $('cost-A').textContent = money(result.A.economicCost);
   $('cost-B').textContent = money(result.B.economicCost);
   renderAnnualChart(result);
@@ -154,7 +255,8 @@ function displayResult(result, bill) {
 function calculatePlan(focus = false) {
   hasCalculated = true;
   $('result-output').hidden = true; $('result-empty').hidden = false; $('bill-result').hidden = true;
-  const result = comparePlans(inputData());
+  const input = inputData();
+  const result = comparePlans(input);
   showErrors(result.errors, focus);
   if (!result.ready) return false;
   let bill = null;
@@ -163,7 +265,7 @@ function calculatePlan(focus = false) {
     if (!bill.ready) { showErrors(bill.errors, focus); return false; }
   }
   showErrors([]);
-  displayResult(result, bill);
+  displayResult(result, bill, input);
   if (focus) $('result-heading').focus();
   return true;
 }
@@ -187,7 +289,7 @@ function showGrowthErrors(errors, focus = false) {
   for (const error of errors) {
     const item = document.createElement('li');
     const link = document.createElement('a'); link.setAttribute('href', `#${error.field}`); link.textContent = error.message;
-    link.addEventListener('click', event => { event.preventDefault(); $(error.field)?.focus(); });
+    link.addEventListener('click', event => { event.preventDefault(); revealField(error.field); });
     item.append(link); list.append(item);
     $(error.field)?.setAttribute('aria-invalid', 'true');
   }
@@ -308,6 +410,15 @@ form.addEventListener('submit', event => {
   if ($('billEnabled').checked) trackCalculatorUse('bill_timing');
 });
 
+$('bill-jump').addEventListener('click',()=>{ $('bill-details').open=true; });
+$('video-quick').addEventListener('click',()=>{
+  form.reset();
+  setValue('tier','employee_only');
+  loadVideoPlanSample();
+  setValue('allowed','5000');
+  setCareScenarioSelection('care-scenario-medium');
+  form.requestSubmit();
+});
 $('try-example').addEventListener('click', () => {
   loadFictionalExample();
   trackCalculatorUse('example_load');
@@ -398,6 +509,7 @@ form.addEventListener('reset', () => {
   $('result-output').hidden = true; $('result-empty').hidden = false; $('bill-result').hidden = true;
   $('growth-result').hidden = true; $('growth-errors').hidden = true;
   clearErrors();
+  for (const id of ['growth-starting', 'growth-contribution', 'growth-returnRate', 'growth-fundExpenseRate', 'growth-adminRate', 'growth-adminFlatFee', 'growth-adminCap']) $(id).removeAttribute('aria-invalid');
   $('hsa-details').open = false; $('bill-details').open = false; $('growth-details').open = false;
   setTimeout(() => {
     const eligible = $('eligible').checked;

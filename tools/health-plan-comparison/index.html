@@ -7,9 +7,11 @@
   <title>PPO vs. HDHP/HSA calculator | Paul On Money</title>
   <meta name="description" content="Compare an employer PPO and high-deductible health plan with an HSA using your premiums, plan-approved in-network care, HSA deposits, and bill timing.">
   <link rel="canonical" href="https://paulonmoney.com/tools/health-plan-comparison/">
-  <link rel="stylesheet" href="/site.css">
-  <link rel="stylesheet" href="/calculator.css?v=b4f390350330">
-  <script type="module" src="/calculator-app.mjs?v=807c08c2fee6"></script>
+    <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/bric.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=abca2bde0de9">
+  <link rel="stylesheet" href="/calculator.css?v=2d64e28385cf">
+  <script type="module" src="/calculator-app.mjs?v=1f01e6843694"></script>
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <meta property="og:type" content="website"><meta property="og:site_name" content="Paul On Money"><meta property="og:title" content="PPO vs. HDHP/HSA calculator | Paul On Money"><meta property="og:description" content="Compare an employer PPO and high-deductible health plan with an HSA using your premiums, plan-approved in-network care, HSA deposits, and bill timing."><meta property="og:url" content="https://paulonmoney.com/tools/health-plan-comparison/"><meta property="og:image" content="https://paulonmoney.com/assets/health-plan-cover.png"><meta property="og:image:alt" content="Illustration of a person weighing the costs of a high-deductible health plan and a PPO"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="720"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="PPO vs. HDHP/HSA calculator | Paul On Money"><meta name="twitter:description" content="Compare an employer PPO and high-deductible health plan with an HSA using your premiums, plan-approved in-network care, HSA deposits, and bill timing."><meta name="twitter:image" content="https://paulonmoney.com/assets/health-plan-cover.png"><meta name="twitter:image:alt" content="Illustration of a person weighing the costs of a high-deductible health plan and a PPO">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://paulonmoney.com/#organization","name":"Paul On Money","url":"https://paulonmoney.com/"},{"@type":"BreadcrumbList","@id":"https://paulonmoney.com/tools/health-plan-comparison/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://paulonmoney.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://paulonmoney.com/tools/"},{"@type":"ListItem","position":3,"name":"Health plans","item":"https://paulonmoney.com/tools/health-plan-comparison/"}]},{"@type":"WebApplication","@id":"https://paulonmoney.com/tools/health-plan-comparison/#application","name":"PPO vs. HDHP/HSA calculator","description":"Compare an employer PPO and high-deductible health plan with an HSA using your premiums, plan-approved in-network care, HSA deposits, and bill timing.","url":"https://paulonmoney.com/tools/health-plan-comparison/","applicationCategory":"FinanceApplication","operatingSystem":"Any","isAccessibleForFree":true,"publisher":{"@id":"https://paulonmoney.com/#organization"}},{"@type":"WebPage","@id":"https://paulonmoney.com/tools/health-plan-comparison/#webpage","url":"https://paulonmoney.com/tools/health-plan-comparison/","name":"PPO vs. HDHP/HSA calculator | Paul On Money","description":"Compare an employer PPO and high-deductible health plan with an HSA using your premiums, plan-approved in-network care, HSA deposits, and bill timing.","inLanguage":"en","isPartOf":{"@id":"https://paulonmoney.com/#website"},"publisher":{"@id":"https://paulonmoney.com/#organization"},"breadcrumb":{"@id":"https://paulonmoney.com/tools/health-plan-comparison/#breadcrumb"},"mainEntity":{"@id":"https://paulonmoney.com/tools/health-plan-comparison/#application"}}]}</script>
@@ -17,26 +19,37 @@
 </head>
 <body data-page-id="health-plan-comparison" data-page-label="PPO vs. HDHP/HSA comparison tool">
   <a class="skip" href="#main">Skip to content</a>
-  <div class="shell">
-    <header class="topbar"><div class="topbar-inner">
-      <a class="wordmark" href="/" aria-label="Paul On Money home">Paul On <em>Money</em></a>
-      <nav class="nav" aria-label="Main navigation"><a href="/articles/">Blog Articles</a><a href="/tools/" aria-current="page">Tools</a><a href="/about/">About</a></nav>
-    </div></header>
+  <header class="mast"><div class="mast-inner">
+  <a class="wordmark" href="/" aria-label="Paul On Money home">Paul On <em>Money</em></a>
+  <nav aria-label="Main navigation"><a href="/articles/">Blog Articles</a><a href="/tools/" aria-current="true">Calculators</a><a href="/about/">About Paul</a></nav>
+  <a class="find" href="/#questions" aria-label="Search Paul On Money"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></a>
+  <a class="subscribe" href="https://www.youtube.com/@paulonmoney?sub_confirmation=1" aria-label="Subscribe on YouTube"><svg width="23" height="17" viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" rx="5" fill="#ff2424"/><path d="M10 4.5v8l7-4z" fill="white"/></svg>Subscribe</a>
+</div></header>
+<div class="shell">
     <main id="main" class="calculator-page">
-      <div class="page-head"><div class="breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/tools/">Tools</a><span aria-hidden="true">/</span><span>Health plans</span></div><span class="status">Free · runs in your browser</span></div>
+      <div class="page-head"><div class="breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/tools/">Calculators</a><span aria-hidden="true">/</span><span>Health plans</span></div><span class="status">Free · runs in your browser</span></div>
       <header class="tool-intro"><div class="tool-hero-art">
-        <div><p class="eyebrow">Work benefits · 2027 HSA limits</p><h1>Compare the cost.<br><span class="marker">Then check the cash.</span></h1><p class="lede">Compare two health plans over a year, then explore HSA tax assumptions, bill timing, and a separate long-term balance illustration.</p>
+        <div><p class="eyebrow">Work benefits · 2027 HSA limits</p><h1>PPO or HDHP with an HSA?<br><span class="marker">Which costs less?</span></h1><p class="lede">See which plan costs less in a light or expensive year, when the answer changes, and whether you could cover a bill before your HSA fills up.</p>
           <p class="privacy-line">Calculator math runs in this browser. Google Analytics uses its standard pseudonymous browser identifier for page visits and broad tool actions; it never receives your calculator entries, assumptions, or results.</p>
         </div>
         <figure><img src="/assets/health-plan-cover.png" width="1280" height="720" fetchpriority="high" decoding="async" alt="Illustration of a person weighing the costs of a high-deductible health plan and a PPO"><figcaption>PPO or HDHP? Compare the whole plan.</figcaption></figure>
       </div></header>
 
-      <button id="try-example" class="button example-button" type="button">Try a fictional example <span aria-hidden="true">↗</span></button>
+      <section class="plan-start" aria-labelledby="start-heading">
+        <h2 id="start-heading">Start with your benefits guide or try an example</h2>
+        <p>For each plan, find your monthly premium, deductible, coinsurance and in-network out-of-pocket maximum. Check how much your employer puts into the HSA.</p>
+        <div class="start-actions">
+          <a class="button" href="#plan-heading">Enter my plans</a>
+          <button type="button" id="video-quick" class="button">Try the video example</button>
+          <button id="try-example" class="button example-button" type="button">Try a fictional example <span aria-hidden="true">↗</span></button>
+        </div>
+        <p class="helper">The video example uses self-only coverage and $5,000 of covered care. The fictional example uses different plans. Loading either replaces your entries.</p>
+      </section>
       <p id="example-status" class="example-callout" role="status" aria-live="polite" hidden>Fictional example loaded. These amounts are made up, not your plan. Edit any number to use your own assumptions, or choose Clear numbers to start over.</p>
 
       <form id="calculator" novalidate autocomplete="off">
         <section class="calc-step" aria-labelledby="plan-heading">
-          <p class="step-index">01</p><h2 id="plan-heading">Enter the two plans</h2>
+          <p class="step-index">01</p><h2 id="plan-heading" tabindex="-1">Enter the two plans</h2>
           <p class="helper global-guide">Use 2027 calendar-year U.S. dollars, except premiums (per month) and rates (percent). A blank means unknown and cannot be calculated; enter 0 only when you know the amount is zero. This estimate includes covered in-network care only. For family coverage it combines everyone into one total—check how your plan applies each person's deductible.</p>
           <input id="network" type="hidden" value="in">
           <div class="fields fields-two">
@@ -69,7 +82,7 @@
         </section>
 
         <section class="calc-step" aria-labelledby="care-heading">
-          <p class="step-index">02</p><h2 id="care-heading">Estimate a year of covered care</h2>
+          <p class="step-index">02</p><h2 id="care-heading" tabindex="-1">Estimate a year of covered care</h2>
           <label class="wide-field" for="allowed">Full plan-approved price of covered in-network care before insurance shares it <span>USD / year</span><input id="allowed" type="number" min="0" step="any" inputmode="decimal" placeholder="e.g., 5,000" aria-describedby="allowed-help"></label>
           <small id="allowed-help" class="field-help">Use the allowed amount before your share is calculated, from an insurer estimator or claim/EOB. This is not a sticker charge, deductible, or amount you owe. Estimate covered in-network care for everyone on the selected tier; enter 0 only if you are modeling no covered care.</small>
           <div class="care-scenario-buttons" role="group" aria-label="Sample yearly covered-care scenarios">
@@ -77,9 +90,11 @@
             <button id="care-scenario-medium" class="care-scenario-button" type="button" data-care-scenario="5000" aria-pressed="false">Medium-use year · $5,000</button>
             <button id="care-scenario-high" class="care-scenario-button" type="button" data-care-scenario="11400" aria-pressed="false">High-cost year · $11,400</button>
           </div>
-          <p class="helper">Try all three to see how the comparison changes. These are sample yearly totals, not prices for specific visits or a prediction of your health costs.</p>
+          <p class="helper">Choose one amount. The results compare all three automatically. These are sample yearly totals, not prices for specific visits or a prediction of your health costs.</p>
         </section>
 
+        <div class="quick-compare"><button class="button calculate-button" type="submit">Compare yearly costs →</button>
+        <p class="helper">You can stop here. The sections below add tax savings, a bill check and an HSA growth illustration.</p></div>
         <details class="optional" id="hsa-details"><summary>Optional: add your own HSA deposits and tax assumptions</summary>
           <p>Employer HSA money and your own deposits are separate. Your deposits remain your money; this comparison does not count them as another medical expense.</p>
           <label class="checkbox" for="eligible"><input id="eligible" type="checkbox" aria-describedby="eligible-help"> I confirmed I can contribute to an HSA for all of 2027.</label>
@@ -147,11 +162,24 @@
       </form>
 
       <section class="result" aria-labelledby="result-heading">
-        <p class="eyebrow">Your estimate</p><h2 id="result-heading" tabindex="-1">Compare the year</h2>
+        <p class="eyebrow">Your estimate</p><h2 id="result-heading" tabindex="-1">Your annual cost comparison</h2>
         <p id="result-empty">Enter the plan numbers and care estimate, then choose “Compare these plans.”</p>
         <div id="result-output" hidden>
-          <p class="result-summary" id="comparison" role="status" aria-live="polite" aria-atomic="true"></p><p class="decision-checks">Before choosing, check that the doctors and facilities you use are in-network, how prescriptions and visits are covered, whether you could handle the bill before savings build up, and the HSA's eligibility and investment fees. The lower cost estimate alone does not decide plan fit.</p>
-          <div class="result-cards"><div><span>Plan A · PPO estimated net yearly cost</span><strong id="cost-A"></strong></div><div><span>Plan B · HDHP/HSA estimated net yearly cost</span><strong id="cost-B"></strong></div></div>
+          <p id="care-context" class="care-context"></p>
+          <p class="result-summary" id="comparison" role="status" aria-live="polite" aria-atomic="true"></p>
+          <div class="result-cards"><div><span>PPO · net yearly cost</span><strong id="cost-A"></strong></div><div><span>HDHP · net yearly cost</span><strong id="cost-B"></strong></div></div>
+          <section class="care-review" aria-labelledby="care-review-heading">
+            <h3 id="care-review-heading">What if your care needs change?</h3>
+            <p>Compare yearly costs using the same plan terms and HSA assumptions. Select a care amount to update the full results. Covered care is the insurer’s allowed amount before insurance pays.</p>
+            <div class="care-grid">
+              <div class="care-line care-labels" aria-hidden="true"><span>Care</span><span>PPO</span><span>HDHP</span><span>Lower by</span></div>
+              <div id="care-options" role="group" aria-label="Compare yearly costs at different amounts of covered care"></div>
+            </div>
+            <div class="care-insight"><h4>Where do the plans break even?</h4><p id="care-crossings"></p></div>
+            <p id="care-cash"></p>
+            <a href="#plan-heading">Change plan details</a> · <a href="#care-heading">Edit care amount</a> · <a id="bill-jump" href="#bill-details">Check an early bill</a>
+          </section>
+          <p class="decision-checks">This is an estimate, not an enrollment recommendation. Before choosing, check that the doctors and facilities you use are in-network, how prescriptions and visits are covered, whether you could handle the bill before savings build up, and the HSA's eligibility and investment fees. The lower cost estimate alone does not decide plan fit.</p>
           <section class="visual-result" aria-labelledby="annual-chart-heading"><h3 id="annual-chart-heading">Annual cost comparison</h3><p>Both bars use the same zero-centered scale; values below zero remain visible as negative.</p><div id="annual-chart" class="chart-bars centered-chart" role="img" aria-label="Annual net cost comparison will appear after calculation"></div><p id="annual-chart-scale" class="chart-scale"></p>
             <div class="table-scroll"><table><caption>What is included in each yearly estimate</caption><thead><tr><th scope="col">Amount</th><th scope="col">Plan A · PPO</th><th scope="col">Plan B · HDHP/HSA</th></tr></thead><tbody>
               <tr><th scope="row">12 monthly premiums</th><td id="premium-A"></td><td id="premium-B"></td></tr>
@@ -192,7 +220,7 @@
         <div class="walkthrough-media">
           <div class="walkthrough-frame">
             <button id="walkthrough-play" class="walkthrough-play" type="button" aria-label="Play video: HDHP vs PPO: Is the Cheaper Plan Really Cheaper?" aria-controls="walkthrough-player" data-video-id="ee2jsxj9HxE" data-video-title="HDHP vs PPO: Is the Cheaper Plan Really Cheaper?">
-              <img src="/assets/health-plan-cover.png" alt="" loading="lazy" decoding="async">
+              <img src="/assets/health-plan-cover.png" width="1280" height="720" alt="" loading="lazy" decoding="async">
               <span>Play video</span>
             </button>
             <div id="walkthrough-player" class="walkthrough-player"></div>
