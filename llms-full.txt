@@ -217,19 +217,19 @@ Description: Compare bear, base and bull stock valuations using EPS growth and f
 
 [Home](https://paulonmoney.com/) / [Tools](https://paulonmoney.com/tools/) / Stock valuation
 
-Free calculator · Investing
+Free stock valuation calculator
 
-### Stock valuation calculator
+### Is This Stock Worth Buying?
 
-What would a share be worth if earnings changed? Enter today’s share price and the last 12 months of earnings per share (EPS). Compare three possible futures side by side.
+Estimate what a stock could be worth, how much you could gain or lose, and the most you could pay to reach your target return.
 
-#### Look up a stock
+#### Look up a stock (optional)
 
 Ticker or exchange and ticker
 
 Look up
 
-Selecting Look up sends the ticker to TradingView to load its widget. Your calculator entries stay here.
+Try AAPL. Select Look up, then type the price and EPS from the quote into step 1. Look up sends the ticker to TradingView. Your calculator entries stay here.
 
 Quote
 
@@ -277,7 +277,7 @@ Start with a base case you can explain using the company’s recent earnings and
 
 Should I enter today’s price or my cost basis?
 
-Use today’s price. The calculator shows what you could gain or lose from here. If you paid $80, the stock trades at $100 and your scenario reaches $120, that’s a 20% gain from today and a 50% gain from your purchase price, before dividends, fees and taxes.
+Enter today’s price for the current P/E and projected return from today. If you own shares, enter your average cost per share in the optional cost basis field. Divide your total cost basis by your share count to get that figure. If you paid $80, the stock trades at $100 and your scenario reaches $120, that’s a 20% gain from today and a 50% gain from your purchase price, before dividends, fees and taxes. Only the return from today is annualized because the calculator doesn’t know when you bought the shares.
 
 How does the annual target work?
 
@@ -291,29 +291,51 @@ When can a P/E valuation be misleading?
 
 A cyclical business can look cheap when profits are unusually high. Try earnings from a more typical year and compare the result. Compare that with a year when profits fell. A low P/E alone can’t tell you which level of earnings will last.
 
-#### Today’s numbers
+#### 1. Enter today’s numbers
 
-Start with the sample values or enter your own. Looking up a ticker leaves these inputs unchanged.
+Replace the examples with the current share price and positive earnings per share (EPS) for the last 12 months. Look for “EPS TTM” in the quote.
 
-Share price ($)
+Current share price ($)
 
 EPS, last 12 months ($)
 
+#### 2. Set your goal
+
+How long would you hold the stock? Enter 10 for a 10% return each year.
+
 Holding period (years)
 
-Annual target (%)
+Target return per year (%)
 
-#### Compare scenarios
+Number of shares
 
-Adjust the annual growth rate and final P/E in each column. These are illustrative assumptions, not forecasts.
+Cost basis per share ($)
+
+Use 1 share for a per-share example. If you already own shares, enter your share count and average cost per share. Otherwise, leave cost basis blank.
+
+#### 3. Review your results
+
+Bear
+
+Base
+
+Bull
+
+**Future share price:**
+
+**Annualized return:**
+
+**Maximum entry price:**
+
+#### 4. Compare and adjust
+
+Try slower growth in Bear, your best estimate in Base and a stronger outcome in Bull. Enter −5 for a 5% yearly drop in EPS. A future P/E of 20 means investors pay $20 for each $1 of earnings. Editing a column updates its summary.
 
 | Scenario | Bear | Base | Bull |
 
-Shares
-
 Reset example
 
-Max entry is the most you could pay per share to reach your annual target. Gain or loss uses the share count above. Returns exclude dividends, fees and taxes.
+Max entry is the most you could pay per share to reach your annual target. Both gain or loss figures use the same share count. Returns exclude dividends, fees and taxes.
 
 Compare other EPS and P/E combinations
 
