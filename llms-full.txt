@@ -56,55 +56,84 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 ---
 
-## About | Paul On Money
+## About Paul On Money | Personal Finance & Investing
 
 Canonical URL: https://paulonmoney.com/about/
 
-Description: What Paul On Money covers and how its explainers use public sources.
+Description: Meet Paul and learn why he started Paul On Money for his kids. Explore personal finance, investing, retirement, insurance and big purchases in plain English.
 
 [Home](https://paulonmoney.com/) / About
 Paul On Money
 
-Money questions. Plain answers.
+About Paul On Money
 
-### Make the moving parts easier to see.
+### Money questions. Plain answers.
 
-Paul On Money explains how a money choice works, gives a useful example, shows the tradeoff that matters, and leaves you with the next thing to check.
+Hi, I’m Paul. I started this channel for my kids, so they'd have somewhere to go with the money questions they keep asking me. Then friends and family started asking too. So here it is, for anyone who wants to learn.
 
-01
-#### Explain the mechanism
+I take one personal finance or investing question at a time, put real numbers to it and show you what could change the answer.
 
-Show what changes the outcome in plain language.
+[Watch Paul On Money on YouTube ↗](https://www.youtube.com/@paulonmoney)
 
-02
-#### Make assumptions visible
+Image: An illustrated Paul inspecting trays of memory chips with a supplier at a loading dock.
 
-Use examples and tools that show what is included and what is left out.
+That’s me buying a million memory chips in [one of my illustrated stories](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/). Thankfully, it’s a hypothetical.
 
-03
-#### Leave the decision with you
+#### How I learned about money
 
-Offer checks and tradeoffs, not a personal recommendation.
+Most of us never talked about money growing up. I didn't either. What I know, I learned the hard way through mistakes, study and a lot of life.
 
-How we explain money
+I'm Paul. I'm in my 50s, and I've been an insurance agent, held a securities license, appraised and sold real estate, been a general manager and a licensed customs broker. Today I'm a data engineer. Every one of those jobs taught me something about money nobody taught me at home.
 
-#### Illustrations make ideas concrete.
+#### The money questions I explore
 
-Visuals help connect the moving parts, from a company's competitive position to the cash left after upkeep.
+##### Retirement planning
+
+Your employer offers a 401(k) match. You also have an IRA and an HSA. Where does the next $100 go, and when can you get it back?
+
+##### Investing in ETFs and stocks
+
+If you own an index fund and buy its biggest stock separately, how much of your money is riding on one company?
+
+##### Stock analysis and valuation
+
+A great business can still be an expensive stock. How fast would earnings have to grow to justify the price you’re paying?
+[Try the stock valuation calculator](https://paulonmoney.com/tools/stock-valuation/)
+
+##### Health insurance and benefits
+
+What happens to the money you save on premiums if you end up in the ER? I look at deductibles, out-of-pocket limits and what your employer puts into an HSA.
+[Compare a PPO and an HDHP](https://paulonmoney.com/tools/health-plan-comparison/)
+
+##### Renting vs. buying a home
+
+Rent and the mortgage payment are identical. So what’s the difference? Start with the down payment, property taxes, repairs and how long you expect to stay.
+
+##### Car loans and everyday spending
+
+The dealer found a way to lower your monthly payment. Did the car get cheaper, or did you just agree to pay for it until your kid starts college?
+
+Inside the videos
+
+#### How I explain investing
+
+“Economic moat” makes a lot more sense when you can see who’s trying to cross it. Here are two ideas I use when I’m looking at a company.
 
 Image: Illustration of a castle behind a moat, showing how a company's competitive advantage can protect it
 
-Economic moat
+Economic moat What keeps a competitor from taking this company’s customers?
 
 Image: Diagram showing operating cash flow minus upkeep spending equals free cash flow
 
-Free cash flow
+Free cash flow How much cash is left after the company invests in its business?
 
-The site does not tell you what to buy or sell, promise an outcome, or replace your own documents and professional advice. Free tool inputs stay in your browser and are not stored.
+#### How I research each question
 
-#### Evidence and privacy
+In the [companion articles](https://paulonmoney.com/articles/), I link to the filings, earnings calls and official guidance behind the numbers. I tell you when I own the stock I’m covering and where I’m making an assumption.
 
-Material facts should link to public sources and carry a check date when the rule or number can change. Company statements, public rules, and analysis stay distinct. If a number or source is missing, it should not be invented.
+Think my estimate is too optimistic? Change it. The [free calculators](https://paulonmoney.com/tools/) let you see what it would take to change the answer. Your inputs stay in your browser.
+
+I'm not a licensed financial professional. I'm sharing my opinions and what I've learned. Do your own research.
 
 Educational information only, not financial, tax, legal, or medical advice.
 

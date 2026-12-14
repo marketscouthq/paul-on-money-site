@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "0e467281c84576bd5add32db717805fd46dd2beb5f884f95f37bb4f0455c15ed",
+  "treeSha256": "d3bb7c95c57104598eab9b19a4db1f879f2d47d9f3a925352b0f35d8469b530e",
   "files": [
     {
       "path": "_headers",
@@ -9,8 +9,8 @@
     },
     {
       "path": "about/index.html",
-      "bytes": 6541,
-      "sha256": "f470fb19f6a82b18ef99eecc51c1f93459d088b244d0b4023d118a1f96505a42"
+      "bytes": 10308,
+      "sha256": "6e9146d655451bcf143ad78b871efa50cc5c746685f4af6be3b27481cfba4de4"
     },
     {
       "path": "analytics.mjs",
@@ -20,32 +20,32 @@
     {
       "path": "articles/hdhp-vs-ppo-cheaper-plan/index.html",
       "bytes": 52858,
-      "sha256": "731a8ca8e373a2a2ff058ae2e92b97891ab1801deb2a21cef2e7067ba59f7512"
+      "sha256": "405e0d8f49189c6bfbc81631227f070d72d7cc67a1316876df61d62ef9d919cb"
     },
     {
       "path": "articles/hmo-vs-ppo/index.html",
       "bytes": 25577,
-      "sha256": "66b5c9b86368762ee2efb4793b3c2a1e02c9e4fb57a1788251428489e44fdaf4"
+      "sha256": "df55ef16e73f352338181a894bde7d41a0ac3bb54c9fa9efb22019f6daa3f68a"
     },
     {
       "path": "articles/hsa-vs-fsa/index.html",
       "bytes": 23182,
-      "sha256": "a4f310997324e54968190805cc0a478c11e59752ae7d8d0e3221e3a8db8b79b5"
+      "sha256": "dbcc5c3bf609819eef7cef0a03f1cfc9a78535e75062ff55a8bd15493f4420e7"
     },
     {
       "path": "articles/index.html",
       "bytes": 11251,
-      "sha256": "f25fe49dc48df57f27ea4132e28881d453cb46de2a1e64670a56499dccb657a4"
+      "sha256": "ac52f0b78a46957aa560f1902e8b09a67b41cad43eb6aceea4c83ce59da0e3c4"
     },
     {
       "path": "articles/micron-stock-analysis-134-billion-contracts/index.html",
       "bytes": 49972,
-      "sha256": "2fffaa11d01fa0ed5766bbe65500834de47f317c74f24d3e443f9527718f9831"
+      "sha256": "1a8e7171cfd188119852fdcfb1783b1eea1b9badc1cd54853bbe4d938024c71f"
     },
     {
       "path": "articles/why-is-nvidia-stock-dropping/index.html",
       "bytes": 51564,
-      "sha256": "0d68b6f86dac7ebf9fbfd58d28febb230b769408b42104f08034dff97c9a4ece"
+      "sha256": "df2df0e1928dcfcf1f2606a6d11e29fedef4538b991e22a67f0a8b61b1816b7b"
     },
     {
       "path": "assets/bill-timing.svg",
@@ -270,17 +270,17 @@
     {
       "path": "index.html",
       "bytes": 17047,
-      "sha256": "46c41488310692d065abdbe96305be6e066178d5690b993ecacb30770a689d39"
+      "sha256": "49603b3594df542e3c904202c9df6febb80e9bd31a96b382707ec74bf0c33e56"
     },
     {
       "path": "llms-full.txt",
-      "bytes": 116435,
-      "sha256": "c5cccf8c2cc35a4fc138bc6e19ba39a5a7294d2f8e0c57ca9d89cefdb9b95a48"
+      "bytes": 118802,
+      "sha256": "56da850485dd4230e5cfca0a02018849d9e41397be3654dda67a9c34da780b74"
     },
     {
       "path": "llms.txt",
-      "bytes": 3037,
-      "sha256": "f659ad6217d015bc23d96c51f0ec42e1b16fa5b80b8662c3720b894f57c7c03e"
+      "bytes": 3155,
+      "sha256": "aaba65eb03326c5e14bd367f993e0492fa1a3ba574a43276d323605b75f146ea"
     },
     {
       "path": "robots.txt",
@@ -289,8 +289,8 @@
     },
     {
       "path": "site.css",
-      "bytes": 38582,
-      "sha256": "abca2bde0de9ce38763a03c090729721d88a69f58d3f4d8521e12a2dfd40cd62"
+      "bytes": 40546,
+      "sha256": "71dffb67e1293e32a8547189ccca470be5b9787a39333122bea5de36742b36cb"
     },
     {
       "path": "site.js",
@@ -305,17 +305,17 @@
     {
       "path": "tools/health-plan-comparison/index.html",
       "bytes": 41696,
-      "sha256": "e0ba9764a19decc23eebb5fb4b18f1032483f475fd1f1a989a60dbd8a85ef6d2"
+      "sha256": "9b12a7291b8c75cedc3fea96b0241de4888389e04f70cb9cd9b95506a50ecc83"
     },
     {
       "path": "tools/index.html",
       "bytes": 5794,
-      "sha256": "ac5671dea584dc0765eb254849fb14735098d71f9e2bee1c5bd03953e87bea22"
+      "sha256": "0938697d626691ca930b0a91ab34f8054db5d4b2c4bb6f771312d592c2857943"
     },
     {
       "path": "tools/stock-valuation/index.html",
       "bytes": 31346,
-      "sha256": "9d432e04ba439c940afc1bb96dfaeb2d0e59d5c13007b9d19d55782ff44352a5"
+      "sha256": "0022633350f2bdec95681ad584dbaa480bb7639b2b11cca444ce2626d15239ca"
     }
   ]
 }
