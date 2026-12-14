@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "eac0f5eaeca1c587ba6a1763ec4318f50300e0de6bc0c81f8d41d947ec4336ef",
+  "treeSha256": "6ad8d44893861b1935cc03d54b439b67c1b821e8baad081a899f21a548668b5a",
   "files": [
     {
       "path": "_headers",
@@ -274,13 +274,13 @@
     },
     {
       "path": "llms-full.txt",
-      "bytes": 109196,
-      "sha256": "b352d882db7c9283e23f2480f26d950060090f4d20a2f0e7f985512b98726129"
+      "bytes": 109761,
+      "sha256": "356d9665a9f48a67ce7066d3fad024adb1c99c97344d3609c777e989f7db0fd3"
     },
     {
       "path": "llms.txt",
-      "bytes": 3011,
-      "sha256": "a532b0d162e194977eb2eb50149cd5d43702280f2285e071619e83a25d173209"
+      "bytes": 3022,
+      "sha256": "aaa232136bb5e6b41af850214e81949585f3f68a7013719746a3d52d63080bbc"
     },
     {
       "path": "robots.txt",
@@ -314,8 +314,8 @@
     },
     {
       "path": "tools/stock-valuation/index.html",
-      "bytes": 15646,
-      "sha256": "7126447b5206dc53a42272fcf452e65088353837ce4d87b98df51273ed4b6ab4"
+      "bytes": 22856,
+      "sha256": "ea29cc18491c5a0d0c95125fb5b5df24ff72013f0f371a412c85abfac6af89e3"
     }
   ]
 }

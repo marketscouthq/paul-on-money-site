@@ -213,7 +213,7 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 Canonical URL: https://paulonmoney.com/tools/stock-valuation/
 
-Description: Estimate a share price with earnings per share and a P/E multiple. Compare scenarios, potential gains or losses and a target purchase price.
+Description: Compare bear, base and bull stock valuations using EPS growth and future P/E. Calculate annualized returns and the price that meets your annual target.
 
 [Home](https://paulonmoney.com/) / [Tools](https://paulonmoney.com/tools/) / Stock valuation
 
@@ -221,57 +221,77 @@ Free calculator · Investing
 
 ### Stock valuation calculator
 
-What would a share be worth if earnings changed? Enter a price, the number of shares and your own assumptions. The starting numbers are a made-up example.
+What would a share be worth if earnings changed? Enter today’s share price and the last 12 months of earnings per share (EPS). Compare three possible futures side by side.
 
-#### Where does $120 come from?
+#### Look up a stock
 
-Suppose a company earns $6 per share over a year. At 20 times earnings, that works out to $6 × 20 = $120 per share.
+Ticker or exchange and ticker
 
-If you paid $100 for each of 10 shares, that’s a $200 gain. At 15 times those same earnings, the shares would be worth $90 each and you’d be down $100.
+Look up
 
-#### How to use the numbers
+Selecting Look up sends the ticker to TradingView to load its widget. Your calculator entries stay here.
+
+Quote
+
+Chart
+
+Clear
+
+Scroll sideways to find EPS. Enter the price and EPS manually.
+
+by TradingView
+
+Quotes may be delayed. Check the company and currency, then enter the figures you want to test in US dollars. The calculator does not import quotes.
+
+#### Why the years matter
+
+A stock that goes from $100 to $120 earns 20% in total. If it takes five years, that’s just 3.71% a year compounded.
+
+To earn 10% a year over those five years, a $100 share would need to reach $161.05.
+
+#### How to read the results
 
 Which earnings should I use?
 
-Use a full year of positive earnings per share (EPS). For a future price, pick a future year and try several earnings estimates. Keep the accounting basis consistent throughout. This method doesn’t work for losses.
+Start with positive earnings per share for the trailing 12 months (TTM). Stick to one earnings basis. Basic and diluted EPS can produce different P/E ratios. For a company losing money, this model won’t give a meaningful valuation.
 
-What does the P/E multiple mean?
+What does future P/E mean?
 
-It’s what buyers would pay per dollar of annual earnings. Change just the multiple to see how the share price can fall even when earnings hold steady. The example multiples are for illustration.
+It’s how many dollars investors might pay for $1 of annual earnings at the end of your holding period. Try today’s P/E as a starting point, then test what happens if investors pay less or more.
 
-How does the return target work?
+How does the annual target work?
 
-Divide the future share price by one plus your target gain as a decimal. For a 20% gain, $120 ÷ 1.20 gives a $100 entry price. The target covers your entire holding period and excludes dividends, fees and taxes.
+We divide each projected price by (1 + annual target as a decimal) raised to the number of years, then round down to cents. This gives the most you could pay today to meet that target if the scenario plays out. Changing the target leaves the projected share price alone.
 
-Start with a purchase price
+#### Today’s numbers
 
-Price paid ($)
+Start with the sample values or enter your own. Looking up a ticker leaves these inputs unchanged.
 
-Shares owned
+Share price ($)
 
-Try an earnings scenario
+EPS, last 12 months ($)
 
-Earnings per share ($)
+Holding period (years)
 
-Future P/E multiple
+Annual target (%)
 
-Target total return (%)
+#### Compare scenarios
 
-Enter 20 for a 20% gain over the full holding period.
+Adjust the annual growth rate and final P/E in each column. These are illustrative assumptions, not forecasts.
 
-Purchase cost
+| Scenario | Bear | Base | Bull |
 
-Future position value
+Shares
 
-Break-even earnings per share
+Reset example
 
-Table: Share price at different earnings and P/E multiples
+Max entry is the most you could pay per share to reach your annual target. Gain or loss uses the share count above. Returns exclude dividends, fees and taxes.
 
-Rows show earnings per share. Columns show the P/E multiple. Select a price to try that combination. Gold marks your selection.
+Compare other EPS and P/E combinations
 
-Reset calculator
+Each row uses one projected EPS. Each column uses a different scenario’s final multiple.
 
-Hypothetical scenarios in US dollars. Excludes dividends, fees and taxes. No live quotes. Your entries stay on this page and leave when you close it.
+All amounts are in US dollars. Your inputs stay on this page.
 
 Educational information only, not financial, tax, legal, or medical advice.
 

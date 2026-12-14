@@ -13,7 +13,7 @@ The full text below is generated from the same published pages and article allow
 ## Tools
 
 - [Free money tools | Paul On Money](https://paulonmoney.com/tools/): Free educational money tools from Paul On Money.
-- [Stock Valuation Calculator | Paul On Money](https://paulonmoney.com/tools/stock-valuation/): Estimate a share price with earnings per share and a P/E multiple. Compare scenarios, potential gains or losses and a target purchase price.
+- [Stock Valuation Calculator | Paul On Money](https://paulonmoney.com/tools/stock-valuation/): Compare bear, base and bull stock valuations using EPS growth and future P/E. Calculate annualized returns and the price that meets your annual target.
 - [PPO vs. HDHP/HSA calculator | Paul On Money](https://paulonmoney.com/tools/health-plan-comparison/): Compare an employer PPO and high-deductible health plan with an HSA using your premiums, plan-approved in-network care, HSA deposits, and bill timing.
 
 ## Blog articles
