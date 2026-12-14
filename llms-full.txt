@@ -209,7 +209,7 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 ---
 
-## Stock Valuation Calculator | Paul On Money
+## Stock Valuation Calculator by EPS and P/E | Paul On Money
 
 Canonical URL: https://paulonmoney.com/tools/stock-valuation/
 
@@ -249,7 +249,19 @@ A stock that goes from $100 to $120 earns 20% in total. If it takes five years, 
 
 To earn 10% a year over those five years, a $100 share would need to reach $161.05.
 
-#### How to read the results
+#### How to calculate a future stock price
+
+Grow earnings per share for each year you plan to hold the stock, then multiply the final year’s EPS by the P/E ratio you think investors will pay.
+
+A $100 stock earning $5 per share trades at 20 times earnings. If EPS grows 10% in one year, it reaches $5.50. At the same 20× multiple, the share price would be $110 .
+
+Now change only the future P/E to 15×. The same $5.50 in earnings gives you $82.50 . Earnings grew 10%, yet the stock fell 17.5%. That’s why you can change growth and P/E separately.
+
+#### Stock valuation calculator FAQ
+
+How do I find a stock’s current P/E ratio?
+
+Divide the share price by the last 12 months of earnings per share. You can look up a ticker above and enter the price and EPS from the quote. The calculator works out the trailing P/E. Quotes may be delayed.
 
 Which earnings should I use?
 
@@ -259,9 +271,25 @@ What does future P/E mean?
 
 It’s how many dollars investors might pay for $1 of annual earnings at the end of your holding period. Try today’s P/E as a starting point, then test what happens if investors pay less or more.
 
+How do I choose bear, base and bull assumptions?
+
+Start with a base case you can explain using the company’s recent earnings and outlook. For the bear case, test slower growth or a lower multiple. For the bull case, ask what would have to improve to justify faster growth or a higher multiple. The starting values are examples for every ticker.
+
+Should I enter today’s price or my cost basis?
+
+Use today’s price. The calculator shows what you could gain or lose from here. If you paid $80, the stock trades at $100 and your scenario reaches $120, that’s a 20% gain from today and a 50% gain from your purchase price, before dividends, fees and taxes.
+
 How does the annual target work?
 
 We divide each projected price by (1 + annual target as a decimal) raised to the number of years, then round down to cents. This gives the most you could pay today to meet that target if the scenario plays out. Changing the target leaves the projected share price alone.
+
+What’s the difference between annualized and total return?
+
+Total return here measures the full price change over your holding period. Annualized return is the constant yearly rate that would produce that change through compounding. The two match over one year. For longer periods, compare the annualized figure with your annual target.
+
+When can a P/E valuation be misleading?
+
+A cyclical business can look cheap when profits are unusually high. Try earnings from a more typical year and compare the result. Compare that with a year when profits fell. A low P/E alone can’t tell you which level of earnings will last.
 
 #### Today’s numbers
 
