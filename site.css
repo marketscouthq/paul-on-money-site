@@ -331,10 +331,12 @@ dialog:modal{overscroll-behavior:contain}
 
 /* About Paul */
 .meet-paul h1{font-size:clamp(36px,5.1vw,64px)}
-.meet-paul{display:grid;grid-template-columns: .9fr 1.1fr;align-items:center;gap:5%;padding:26px 0 44px}
+.meet-paul{display:grid;grid-template-columns: 1.35fr 1fr;align-items:center;gap:5%;padding:26px 0 44px}
 .meet-paul .about-intro,.meet-paul figure{margin:0;padding:0}
-.meet-paul img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:6px 6px var(--sun)}
-.meet-paul figcaption{margin-top:20px;color:var(--muted);font-size:14px}
+.meet-paul figure{position:relative;isolation:isolate;width:min(100%,380px);justify-self:center}
+.meet-paul figure::before{content:"";position:absolute;z-index:-1;inset:14% 0 auto;aspect-ratio:1;border-radius:50%;background:var(--sun)}
+.meet-paul img{display:block;width:100%;height:auto}
+
 .paul-watch{display:inline-block;background:var(--ink);color:white;font-weight:800;text-decoration:none;padding:12px 18px;border-radius:8px;margin-top:6px}
 .paul-watch span{color:var(--sun)}
 .paul-watch:hover{background:#28446e}
@@ -352,7 +354,8 @@ dialog:modal{overscroll-behavior:contain}
 @media(max-width:800px){.paul-story{grid-template-columns:1fr;gap:16px}}
 [data-page-id="about"] main a:not(.paul-watch):hover{text-decoration-color:#ae6400}
 .paul-sources p{max-width:76ch}
-@media(max-width:800px){.meet-paul{grid-template-columns:1fr;gap:26px;padding:18px 0 30px}.about-principles,.artwork-heading,.artwork-grid{grid-template-columns:1fr}.artwork-heading{gap:12px}}
+@media(max-width:800px){.meet-paul figure{max-width:280px}
+.meet-paul{grid-template-columns:1fr;gap:26px;padding:18px 0 30px}.about-principles,.artwork-heading,.artwork-grid{grid-template-columns:1fr}.artwork-heading{gap:12px}}
 .paul-topics .about-principles article{display:block}
 
 .mast{background:#fff8ec;color:#14213d;border-bottom:1px solid #14213d30;font:500 16px/1.65 Manrope,system-ui,sans-serif}
