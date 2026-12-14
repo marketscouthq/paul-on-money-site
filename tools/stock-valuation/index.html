@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<title>Stock Valuation Calculator | Paul On Money</title><meta name="description" content="Estimate a share price with earnings per share and a P/E multiple. Compare scenarios, potential gains or losses and a target purchase price."><link rel="canonical" href="https://paulonmoney.com/tools/stock-valuation/">  <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/bric.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="Paul On Money"><meta property="og:title" content="Stock Valuation Calculator | Paul On Money"><meta property="og:description" content="Estimate a share price with earnings per share and a P/E multiple. Compare scenarios, potential gains or losses and a target purchase price."><meta property="og:url" content="https://paulonmoney.com/tools/stock-valuation/"><meta property="og:image" content="https://paulonmoney.com/assets/free-cash-flow.png"><meta property="og:image:alt" content="Cash flow illustration"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="720"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Stock Valuation Calculator | Paul On Money"><meta name="twitter:description" content="Estimate a share price with earnings per share and a P/E multiple. Compare scenarios, potential gains or losses and a target purchase price."><meta name="twitter:image" content="https://paulonmoney.com/assets/free-cash-flow.png"><meta name="twitter:image:alt" content="Cash flow illustration">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://paulonmoney.com/#organization","name":"Paul On Money","url":"https://paulonmoney.com/"},{"@type":"BreadcrumbList","@id":"https://paulonmoney.com/tools/stock-valuation/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://paulonmoney.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://paulonmoney.com/tools/"},{"@type":"ListItem","position":3,"name":"Stock valuation","item":"https://paulonmoney.com/tools/stock-valuation/"}]},{"@type":"WebApplication","@id":"https://paulonmoney.com/tools/stock-valuation/#application","name":"Stock valuation calculator","description":"Estimate a share price with earnings per share and a P/E multiple. Compare scenarios, potential gains or losses and a target purchase price.","url":"https://paulonmoney.com/tools/stock-valuation/","applicationCategory":"FinanceApplication","operatingSystem":"Any","isAccessibleForFree":true,"publisher":{"@id":"https://paulonmoney.com/#organization"}},{"@type":"WebPage","@id":"https://paulonmoney.com/tools/stock-valuation/#webpage","url":"https://paulonmoney.com/tools/stock-valuation/","name":"Stock Valuation Calculator | Paul On Money","description":"Estimate a share price with earnings per share and a P/E multiple. Compare scenarios, potential gains or losses and a target purchase price.","inLanguage":"en","isPartOf":{"@id":"https://paulonmoney.com/#website"},"publisher":{"@id":"https://paulonmoney.com/#organization"},"breadcrumb":{"@id":"https://paulonmoney.com/tools/stock-valuation/#breadcrumb"},"mainEntity":{"@id":"https://paulonmoney.com/tools/stock-valuation/#application"}}]}</script>
+  <script type="module" src="/analytics.mjs?v=8910d92dfe8b"></script>
+</head>
+<body data-page-id="stock-valuation" data-page-label="Stock valuation"><a class="skip" href="#main">Skip to content</a><div class="shell">
+<header class="topbar"><div class="topbar-inner"><a class="wordmark" href="/" aria-label="Paul On Money home">Paul On <em>Money</em></a><nav class="nav" aria-label="Main navigation"><a href="/articles/">Blog Articles</a><a href="/tools/">Tools</a><a href="/about/">About</a></nav></div></header>
+
+<main id="main">
+<div class="page-head"><div class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Stock valuation</div></div>
+<style>
+.stock-layout{display:grid;grid-template-columns: .8fr 1.2fr;gap:clamp(28px,5vw,78px);margin:42px 0;align-items:start}
+.stock-layout h1{font:800 clamp(42px,5vw,70px)/1.01 Bricolage,system-ui;letter-spacing:-.05em;margin:15px 0 20px}
+.stock-layout h2{font:800 26px/1.12 Bricolage,system-ui;letter-spacing:-.03em}
+.stock-layout aside{border-left:5px solid var(--sun);padding:2px 22px;background:#fff;border-radius:4px;margin-top:26px}
+.stock-layout details{border-top:1px solid var(--line);padding:15px 0}
+.stock-layout summary{font-weight:800;cursor:pointer}
+.stock-layout summary:focus-visible{outline:3px solid #1260a0}
+.stock-layout>div{min-width:0}
+#pomcalc .fields input{font-size:16px}
+@media(max-width:850px){.stock-layout{grid-template-columns:1fr;margin:24px 0;gap:18px}.stock-layout>div:first-child{display:contents}.stock-layout .explanation{order:3}.stock-layout h1{font-size:42px}.stock-layout p{margin-bottom:10px}}
+</style>
+<div class="stock-layout">
+<div><div><p class="eyebrow">Free calculator · Investing</p>
+<h1>Stock valuation calculator</h1>
+<p>What would a share be worth if earnings changed? Enter a price, the number of shares and your own assumptions. The starting numbers are a made-up example.</p></div>
+<div class="explanation"><aside><h2>Where does $120 come from?</h2>
+<p>Suppose a company earns $6 per share over a year. At 20 times earnings, that works out to <strong>$6 × 20 = $120</strong> per share.</p>
+<p>If you paid $100 for each of 10 shares, that’s a $200 gain. At 15 times those same earnings, the shares would be worth $90 each and you’d be down $100.</p></aside>
+<h2>How to use the numbers</h2>
+<details><summary>Which earnings should I use?</summary><p>Use a full year of positive earnings per share (EPS). For a future price, pick a future year and try several earnings estimates. Keep the accounting basis consistent throughout. This method doesn’t work for losses.</p></details>
+<details><summary>What does the P/E multiple mean?</summary><p>It’s what buyers would pay per dollar of annual earnings. Change just the multiple to see how the share price can fall even when earnings hold steady. The example multiples are for illustration.</p></details>
+<details><summary>How does the return target work?</summary><p>Divide the future share price by one plus your target gain as a decimal. For a 20% gain, $120 ÷ 1.20 gives a $100 entry price. The target covers your entire holding period and excludes dividends, fees and taxes.</p></details></div></div>
+<style>
+#pomcalc{background:white;color:#14213d;border:1px solid #c6cfdb;border-radius:18px;overflow:hidden;font:500 16px/1.5 Manrope,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+#pomcalc *{box-sizing:border-box;min-width:0}
+#pomcalc .pad{padding:clamp(14px,3vw,26px)}
+#pomcalc .strip{background:#14213d;color:white;border-bottom:5px solid #ffc233}
+#pomcalc .eyebrow{color:#ffd161;font-size:13px;letter-spacing:.09em;text-transform:uppercase;font-weight:800}
+#pomcalc .big{font:800 clamp(34px,6vw,52px)/1.2 Bricolage,system-ui;letter-spacing:-.03em;overflow-wrap:anywhere}
+#pomcalc .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 16px}
+#pomcalc .fields,#pomcalc .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:18px}
+#pomcalc .stats{background:#edf2fa;padding:16px;border-radius:12px;font-size:14px}
+#pomcalc strong{display:block;font:800 22px/1.4 Bricolage,system-ui;overflow-wrap:anywhere}
+#pomcalc label{font-size:14px;font-weight:800;display:flex;flex-direction:column;justify-content:space-between;gap:5px}
+#pomcalc button,#pomcalc input{font:700 16px Manrope,system-ui;min-height:44px;border:1px solid #8491a6;border-radius:9px;color:#14213d;background:white;padding:8px 12px}
+#pomcalc input{width:100%}
+#pomcalc button{cursor:pointer;flex:1 0 auto}
+#pomcalc button[aria-pressed=true]{background:#ffc233;border-color:#14213d}
+#pomcalc button:hover{border-color:#14213d;box-shadow:inset 0 0 0 1px #14213d}
+#pomcalc :focus-visible{outline:3px solid #0964bc;outline-offset:2px}
+#pomcalc [aria-invalid=true]{border:2px solid #a12528}
+#pomcalc .note,#pomcalc .err{font-size:14px;margin:8px 0 12px;line-height:1.55}
+#pomcalc .err{color:#98251a;font-weight:700}
+#pomcalc .err:empty{margin:0}
+#pomcalc table{width:100%;min-width:0;table-layout:fixed;font-size:clamp(12px,2.4vw,16px);margin:0;border-collapse:separate;border-spacing:3px}
+#pomcalc th,#pomcalc td{color:#14213d;text-align:center;padding:5px 1px;background:#edf2fa;white-space:normal;overflow-wrap:anywhere;border:0;border-radius:5px}
+#pomcalc td{background:white;padding:0}
+#pomcalc td button{font-size:inherit;width:100%;padding:4px 0;overflow-wrap:anywhere;border:1px solid #bdc9db}
+#pomcalc caption{text-align:left;font-weight:800;padding:0 0 8px;color:#14213d}
+#pomcalc [hidden]{display:none}
+@media(max-width:500px){#pomcalc .fields,#pomcalc .stats{gap:10px}#pomcalc .stats{grid-template-columns:1fr}#pomcalc label{font-size:13px}#pomcalc input{padding:6px}#pomcalc .row button{font-size:14px}}
+</style>
+<div id="pomcalc">
+<noscript>Enable JavaScript to change the inputs. The worked example explains the calculation.</noscript>
+<div hidden id="pc-ui">
+<div class="strip pad" aria-live="polite" aria-atomic="true"><div class="eyebrow" id="pc-heading"></div><div class="big" id="pc-price"></div><div id="pc-gain"></div></div>
+<div class="pad">
+<b>Start with a purchase price</b>
+<div id="pc-entries" class="row"></div>
+<div class="fields"><label>Price paid ($)<input id="pc-cost"></label><label>Shares owned<input id="pc-count"></label></div>
+<b>Try an earnings scenario</b>
+<div class="row" id="pc-cases"></div>
+<div class="fields"><label>Earnings per share ($)<input id="pc-eps"></label><label>Future P/E multiple<input id="pc-pe"></label><label>Target total return (%)<input id="pc-target"></label><div class="note">Enter 20 for a 20% gain over the full holding period.</div></div>
+<div class="err" id="pc-error" role="alert"></div>
+<div id="pc-results">
+<div class="stats"><div>Purchase cost<strong id="pc-invested"></strong></div><div>Future position value<strong id="pc-value"></strong></div><div>Break-even earnings per share<strong id="pc-even"></strong></div><div id="pc-limit"></div></div>
+<div id="pc-explain" class="note"></div>
+<table><caption>Share price at different earnings and P/E multiples</caption><thead id="pc-head"></thead><tbody id="pc-body"></tbody></table>
+<div class="note">Rows show earnings per share. Columns show the P/E multiple. Select a price to try that combination. Gold marks your selection.</div>
+</div>
+<div class="row"><button type="button" id="pc-reset">Reset calculator</button></div>
+<div class="note">Hypothetical scenarios in US dollars. Excludes dividends, fees and taxes. No live quotes. Your entries stay on this page and leave when you close it.</div>
+</div></div></div>
+<script>
+(()=>{
+const cfg={"symbol":"Stock","year":"Hypothetical","price":100,"shares":10,"target":20,"entries":{"Example":100},"cases":{"Lower":[4,15],"Base":[6,20],"Higher":[8,25]}}, el=id=>document.getElementById('pc-'+id)
+const money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'})
+const button=(label,fn)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;return b}
+const inputs=['cost','count','eps','pe','target'].map(el)
+const limits=[[.01,1000000],[.0001,1000000],[.01,100000],[.01,1000],[0,10000]]
+inputs.forEach((f,i)=>{f.type='number';f.step='any';f.min=limits[i][0];f.max=limits[i][1];f.inputMode='decimal';f.autocomplete='off';f.setAttribute('aria-describedby','pc-error');f.oninput=update})
+const [cost,count,eps,pe,target]=inputs
+el('heading').textContent=cfg.symbol+' • '+cfg.year+' scenario price'
+function setCase(e,m){eps.value=e;pe.value=m;update()}
+for(const [name,v] of Object.entries(cfg.entries))el('entries').append(button(name+' · '+money(v),()=>{cost.value=v;update()}))
+for(const [name,v] of Object.entries(cfg.cases))el('cases').append(button(name,()=>setCase(...v)))
+function vals(i){return [...new Set(Object.values(cfg.cases).map(x=>x[i]))].sort((a,b)=>a-b)}
+const grid=[]
+function makeGrid(e,m){
+ const rows=vals(0),cols=vals(1)
+ if(!rows.includes(e))rows.push(e)
+ if(!cols.includes(m))cols.push(m)
+ rows.sort((a,b)=>a-b);cols.sort((a,b)=>a-b)
+ const key=JSON.stringify([rows,cols])
+ if(el('body').dataset.key!==key){
+ el('body').dataset.key=key;grid.length=0
+ el('head').replaceChildren();el('body').replaceChildren()
+ const head=el('head').insertRow()
+ function th(row,s,scope){const t=document.createElement('th');t.scope=scope;t.textContent=s;row.append(t)}
+ th(head,'EPS','col');cols.forEach(x=>th(head,x+'×','col'))
+ rows.forEach(x=>{const tr=el('body').insertRow();th(tr,money(x),'row');cols.forEach(y=>{
+ const b=button(money(x*y),()=>setCase(x,y));b.setAttribute('aria-label',money(x)+' earnings at '+y+' times gives '+money(x*y));tr.insertCell().append(b);grid.push([x,y,b])
+ })})}
+ grid.forEach(([x,y,b])=>b.setAttribute('aria-pressed',x===e&&y===m))
+}
+function update(){
+ const bad=[]
+ inputs.forEach((f,i)=>{const invalid=!f.value||!f.validity.valid||!Number.isFinite(f.valueAsNumber);f.setAttribute('aria-invalid',invalid);if(invalid)bad.push(f.parentElement.textContent+' must be between '+f.min+' and '+f.max+'.')})
+ const [c,n,e,m,t]=inputs.map(f=>f.valueAsNumber)
+ ;[...el('entries').children].forEach((b,i)=>b.setAttribute('aria-pressed',Object.values(cfg.entries)[i]===c))
+ ;[...el('cases').children].forEach((b,i)=>{const v=Object.values(cfg.cases)[i];b.setAttribute('aria-pressed',v[0]===e&&v[1]===m)})
+ el('error').textContent=bad.join(' ');el('results').hidden=!!bad.length
+ if(bad.length){el('price').textContent='—';el('gain').textContent='Check the highlighted inputs.';return}
+ const price=e*m,gain=(price-c)*n,r=(price/c-1)*100,limit=Math.floor((price*100/(1+t/100))+1e-8)/100
+ el('price').textContent=money(price)
+ el('gain').textContent=(gain>=0?'Gain ':'Loss ')+money(Math.abs(gain))+' ('+(r>0?'+':'')+r.toFixed(2)+'%)'
+ el('invested').textContent=money(c*n);el('value').textContent=money(price*n);el('even').textContent=money(c/m)
+ const line=document.createElement('strong');line.textContent=money(limit);el('limit').replaceChildren('Max price for '+t+'% return',line)
+ el('explain').textContent=money(e)+' × '+m+' = '+money(price)+' per share. To break even, divide your cost per share by '+m+'. For your target, divide the scenario price by '+(1+t/100).toFixed(4).replace(/0+$/,'').replace(/\.$/,'')+' and round down to the nearest cent.'
+ makeGrid(e,m)
+}
+function reset(){cost.value=cfg.price;count.value=cfg.shares;target.value=cfg.target;setCase(...cfg.cases.Base)}
+el('reset').onclick=reset;reset();el('ui').hidden=false
+})()
+</script>
+
+</div></main>
+<footer class="foot"><div class="foot-inner"><p class="disclaimer">Educational information only, not financial, tax, legal, or medical advice.</p><p>© 2026 Paul On Money · <a href="/about/">About</a></p><p class="usage-note">Google Analytics uses its standard pseudonymous browser identifier to measure page views and broad article, video, and tool actions. Calculator entries, results, entered text, and health or financial details are not sent.</p></div></footer></div></body></html>

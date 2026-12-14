@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "c565dcc1ca51edcaf7ab52f4a899880cdcfaf07c76407742c1502a6f4953c646",
+  "treeSha256": "eac0f5eaeca1c587ba6a1763ec4318f50300e0de6bc0c81f8d41d947ec4336ef",
   "files": [
     {
       "path": "_headers",
@@ -19,18 +19,18 @@
     },
     {
       "path": "articles/hdhp-vs-ppo-cheaper-plan/index.html",
-      "bytes": 51653,
-      "sha256": "962d2fbfa3a5d1225bd5b04de908ab45dae1bb4bf3a44e3079103a36030ace86"
+      "bytes": 52290,
+      "sha256": "da58df22979555caa14e7804cb9b8fa00841f643b80c0f7f330a8d0ba01879e6"
     },
     {
       "path": "articles/hmo-vs-ppo/index.html",
-      "bytes": 24340,
-      "sha256": "a1ec45abf1c68270a34703cecfb8bc414498914d85e863acf2c8ff194f84c748"
+      "bytes": 25009,
+      "sha256": "789113a8f49574075f7d5c89823c4470d9f2d76a89eae8a9ed615b7e5b274835"
     },
     {
       "path": "articles/hsa-vs-fsa/index.html",
-      "bytes": 21950,
-      "sha256": "dfadd9c87eefbef3ad13d549b961de1fa1c4783118a5e1df8d16385c0bf310e9"
+      "bytes": 22614,
+      "sha256": "4c0e8b6df23f9ce6ed4b1963b226df9e50a54ea47ac3fba332dafcd5fd9d7780"
     },
     {
       "path": "articles/index.html",
@@ -39,13 +39,13 @@
     },
     {
       "path": "articles/micron-stock-analysis-134-billion-contracts/index.html",
-      "bytes": 33948,
-      "sha256": "81b6ef864aef2f76faf969e854ee043c0e6079c2c2267633260c5c1938a336ae"
+      "bytes": 34370,
+      "sha256": "691da8f1b2d8b27d7ad6db5f6d81497b231e11dbbead09d79c140a2a84b8882e"
     },
     {
       "path": "articles/why-is-nvidia-stock-dropping/index.html",
-      "bytes": 35304,
-      "sha256": "504e820faa90de45b8f4140e1c81202dbcad7415a103b2b3df92776d67aa877a"
+      "bytes": 35918,
+      "sha256": "2124cc4dc55c1a4906f5e1e017d44d02f3a4480a495ce6a47667988f5f1ede8c"
     },
     {
       "path": "assets/bill-timing.svg",
@@ -269,18 +269,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 6947,
-      "sha256": "5bb4d1b74353bbeefebe800a8da79cb61daf50cb7584c14fff163cf793793763"
+      "bytes": 17857,
+      "sha256": "f3e440eb5332c5f06e0b171497b91daa99561ee057b3e420542d75b625819cfe"
     },
     {
       "path": "llms-full.txt",
-      "bytes": 104747,
-      "sha256": "99eba24334ee92fa34e47b1e3064e562fa3a1a756576548e39e29c266b33720f"
+      "bytes": 109196,
+      "sha256": "b352d882db7c9283e23f2480f26d950060090f4d20a2f0e7f985512b98726129"
     },
     {
       "path": "llms.txt",
-      "bytes": 2723,
-      "sha256": "65dfc39afe5a7b15ff543054e94835568c6e886f039ec7068b32b473d86c8497"
+      "bytes": 3011,
+      "sha256": "a532b0d162e194977eb2eb50149cd5d43702280f2285e071619e83a25d173209"
     },
     {
       "path": "robots.txt",
@@ -289,18 +289,18 @@
     },
     {
       "path": "site.css",
-      "bytes": 37503,
-      "sha256": "eeb220b85805082ee49a7d2869603961e8e24958ca49fa7c10766999b1a1dc4f"
+      "bytes": 37736,
+      "sha256": "6e7ee3357fac6eb6048101024ff86aeb0fd40699fbddc4d0cb353a13642a2f18"
     },
     {
       "path": "site.js",
-      "bytes": 1065,
-      "sha256": "bd168417c8be4f14e6016b44a56b1688097f12574d4e65128c7d93ededcdaebd"
+      "bytes": 2556,
+      "sha256": "0b394a0db69ad77a3865f72cab3c97a183e84e80023e9b198ea69dfc5223a091"
     },
     {
       "path": "sitemap.xml",
-      "bytes": 815,
-      "sha256": "42a236180e2fda0d584bd67f31229e8160348e7f1eed6c7ce1748f9a67b67f2a"
+      "bytes": 886,
+      "sha256": "6dda35a79a3f7c0308e7efe366c53585e3745c8017aa7b7b61659a605461ada4"
     },
     {
       "path": "tools/health-plan-comparison/index.html",
@@ -309,8 +309,13 @@
     },
     {
       "path": "tools/index.html",
-      "bytes": 4626,
-      "sha256": "03ad4d9e7640b136d703e1936c02f1224c2b3dadb404b17316fa9b4a6bfeb8eb"
+      "bytes": 5214,
+      "sha256": "94ce7e69f398c9289d8ddb9528b2099376c48dbdc5f0aa7b1277228ed65031b6"
+    },
+    {
+      "path": "tools/stock-valuation/index.html",
+      "bytes": 15646,
+      "sha256": "7126447b5206dc53a42272fcf452e65088353837ce4d87b98df51273ed4b6ab4"
     }
   ]
 }

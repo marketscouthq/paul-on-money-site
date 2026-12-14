@@ -6,13 +6,14 @@ The full text below is generated from the same published pages and article allow
 
 ## Pages
 
-- [Paul On Money — Money questions. Plain answers.](https://paulonmoney.com/): Plain-English money explainers, practical tools, and public sources to check for yourself.
+- [Paul On Money — Stock analysis, personal finance and calculators](https://paulonmoney.com/): Watch Paul break down stocks and everyday money decisions. Read the sources and test your own numbers with free calculators.
 - [About | Paul On Money](https://paulonmoney.com/about/): What Paul On Money covers and how its explainers use public sources.
 - [Blog Articles | Paul On Money](https://paulonmoney.com/articles/): Public-source companion articles and videos from Paul On Money.
 
 ## Tools
 
 - [Free money tools | Paul On Money](https://paulonmoney.com/tools/): Free educational money tools from Paul On Money.
+- [Stock Valuation Calculator | Paul On Money](https://paulonmoney.com/tools/stock-valuation/): Estimate a share price with earnings per share and a P/E multiple. Compare scenarios, potential gains or losses and a target purchase price.
 - [PPO vs. HDHP/HSA calculator | Paul On Money](https://paulonmoney.com/tools/health-plan-comparison/): Compare an employer PPO and high-deductible health plan with an HSA using your premiums, plan-approved in-network care, HSA deposits, and bill timing.
 
 ## Blog articles

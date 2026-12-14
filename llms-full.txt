@@ -2,54 +2,51 @@
 
 > Generated from the canonical public build. This file covers every page route in the current sitemap and excludes unpublished article records.
 
-## Paul On Money — Money questions. Plain answers.
+## Paul On Money — Stock analysis, personal finance and calculators
 
 Canonical URL: https://paulonmoney.com/
 
-Description: Plain-English money explainers, practical tools, and public sources to check for yourself.
+Description: Watch Paul break down stocks and everyday money decisions. Read the sources and test your own numbers with free calculators.
 
-Money questions. Plain answers. Paul On Money
+Latest episode Dec 14, 2026
 
-Start with the choice in front of you
+### Can $134B in contracts protect Micron’s profits?
 
-### What money decision is on your table?
+Micron can sell every chip it promised and still make less money. I’ll show you how with a million chips and one very expensive email.
 
-One real question at a time. Understand the mechanism, see what could change it, and know what to check next.
+[Watch video](https://www.youtube.com/watch?v=cjCGRFpEDhE)
+[Read article →](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/)
 
-Image: Illustration of a person weighing the costs of a high-deductible health plan and a PPO
+[Image: A chip supplier and Paul inspect trays of memory chips at a loading dock. 10:04](https://www.youtube.com/watch?v=cjCGRFpEDhE)
 
-PPO or HDHP? Compare the whole plan
+#### Free calculators
+[Stock valuation ↗](https://paulonmoney.com/tools/stock-valuation/)[Health plan comparison ↗](https://paulonmoney.com/tools/health-plan-comparison/)
+
+#### Latest stories
+
+All
+
+Stock analysis
+
+Personal finance
+
+[10:04 Stock analysis Dec 14, 2026 Micron Stock Analysis: Can $134B in Contracts Protect MU’s Profits?](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/)
+
+[13:46 Stock analysis Dec 12, 2026 Why Is Nvidia Stock Dropping After a 47% Crash?](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/)
+
+[10:11 Personal finance Nov 16, 2026 HSA vs FSA: Which One Makes Sense for You?](https://paulonmoney.com/articles/hsa-vs-fsa/)
+
+[14:27 Personal finance Nov 16, 2026 HMO vs PPO: Which Rules Can You Live With?](https://paulonmoney.com/articles/hmo-vs-ppo/)
+
+[15:48 Personal finance Oct 17, 2026 HDHP vs PPO: Is the Cheaper Plan Really Cheaper?](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/)
+
+[Browse all articles →](https://paulonmoney.com/articles/)
 
 What are you trying to figure out?
 
 Find the path ↗
 
-This site currently has a free health-plan comparison tool. Questions stay in this browser and are not sent or saved.
-
-Question
-path 01
-
-Work benefits · free tool
-
-#### Two plan names. One decision to check.
-
-Compare yearly premiums and your share of covered care, then check the plan details that a simple estimate cannot see.
-[Open the PPO vs. HDHP/HSA comparison →](https://paulonmoney.com/tools/health-plan-comparison/)
-
-1
-Understand the mechanism See premiums, deductible, coinsurance, and the cap.
-
-2
-Check what could change it Plan rules and deposit timing still matter.
-
-3
-Try your own numbers Blank inputs. Nothing is saved.
-
-#### A money answer should leave you with a next check.
-
-That means showing how the choice works, what can change the result, and which source or plan detail to verify. No magic verdict. Your decision stays yours.
-
-[Browse money articles and videos](https://paulonmoney.com/articles/)[Compare work health plans](https://paulonmoney.com/tools/health-plan-comparison/)
+Questions stay in this browser and are not sent or saved.
 
 Educational information only, not financial, tax, legal, or medical advice. Check current rules and your own documents before making a decision.
 
@@ -188,7 +185,13 @@ Free tools
 
 ### Make the tradeoff visible.
 
-Tools start blank. Enter only what you need; calculations run in this browser and do not save your entries.
+Compare a stock price or two health plans. Your numbers stay in this browser.
+
+Investing
+#### Stock valuation calculator
+
+Test how earnings and a P/E multiple change a share price. See the gain or loss on your shares and the price that would meet your target return.
+[Estimate a stock price →](https://paulonmoney.com/tools/stock-valuation/)
 
 Health insurance · 2027 HSA limits
 #### PPO vs. HDHP/HSA calculator
@@ -196,7 +199,79 @@ Health insurance · 2027 HSA limits
 Estimate yearly premiums and covered-care costs, then check one bill against the HSA and other savings available by its due date.
 [Open calculator →](https://paulonmoney.com/tools/health-plan-comparison/)
 
-This estimate uses a simplified deductible and coinsurance model. Your plan documents control; the tool is not an enrollment recommendation.
+The health plan comparison uses a simplified deductible and coinsurance model. Your plan documents control; the tool is not an enrollment recommendation.
+
+Educational information only, not financial, tax, legal, or medical advice.
+
+© 2026 Paul On Money · [About](https://paulonmoney.com/about/)
+
+Google Analytics uses its standard pseudonymous browser identifier to measure page views and broad article, video, and tool actions. Calculator entries, results, entered text, and health or financial details are not sent.
+
+---
+
+## Stock Valuation Calculator | Paul On Money
+
+Canonical URL: https://paulonmoney.com/tools/stock-valuation/
+
+Description: Estimate a share price with earnings per share and a P/E multiple. Compare scenarios, potential gains or losses and a target purchase price.
+
+[Home](https://paulonmoney.com/) / [Tools](https://paulonmoney.com/tools/) / Stock valuation
+
+Free calculator · Investing
+
+### Stock valuation calculator
+
+What would a share be worth if earnings changed? Enter a price, the number of shares and your own assumptions. The starting numbers are a made-up example.
+
+#### Where does $120 come from?
+
+Suppose a company earns $6 per share over a year. At 20 times earnings, that works out to $6 × 20 = $120 per share.
+
+If you paid $100 for each of 10 shares, that’s a $200 gain. At 15 times those same earnings, the shares would be worth $90 each and you’d be down $100.
+
+#### How to use the numbers
+
+Which earnings should I use?
+
+Use a full year of positive earnings per share (EPS). For a future price, pick a future year and try several earnings estimates. Keep the accounting basis consistent throughout. This method doesn’t work for losses.
+
+What does the P/E multiple mean?
+
+It’s what buyers would pay per dollar of annual earnings. Change just the multiple to see how the share price can fall even when earnings hold steady. The example multiples are for illustration.
+
+How does the return target work?
+
+Divide the future share price by one plus your target gain as a decimal. For a 20% gain, $120 ÷ 1.20 gives a $100 entry price. The target covers your entire holding period and excludes dividends, fees and taxes.
+
+Start with a purchase price
+
+Price paid ($)
+
+Shares owned
+
+Try an earnings scenario
+
+Earnings per share ($)
+
+Future P/E multiple
+
+Target total return (%)
+
+Enter 20 for a 20% gain over the full holding period.
+
+Purchase cost
+
+Future position value
+
+Break-even earnings per share
+
+Table: Share price at different earnings and P/E multiples
+
+Rows show earnings per share. Columns show the P/E multiple. Select a price to try that combination. Gold marks your selection.
+
+Reset calculator
+
+Hypothetical scenarios in US dollars. Excludes dividends, fees and taxes. No live quotes. Your entries stay on this page and leave when you close it.
 
 Educational information only, not financial, tax, legal, or medical advice.
 
@@ -492,6 +567,8 @@ Paul On Money · health-plan guide
 ### HDHP vs PPO: Is the Cheaper Plan Really Cheaper?
 
 Compare monthly premiums, covered-care costs, employer HSA money, tax rules, and bill timing before choosing a health plan.
+
+By [Paul On Money](https://paulonmoney.com/about/)
 
 Image: Paper-cut illustration of two health-plan folders, a medical bill, and an HSA reserve bridging the gap.
 
@@ -798,6 +875,12 @@ Evidence checked 2026-10-17
 
 Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
 
+#### Related reading
+
+- [HSA vs FSA: Which One Makes Sense for You?](https://paulonmoney.com/articles/hsa-vs-fsa/)
+
+- [HMO vs PPO: Which Rules Can You Live With?](https://paulonmoney.com/articles/hmo-vs-ppo/)
+
 Educational information only, not financial, tax, legal, or medical advice.
 
 © 2026 Paul On Money
@@ -820,6 +903,8 @@ Paul On Money · health-plan guide
 ### HMO vs PPO: Which Rules Can You Live With?
 
 Compare HMO and PPO networks, specialist referrals, prior approval and total costs. Four practical questions to ask before choosing your health plan.
+
+By [Paul On Money](https://paulonmoney.com/about/)
 
 Image: Text card with a yellow background reading Open Enrollment, HMO or PPO?, and Paul on Money in dark navy letters.
 
@@ -990,6 +1075,12 @@ Evidence checked 2026-11-16
 
 Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
 
+#### Related reading
+
+- [HSA vs FSA: Which One Makes Sense for You?](https://paulonmoney.com/articles/hsa-vs-fsa/)
+
+- [HDHP vs PPO: Is the Cheaper Plan Really Cheaper?](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/)
+
 Educational information only, not financial, tax, legal, or medical advice.
 
 © 2026 Paul On Money
@@ -1012,6 +1103,8 @@ Paul On Money · health-plan guide
 ### HSA vs FSA: Which One Makes Sense for You?
 
 HSA or FSA? Start with eligibility, then compare tax benefits, rollover rules, access to money and the medical bills you actually expect.
+
+By [Paul On Money](https://paulonmoney.com/about/)
 
 Image: Text card reading HSA vs FSA, Check this first, Paul on Money, in navy lettering on a yellow background.
 
@@ -1144,6 +1237,12 @@ Evidence checked 2026-11-16
 
 Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
 
+#### Related reading
+
+- [HMO vs PPO: Which Rules Can You Live With?](https://paulonmoney.com/articles/hmo-vs-ppo/)
+
+- [HDHP vs PPO: Is the Cheaper Plan Really Cheaper?](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/)
+
 Educational information only, not financial, tax, legal, or medical advice.
 
 © 2026 Paul On Money
@@ -1166,6 +1265,8 @@ Paul On Money · stock analysis
 ### Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash
 
 Why is Nvidia stock dropping? See what NVDA needs to earn to justify $127.53, compare five price scenarios and check the extra week in Nvidia’s outlook.
+
+By [Paul On Money](https://paulonmoney.com/about/)
 
 Image: Dave looks worried as Lisa compares their two stock purchase receipts at a diner.
 
@@ -1356,6 +1457,10 @@ Evidence checked 2026-12-12
 
 Prices and estimates reflect the dates cited above. Calculator results are hypothetical and exclude taxes, fees and dividends.
 
+#### Related reading
+
+- [Micron Stock Analysis: Can $134B in Contracts Protect MU’s Profits?](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/)
+
 Educational information only, not financial, tax, legal, or medical advice.
 
 © 2026 Paul On Money
@@ -1378,6 +1483,8 @@ Paul On Money · stock analysis
 ### Micron Stock Analysis: Can $134B in Contracts Protect MU’s Profits?
 
 How much of Micron’s profit is protected if memory prices fall? Test MU stock earnings, price floors and valuation with a million-chip example and calculator.
+
+By [Paul On Money](https://paulonmoney.com/about/)
 
 Image: A chip supplier and Paul inspect trays of memory chips at a loading dock.
 
@@ -1548,6 +1655,10 @@ Evidence checked 2026-12-14
 [Micron investor relations • December earnings announcement](https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/) Checked 2026-12-14
 
 Prices and estimates reflect the dates cited above. Calculator results are hypothetical and exclude taxes, fees and dividends.
+
+#### Related reading
+
+- [Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/)
 
 Educational information only, not financial, tax, legal, or medical advice.
 
