@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "ced9e0b72bc39e1cde31d1eb705e92e38299e0858e0625506b2a69a1dcffe9a9",
+  "treeSha256": "c402aad3d2b0f954483177b0fea7c4ff7a8176ef82c2a01d6f1d2c22244c2865",
   "files": [
     {
       "path": "_headers",
@@ -34,18 +34,23 @@
     },
     {
       "path": "articles/index.html",
-      "bytes": 11251,
-      "sha256": "b8b262fc3c336b492e54d54bf69bc9cdb2786da3d16bdf8b99a591e867d7591e"
+      "bytes": 12586,
+      "sha256": "c8183b22acb999b815e90fbc432ccf6f31b19e174390f8cd15de7702aa9403ef"
     },
     {
       "path": "articles/micron-stock-analysis-134-billion-contracts/index.html",
-      "bytes": 49972,
-      "sha256": "7cca936278496c2769f0b59061f8fc49e3f731b377d10fb6748288b2c5262f30"
+      "bytes": 52541,
+      "sha256": "74d7b035ba0988f93de18b056bdcbef05f70a9c3ba1ae5e42185df826ce62f08"
+    },
+    {
+      "path": "articles/oracle-stock-analysis-fully-funded/index.html",
+      "bytes": 54009,
+      "sha256": "1ff0bc6d9c72523b6355339c3592189b046aa262c8d8913369a402ca5a1b2639"
     },
     {
       "path": "articles/why-is-nvidia-stock-dropping/index.html",
-      "bytes": 51564,
-      "sha256": "2d5c1d1c5fefce6e91eb559dd57c075de9d78c84ab312ac279bda64a89c319f2"
+      "bytes": 54133,
+      "sha256": "53d3033de115c9d044f9a1b6a49f14bedf7aa92fd6b27e0e2d1786d7571ed090"
     },
     {
       "path": "assets/bill-timing.svg",
@@ -253,6 +258,36 @@
       "sha256": "5473288334d993caa3e4acb6c7427bd0d3fa9cda971451ce103a040f45706577"
     },
     {
+      "path": "assets/orcl-dock-1200.webp",
+      "bytes": 249928,
+      "sha256": "8d35bc13e9c0795bff0d18497f986b23e37f66e2fe2b41cb2f4ccd6c332de2ed"
+    },
+    {
+      "path": "assets/orcl-dock-480.webp",
+      "bytes": 40494,
+      "sha256": "8c7565ef34e755d4dddc07ec23e55e176df57869dce28452871f58a019677dc8"
+    },
+    {
+      "path": "assets/orcl-dock-768.webp",
+      "bytes": 100882,
+      "sha256": "407b8ab69095d6751bf52f6da1e86269215ddb2965edcb7501f58a6221b98fe4"
+    },
+    {
+      "path": "assets/orcl-dock.png",
+      "bytes": 1632826,
+      "sha256": "37320747552b070ee1892de1564a84bd7b18e9e7fb981e81089bfdc5167f7315"
+    },
+    {
+      "path": "assets/orcl-local-poster.webp",
+      "bytes": 158086,
+      "sha256": "ae78448efcf866a4fe84c941168c4fa33ecdae5164fbf1fa345256dfb26bbda8"
+    },
+    {
+      "path": "assets/orcl-share.png",
+      "bytes": 587709,
+      "sha256": "a4efc9ed0dae4ebe5a25e908ed48fcf5b6ee8ff8cccde32f902308e112b829c5"
+    },
+    {
       "path": "assets/paul-grey-suit.png",
       "bytes": 772559,
       "sha256": "e83ddf7563513dd6e4e62aabab36c4e0f1ba2154009d095b866b5e0e25bcfe14"
@@ -274,18 +309,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 17047,
-      "sha256": "2cce621ea58337522a9e2c50540a917670593ade33a254b49c0f7b32348dcdd9"
+      "bytes": 17743,
+      "sha256": "d8e3fda14f6f73a5b0e7ffccfca046cccbb4913f89ef133a74876712237ed28c"
     },
     {
       "path": "llms-full.txt",
-      "bytes": 118552,
-      "sha256": "10cf0a5a3e1d4c5689da315ab7e52326d56576b7c98ae82565fb90745890339c"
+      "bytes": 136789,
+      "sha256": "3817f7f713ebedc47984ba08c134bd5e327ffec374cc49e7da1e89cdcd9e35cd"
     },
     {
       "path": "llms.txt",
-      "bytes": 3155,
-      "sha256": "aaba65eb03326c5e14bd367f993e0492fa1a3ba574a43276d323605b75f146ea"
+      "bytes": 3471,
+      "sha256": "5d27761f2ed5bb28869cab6d527e6c068b5c5205c28dfb0be5083f083b36b7f9"
     },
     {
       "path": "robots.txt",
@@ -304,8 +339,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 886,
-      "sha256": "6dda35a79a3f7c0308e7efe366c53585e3745c8017aa7b7b61659a605461ada4"
+      "bytes": 979,
+      "sha256": "1f37d2d857bea396d5bc15b51c764f9a0fa6f6602937563a59a032f94ae7e96a"
     },
     {
       "path": "tools/health-plan-comparison/index.html",
@@ -319,8 +354,8 @@
     },
     {
       "path": "tools/stock-valuation/index.html",
-      "bytes": 31346,
-      "sha256": "91a676a1ebb207bf4bf4439d3d5e747a27e475bbc742e123c0b050d915a5b13d"
+      "bytes": 31643,
+      "sha256": "75b2d9cb2af1045991dc179878abcd8144932293e5eeeb1c79bc5be7ceb67674"
     }
   ]
 }

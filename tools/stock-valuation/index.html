@@ -275,18 +275,22 @@
 </section>
 <script>
 (() => {
-function projectStock(price,eps,growth,multiple,shares,target,years,basis) {
-  if (![price,eps,growth,multiple,shares,target,years].every(Number.isFinite) ||
-      Math.min(price,eps,multiple,shares)<=0 || growth<=-100 || target<0 ||
-      !Number.isInteger(years) || years<1) return null;
+function projectStock(price,eps,growth,multiple,shares,target,period,basis,annualDividend=0,inDays=false) {
+  if (![price,eps,growth,multiple,shares,target,period,annualDividend].every(Number.isFinite) ||
+      Math.min(price,eps,multiple,shares)<=0 || growth<=-100 || target<0 || annualDividend<0 ||
+      !Number.isInteger(period) || period<1) return null;
+  const years = inDays ? period/365 : period;
   const futureEPS = eps * (1 + growth/100)**years;
   const future = futureEPS * multiple;
-  const entry = future / (1 + target/100)**years;
+  const dividends = annualDividend*years;
+  const proceeds = future+dividends;
+  const factor = (1 + target/100)**years;
+  const requiredEPS = Math.max(0,price*factor-dividends)/multiple;
   const hasBasis = Number.isFinite(basis) && basis>0;
-  return {basisTotal:hasBasis ? future/basis-1 : null,
-    basisGain:hasBasis ? (future-basis)*shares : null,
-    futureEPS, future, total:future/price-1, annual:(future/price)**(1/years)-1,
-    value:future*shares, gain:(future-price)*shares, limit:Math.floor(entry*100+1e-9)/100};
+  return {basisTotal:hasBasis ? proceeds/basis-1 : null,
+    basisGain:hasBasis ? (proceeds-basis)*shares : null,
+    futureEPS, future, dividends, requiredEPS, total:proceeds/price-1, annual:(proceeds/price)**(1/years)-1,
+    value:future*shares, gain:(proceeds-price)*shares, limit:Math.floor(proceeds/factor*100+1e-9)/100};
 }
 const el = id => document.getElementById('pc-'+id);
 const names = ['Bear','Base','Bull'];

@@ -249,9 +249,9 @@
 </div>
 <div class="pad">
 <h2>2. Set your goal</h2>
-<p>Enter 20 for a 20% annual target. One year reproduces the article’s total return example. Changing the holding period changes the annualized return and maximum entry price. The fiscal-year earnings estimates stay fixed.</p>
+<p id="pc-goal-guide">Enter 20 for a 20% annual target. One year reproduces the article’s total return example. Changing the holding period changes the annualized return and maximum entry price. The fiscal-year earnings estimates stay fixed.</p>
 <div class="fields">
-<label>Holding period (years)<input type="number" id="pc-years" min="1" max="50" step="1" value="1"></label>
+<label><span id="pc-period">Holding period (years)</span><input type="number" id="pc-years" min="1" max="50" step="1" value="1"></label>
 <label>Annual target (%)<input type="number" id="pc-target" min="0" max="100"></label>
 <label>Number of shares<input type="number" id="pc-count" min="0.0001" max="1000000"></label>
 <label>Cost basis per share ($)<input type="number" id="pc-basis" min="0.0001" max="1000000" placeholder="Optional"></label>
@@ -285,7 +285,7 @@
 <tbody id="pc-rows"></tbody>
 </table>
 <button type="button" id="pc-reset">Reset to video assumptions</button>
-<p>Maximum entry is the most you could pay per share to meet your target if the scenario plays out. Returns exclude dividends, fees and taxes. Dollar gains and losses use your share count. Only the return from the reference price is annualized.</p>
+<p>Maximum entry is the most you could pay per share to meet your target if the scenario plays out. <span id="pc-return-guide">Returns exclude dividends, fees and taxes.</span> Dollar gains and losses use your share count. Only the return from the reference price is annualized.</p>
 <details><summary>Try other EPS and P/E combinations</summary>
 <p>Select a price to copy that row’s earnings and that column’s multiple into the highlighted scenario. The grid uses the article’s original assumptions.</p>
 <table aria-label="Share price at different earnings and P/E multiples"><thead id="pc-head"></thead><tbody id="pc-body"></tbody></table>
@@ -296,18 +296,22 @@
 <script>
 (() => {
 const cfg={"symbol":"MU","year":"fiscal 2027","price":750,"shares":10,"target":20,"asOf":"December 14, 2026","entries":{"Example":750,"Video example":100},"cases":{"Bear":[50,8],"Base":[75,10],"Bull":[100,12]}};
-function projectStock(price,eps,growth,multiple,shares,target,years,basis) {
-  if (![price,eps,growth,multiple,shares,target,years].every(Number.isFinite) ||
-      Math.min(price,eps,multiple,shares)<=0 || growth<=-100 || target<0 ||
-      !Number.isInteger(years) || years<1) return null;
+function projectStock(price,eps,growth,multiple,shares,target,period,basis,annualDividend=0,inDays=false) {
+  if (![price,eps,growth,multiple,shares,target,period,annualDividend].every(Number.isFinite) ||
+      Math.min(price,eps,multiple,shares)<=0 || growth<=-100 || target<0 || annualDividend<0 ||
+      !Number.isInteger(period) || period<1) return null;
+  const years = inDays ? period/365 : period;
   const futureEPS = eps * (1 + growth/100)**years;
   const future = futureEPS * multiple;
-  const entry = future / (1 + target/100)**years;
+  const dividends = annualDividend*years;
+  const proceeds = future+dividends;
+  const factor = (1 + target/100)**years;
+  const requiredEPS = Math.max(0,price*factor-dividends)/multiple;
   const hasBasis = Number.isFinite(basis) && basis>0;
-  return {basisTotal:hasBasis ? future/basis-1 : null,
-    basisGain:hasBasis ? (future-basis)*shares : null,
-    futureEPS, future, total:future/price-1, annual:(future/price)**(1/years)-1,
-    value:future*shares, gain:(future-price)*shares, limit:Math.floor(entry*100+1e-9)/100};
+  return {basisTotal:hasBasis ? proceeds/basis-1 : null,
+    basisGain:hasBasis ? (proceeds-basis)*shares : null,
+    futureEPS, future, dividends, requiredEPS, total:proceeds/price-1, annual:(proceeds/price)**(1/years)-1,
+    value:future*shares, gain:(proceeds-price)*shares, limit:Math.floor(proceeds/factor*100+1e-9)/100};
 }
 const el = id => document.getElementById('pc-'+id);
 const names = ['Bear','Base','Bull'];
@@ -334,6 +338,14 @@ function entryGap(price,limit) {
   return 'Today’s price is '+money(difference)+' ('+percent+') '+(cents>0?'above':'below')+' your maximum entry price.';
 }
 
+const inDays=Number.isInteger(cfg.days);
+if(inDays) {
+  el('period').textContent='Holding period (days)';
+  el('years').max=18250;
+  el('years').defaultValue=cfg.days;
+  el('goal-guide').textContent='The example spans '+cfg.days.toLocaleString('en-US')+' days ('+(cfg.days/365).toFixed(2)+' years). If you change the quote date, adjust the remaining days too. Enter 10 for a 10% annual target. The fiscal year stays fixed.';
+  el('return-guide').textContent='Dividends are prorated over 365-day years and held as cash. Returns include that cash. Share prices and position values exclude it. Fees and taxes are excluded.';
+}
 const cases=names.map(name=>cfg.cases[name]);
 const presets=Object.entries(cfg.entries);
 const switches=[...el('ui').querySelectorAll('.switch button')];
@@ -349,7 +361,7 @@ el('help').textContent='Enter your estimate of annual earnings per share for '+c
 const position=document.createElement('p');
 position.id='pc-position';
 el('gap').after(position);
-const defaults={cost:cfg.price,count:cfg.shares,target:cfg.target,basis:presets[0][1]};
+const defaults={cost:cfg.price,count:cfg.shares,target:cfg.target,basis:inDays?'':presets[0][1]};
 for(const [id,value] of Object.entries(defaults)) el(id).defaultValue=value;
 function button(label,action) {
   const b=document.createElement('button');
@@ -364,16 +376,22 @@ const basisButtons=presets.map(([name,value])=>{
 function fields(label,index,max) {
   return row(el('rows'),label).map((cell,i)=>{
     const f=document.createElement('input');
-    f.type='number';f.min=0.01;f.max=max;f.defaultValue=cases[i][index];
-    f.id='pc-'+(index?'pe':'future-eps')+i;
+    f.type='number';f.min=index===2?0:0.01;f.max=max;
+    const original=index===2?cfg.dividends[names[i]]:cases[i][index];
+    f.defaultValue=String(Number(original.toFixed(inDays && index===0 ? 2 : 6)));
+    f.id='pc-'+['future-eps','pe','dividend'][index]+i;
     f.setAttribute('aria-label',names[i]+' '+label);
     f.addEventListener('input',()=>{selected=i});
     cell.append(f);
     return f;
   });
 }
+if(inDays) el('help').textContent+=' Preset EPS values display to the nearest cent. Calculations use full precision until you edit the EPS.';
 const earnings=fields('Future EPS ($)',0,100000);
+const preciseEPS=cases.map(c=>c[0]);
+earnings.forEach((f,i)=>f.addEventListener('input',()=>{preciseEPS[i]=null}));
 const multiples=fields('Future P/E',1,1000);
+const dividendFields=inDays?fields('Annual dividend per share ($)',2,100000):null;
 function group(text) {
   const tr=el('rows').insertRow();
   tr.className='return-group';
@@ -386,6 +404,7 @@ function rows(labels) {
   for(const [key,label] of Object.entries(labels)) outputs[key]=row(el('rows'),label);
 }
 rows({future:'Share price',value:'Position value',limit:'Max entry'});
+if(inDays) rows({dividends:'Dividends per share',requiredEPS:'EPS needed for target',cushion:'Room below $'+cfg.epsTarget+' EPS'});
 outputs.future[0].parentElement.className='projected';
 outputs.limit[0].parentElement.className='target';
 group('From the reference price');
@@ -418,10 +437,14 @@ function update() {
   names.forEach((name,i)=>{
     const e=number(earnings[i]),m=number(multiples[i]);
     // Each article supplies terminal EPS directly. Never compound it again.
-    const result=projectStock(price,e,0,m,shares,target,years,basis);
-    if(result&&hasBasis) result.even=basis/m;
+    const dividend=inDays?number(dividendFields[i]):0;
+    // Keep full precision for the reverse-solved base case until the user edits EPS.
+    const exact=preciseEPS[i] ?? e;
+    const result=projectStock(price,exact,0,m,shares,target,years,basis,dividend,inDays);
+    if(result&&inDays) result.cushion=1-result.requiredEPS/cfg.epsTarget;
+    if(result&&hasBasis) result.even=Math.max(0,basis-result.dividends)/m;
     for(const [key,cells] of Object.entries(outputs)){
-      const rate=['total','annual','basisTotal'].includes(key);
+      const rate=['total','annual','basisTotal','cushion'].includes(key);
       const n=result?.[key];
       cells[i].textContent=n==null?'—':rate?pct(n):money(n);
       cells[i].className=(rate||key==='gain'||key==='basisGain')&&Math.abs(n)>=(rate?0.00005:0.005)?(n<0?'down':'up'):'';
@@ -436,6 +459,10 @@ function update() {
     el('gap').textContent=result?entryGap(price,result.limit).replace('Today’s price','The reference price'):'';
     position.hidden=!result||!hasBasis;
     position.textContent=result&&hasBasis?'From your '+money(basis)+' basis: '+pct(result.basisTotal)+' ('+money(result.basisGain)+' on '+shares+' shares).':'';
+    if(inDays){
+      el('hurdle').textContent=result?'For '+target+'% a year over '+years+' days at '+m+'× earnings, you need '+money(result.requiredEPS)+' in EPS after allowing for '+money(result.dividends)+' in dividends per share. That is '+Math.abs(result.cushion*100).toFixed(2)+'% '+(result.cushion<0?'above':'below')+' the $'+cfg.epsTarget+' earnings benchmark.':'';
+      return;
+    }
     el('hurdle').textContent=result?'To earn '+target+'% annually from '+money(price)+', the stock needs to reach '+money(price*(1+target/100)**years)+' in '+years+(years===1?' year.':' years.'):'';
   });
 }
@@ -451,7 +478,7 @@ for(const e of axis(0)){
   const tr=el('body').insertRow();
   header(tr,money(e),'row');
   for(const m of axis(1)){
-    const b=button(money(e*m),()=>{earnings[selected].value=e;multiples[selected].value=m;update()});
+    const b=button(money(e*m),()=>{preciseEPS[selected]=e;earnings[selected].value=Number(e.toFixed(inDays?2:6));multiples[selected].value=m;update()});
     b.setAttribute('aria-label',money(e)+' earnings at '+m+' times gives '+money(e*m));
     tr.insertCell().append(b);
   }
@@ -465,6 +492,7 @@ for(const f of inputs){
 }
 el('reset').onclick=()=>{
   selected=1;
+  cases.forEach((c,i)=>{preciseEPS[i]=c[0]});
   for(const f of inputs) f.value=f.defaultValue;
   el('body').closest('details').open=false;
   update();
@@ -473,4 +501,4 @@ update();el('ui').hidden=false;
 })();
 </script>
 <p>To isolate the earnings risk, change Base EPS from $75 to $50 and leave the multiple at 10×. The implied share price falls to $500. On ten shares bought at $750, that’s a $2,500 loss.</p><p>Want a 20% gain on $750? You need a $900 sale price. At 10×, that takes $90 in annual earnings per share. At 8×, you need $112.50. That’s the question I’d ask before calling MU cheap. Which earnings figure am I counting on, and for how long? These examples exclude dividends, fees and taxes.</p></section>
-<section id="earnings"><h2>What I’m listening for on December 17</h2><p>Micron guided to about 86.25% adjusted gross margin for fiscal Q1 2027. I’d like to hear what has to happen to keep it there. <a class="citation" href="#source-results" aria-label="Source 5: Micron fiscal Q4 results and fiscal Q1 2027 guidance">[5]</a> <a class="citation" href="#source-date" aria-label="Source 6: Micron investor relations • December earnings announcement">[6]</a></p><ol><li>Are customers ordering above their minimums? Extra orders would give me more confidence that customers are putting those chips to work.</li><li>Did the floors move up along with the ceilings? A higher ceiling helps in a boom. A higher floor matters when buyers start forwarding cheaper quotes.</li><li>What drove the change in gross margin? Lower production costs and a richer mix of products can lift margins even if the contracts didn’t help at all.</li></ol><p>I have more faith in the first truck leaving the factory. I’ll have more faith in the second when the customer calls to order another load instead of offering me 40,000 square feet of climate-controlled storage.</p><p>I use these examples for education. They aren’t personal investment advice.</p></section><section class="source-block" id="sources"><div><p class="eyebrow">Evidence checked 2026-12-14</p><h2>Sources and notes</h2></div><div><ul class="source-list"><li id="source-annual"><span class="source-number">1</span><div><a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm" target="_blank" rel="noopener noreferrer">Micron FY2026 Form 10-K • Revenue, financing cash flows and customer agreements</a><span class="source-date">Checked 2026-12-14</span></div></li><li id="source-call"><span class="source-number">2</span><div><a href="https://www.webull.com/news/15669487269970944" target="_blank" rel="noopener noreferrer">Micron September 30 earnings call • Management remarks, transcript via Webull</a><span class="source-date">Checked 2026-12-14</span></div></li><li id="source-ubs"><span class="source-number">3</span><div><a href="https://equibles.com/stocks/mu/documents/db447853-f824-4d98-933d-440d17a08bd0" target="_blank" rel="noopener noreferrer">Micron December 1 UBS conference • CEO remarks, transcript via Equibles</a><span class="source-date">Checked 2026-12-14</span></div></li><li id="source-may"><span class="source-number">4</span><div><a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm" target="_blank" rel="noopener noreferrer">Micron May 2026 Form 10-Q • Liquidity and capital resources</a><span class="source-date">Checked 2026-12-14</span></div></li><li id="source-results"><span class="source-number">5</span><div><a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/" target="_blank" rel="noopener noreferrer">Micron fiscal Q4 results and fiscal Q1 2027 guidance</a><span class="source-date">Checked 2026-12-14</span></div></li><li id="source-date"><span class="source-number">6</span><div><a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/" target="_blank" rel="noopener noreferrer">Micron investor relations • December earnings announcement</a><span class="source-date">Checked 2026-12-14</span></div></li></ul><p>Prices and estimates reflect the dates cited above. Calculator results are hypothetical and exclude taxes, fees and dividends.</p></div></section><nav aria-label="Related reading"><h2>Related reading</h2><ul><li><a href="/articles/why-is-nvidia-stock-dropping/">Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash</a></li></ul></nav></article></main><footer class="foot"><div class="foot-inner"><p class="disclaimer">Educational information only, not financial, tax, legal, or medical advice.</p><p>© 2026 Paul On Money</p><p class="usage-note">Google Analytics uses its standard pseudonymous browser identifier to measure page views and broad article, video, and tool actions. Calculator entries, results, entered text, and health or financial details are not sent.</p></div></footer></div></body></html>
+<section id="earnings"><h2>What I’m listening for on December 17</h2><p>Micron guided to about 86.25% adjusted gross margin for fiscal Q1 2027. I’d like to hear what has to happen to keep it there. <a class="citation" href="#source-results" aria-label="Source 5: Micron fiscal Q4 results and fiscal Q1 2027 guidance">[5]</a> <a class="citation" href="#source-date" aria-label="Source 6: Micron investor relations • December earnings announcement">[6]</a></p><ol><li>Are customers ordering above their minimums? Extra orders would give me more confidence that customers are putting those chips to work.</li><li>Did the floors move up along with the ceilings? A higher ceiling helps in a boom. A higher floor matters when buyers start forwarding cheaper quotes.</li><li>What drove the change in gross margin? Lower production costs and a richer mix of products can lift margins even if the contracts didn’t help at all.</li></ol><p>I have more faith in the first truck leaving the factory. I’ll have more faith in the second when the customer calls to order another load instead of offering me 40,000 square feet of climate-controlled storage.</p><p>I use these examples for education. They aren’t personal investment advice.</p></section><section class="source-block" id="sources"><div><p class="eyebrow">Evidence checked 2026-12-14</p><h2>Sources and notes</h2></div><div><ul class="source-list"><li id="source-annual"><span class="source-number">1</span><div><a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm" target="_blank" rel="noopener noreferrer">Micron FY2026 Form 10-K • Revenue, financing cash flows and customer agreements</a><span class="source-date">Checked 2026-12-14</span></div></li><li id="source-call"><span class="source-number">2</span><div><a href="https://www.webull.com/news/15669487269970944" target="_blank" rel="noopener noreferrer">Micron September 30 earnings call • Management remarks, transcript via Webull</a><span class="source-date">Checked 2026-12-14</span></div></li><li id="source-ubs"><span class="source-number">3</span><div><a href="https://equibles.com/stocks/mu/documents/db447853-f824-4d98-933d-440d17a08bd0" target="_blank" rel="noopener noreferrer">Micron December 1 UBS conference • CEO remarks, transcript via Equibles</a><span class="source-date">Checked 2026-12-14</span></div></li><li id="source-may"><span class="source-number">4</span><div><a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm" target="_blank" rel="noopener noreferrer">Micron May 2026 Form 10-Q • Liquidity and capital resources</a><span class="source-date">Checked 2026-12-14</span></div></li><li id="source-results"><span class="source-number">5</span><div><a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/" target="_blank" rel="noopener noreferrer">Micron fiscal Q4 results and fiscal Q1 2027 guidance</a><span class="source-date">Checked 2026-12-14</span></div></li><li id="source-date"><span class="source-number">6</span><div><a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/" target="_blank" rel="noopener noreferrer">Micron investor relations • December earnings announcement</a><span class="source-date">Checked 2026-12-14</span></div></li></ul><p>Prices and estimates reflect the dates cited above. Calculator results are hypothetical and exclude taxes, fees and dividends.</p></div></section><nav aria-label="Related reading"><h2>Related reading</h2><ul><li><a href="/articles/oracle-stock-analysis-fully-funded/">Can Oracle’s Fully Funded AI Buildout Pay Off for ORCL Investors?</a></li><li><a href="/articles/why-is-nvidia-stock-dropping/">Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash</a></li></ul></nav></article></main><footer class="foot"><div class="foot-inner"><p class="disclaimer">Educational information only, not financial, tax, legal, or medical advice.</p><p>© 2026 Paul On Money</p><p class="usage-note">Google Analytics uses its standard pseudonymous browser identifier to measure page views and broad article, video, and tool actions. Calculator entries, results, entered text, and health or financial details are not sent.</p></div></footer></div></body></html>

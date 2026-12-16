@@ -211,9 +211,9 @@
 </div>
 <div class="pad">
 <h2>2. Set your goal</h2>
-<p>Enter 20 for a 20% annual target. One year reproduces the article’s total return example. Changing the holding period changes the annualized return and maximum entry price. The fiscal-year earnings estimates stay fixed.</p>
+<p id="pc-goal-guide">Enter 20 for a 20% annual target. One year reproduces the article’s total return example. Changing the holding period changes the annualized return and maximum entry price. The fiscal-year earnings estimates stay fixed.</p>
 <div class="fields">
-<label>Holding period (years)<input type="number" id="pc-years" min="1" max="50" step="1" value="1"></label>
+<label><span id="pc-period">Holding period (years)</span><input type="number" id="pc-years" min="1" max="50" step="1" value="1"></label>
 <label>Annual target (%)<input type="number" id="pc-target" min="0" max="100"></label>
 <label>Number of shares<input type="number" id="pc-count" min="0.0001" max="1000000"></label>
 <label>Cost basis per share ($)<input type="number" id="pc-basis" min="0.0001" max="1000000" placeholder="Optional"></label>
@@ -247,7 +247,7 @@
 <tbody id="pc-rows"></tbody>
 </table>
 <button type="button" id="pc-reset">Reset to video assumptions</button>
-<p>Maximum entry is the most you could pay per share to meet your target if the scenario plays out. Returns exclude dividends, fees and taxes. Dollar gains and losses use your share count. Only the return from the reference price is annualized.</p>
+<p>Maximum entry is the most you could pay per share to meet your target if the scenario plays out. <span id="pc-return-guide">Returns exclude dividends, fees and taxes.</span> Dollar gains and losses use your share count. Only the return from the reference price is annualized.</p>
 <details><summary>Try other EPS and P/E combinations</summary>
 <p>Select a price to copy that row’s earnings and that column’s multiple into the highlighted scenario. The grid uses the article’s original assumptions.</p>
 <table aria-label="Share price at different earnings and P/E multiples"><thead id="pc-head"></thead><tbody id="pc-body"></tbody></table>
@@ -258,18 +258,22 @@
 <script>
 (() => {
 const cfg={"symbol":"NVDA","year":"fiscal 2028","price":127.53,"shares":100,"target":20,"asOf":"December 12, 2026","entries":{"Lisa":127.53,"Dave":239.24},"cases":{"Bear":[8,9],"Base":[14,12],"Bull":[14,17]}};
-function projectStock(price,eps,growth,multiple,shares,target,years,basis) {
-  if (![price,eps,growth,multiple,shares,target,years].every(Number.isFinite) ||
-      Math.min(price,eps,multiple,shares)<=0 || growth<=-100 || target<0 ||
-      !Number.isInteger(years) || years<1) return null;
+function projectStock(price,eps,growth,multiple,shares,target,period,basis,annualDividend=0,inDays=false) {
+  if (![price,eps,growth,multiple,shares,target,period,annualDividend].every(Number.isFinite) ||
+      Math.min(price,eps,multiple,shares)<=0 || growth<=-100 || target<0 || annualDividend<0 ||
+      !Number.isInteger(period) || period<1) return null;
+  const years = inDays ? period/365 : period;
   const futureEPS = eps * (1 + growth/100)**years;
   const future = futureEPS * multiple;
-  const entry = future / (1 + target/100)**years;
+  const dividends = annualDividend*years;
+  const proceeds = future+dividends;
+  const factor = (1 + target/100)**years;
+  const requiredEPS = Math.max(0,price*factor-dividends)/multiple;
   const hasBasis = Number.isFinite(basis) && basis>0;
-  return {basisTotal:hasBasis ? future/basis-1 : null,
-    basisGain:hasBasis ? (future-basis)*shares : null,
-    futureEPS, future, total:future/price-1, annual:(future/price)**(1/years)-1,
-    value:future*shares, gain:(future-price)*shares, limit:Math.floor(entry*100+1e-9)/100};
+  return {basisTotal:hasBasis ? proceeds/basis-1 : null,
+    basisGain:hasBasis ? (proceeds-basis)*shares : null,
+    futureEPS, future, dividends, requiredEPS, total:proceeds/price-1, annual:(proceeds/price)**(1/years)-1,
+    value:future*shares, gain:(proceeds-price)*shares, limit:Math.floor(proceeds/factor*100+1e-9)/100};
 }
 const el = id => document.getElementById('pc-'+id);
 const names = ['Bear','Base','Bull'];
@@ -296,6 +300,14 @@ function entryGap(price,limit) {
   return 'Today’s price is '+money(difference)+' ('+percent+') '+(cents>0?'above':'below')+' your maximum entry price.';
 }
 
+const inDays=Number.isInteger(cfg.days);
+if(inDays) {
+  el('period').textContent='Holding period (days)';
+  el('years').max=18250;
+  el('years').defaultValue=cfg.days;
+  el('goal-guide').textContent='The example spans '+cfg.days.toLocaleString('en-US')+' days ('+(cfg.days/365).toFixed(2)+' years). If you change the quote date, adjust the remaining days too. Enter 10 for a 10% annual target. The fiscal year stays fixed.';
+  el('return-guide').textContent='Dividends are prorated over 365-day years and held as cash. Returns include that cash. Share prices and position values exclude it. Fees and taxes are excluded.';
+}
 const cases=names.map(name=>cfg.cases[name]);
 const presets=Object.entries(cfg.entries);
 const switches=[...el('ui').querySelectorAll('.switch button')];
@@ -311,7 +323,7 @@ el('help').textContent='Enter your estimate of annual earnings per share for '+c
 const position=document.createElement('p');
 position.id='pc-position';
 el('gap').after(position);
-const defaults={cost:cfg.price,count:cfg.shares,target:cfg.target,basis:presets[0][1]};
+const defaults={cost:cfg.price,count:cfg.shares,target:cfg.target,basis:inDays?'':presets[0][1]};
 for(const [id,value] of Object.entries(defaults)) el(id).defaultValue=value;
 function button(label,action) {
   const b=document.createElement('button');
@@ -326,16 +338,22 @@ const basisButtons=presets.map(([name,value])=>{
 function fields(label,index,max) {
   return row(el('rows'),label).map((cell,i)=>{
     const f=document.createElement('input');
-    f.type='number';f.min=0.01;f.max=max;f.defaultValue=cases[i][index];
-    f.id='pc-'+(index?'pe':'future-eps')+i;
+    f.type='number';f.min=index===2?0:0.01;f.max=max;
+    const original=index===2?cfg.dividends[names[i]]:cases[i][index];
+    f.defaultValue=String(Number(original.toFixed(inDays && index===0 ? 2 : 6)));
+    f.id='pc-'+['future-eps','pe','dividend'][index]+i;
     f.setAttribute('aria-label',names[i]+' '+label);
     f.addEventListener('input',()=>{selected=i});
     cell.append(f);
     return f;
   });
 }
+if(inDays) el('help').textContent+=' Preset EPS values display to the nearest cent. Calculations use full precision until you edit the EPS.';
 const earnings=fields('Future EPS ($)',0,100000);
+const preciseEPS=cases.map(c=>c[0]);
+earnings.forEach((f,i)=>f.addEventListener('input',()=>{preciseEPS[i]=null}));
 const multiples=fields('Future P/E',1,1000);
+const dividendFields=inDays?fields('Annual dividend per share ($)',2,100000):null;
 function group(text) {
   const tr=el('rows').insertRow();
   tr.className='return-group';
@@ -348,6 +366,7 @@ function rows(labels) {
   for(const [key,label] of Object.entries(labels)) outputs[key]=row(el('rows'),label);
 }
 rows({future:'Share price',value:'Position value',limit:'Max entry'});
+if(inDays) rows({dividends:'Dividends per share',requiredEPS:'EPS needed for target',cushion:'Room below $'+cfg.epsTarget+' EPS'});
 outputs.future[0].parentElement.className='projected';
 outputs.limit[0].parentElement.className='target';
 group('From the reference price');
@@ -380,10 +399,14 @@ function update() {
   names.forEach((name,i)=>{
     const e=number(earnings[i]),m=number(multiples[i]);
     // Each article supplies terminal EPS directly. Never compound it again.
-    const result=projectStock(price,e,0,m,shares,target,years,basis);
-    if(result&&hasBasis) result.even=basis/m;
+    const dividend=inDays?number(dividendFields[i]):0;
+    // Keep full precision for the reverse-solved base case until the user edits EPS.
+    const exact=preciseEPS[i] ?? e;
+    const result=projectStock(price,exact,0,m,shares,target,years,basis,dividend,inDays);
+    if(result&&inDays) result.cushion=1-result.requiredEPS/cfg.epsTarget;
+    if(result&&hasBasis) result.even=Math.max(0,basis-result.dividends)/m;
     for(const [key,cells] of Object.entries(outputs)){
-      const rate=['total','annual','basisTotal'].includes(key);
+      const rate=['total','annual','basisTotal','cushion'].includes(key);
       const n=result?.[key];
       cells[i].textContent=n==null?'—':rate?pct(n):money(n);
       cells[i].className=(rate||key==='gain'||key==='basisGain')&&Math.abs(n)>=(rate?0.00005:0.005)?(n<0?'down':'up'):'';
@@ -398,6 +421,10 @@ function update() {
     el('gap').textContent=result?entryGap(price,result.limit).replace('Today’s price','The reference price'):'';
     position.hidden=!result||!hasBasis;
     position.textContent=result&&hasBasis?'From your '+money(basis)+' basis: '+pct(result.basisTotal)+' ('+money(result.basisGain)+' on '+shares+' shares).':'';
+    if(inDays){
+      el('hurdle').textContent=result?'For '+target+'% a year over '+years+' days at '+m+'× earnings, you need '+money(result.requiredEPS)+' in EPS after allowing for '+money(result.dividends)+' in dividends per share. That is '+Math.abs(result.cushion*100).toFixed(2)+'% '+(result.cushion<0?'above':'below')+' the $'+cfg.epsTarget+' earnings benchmark.':'';
+      return;
+    }
     el('hurdle').textContent=result?'To earn '+target+'% annually from '+money(price)+', the stock needs to reach '+money(price*(1+target/100)**years)+' in '+years+(years===1?' year.':' years.'):'';
   });
 }
@@ -413,7 +440,7 @@ for(const e of axis(0)){
   const tr=el('body').insertRow();
   header(tr,money(e),'row');
   for(const m of axis(1)){
-    const b=button(money(e*m),()=>{earnings[selected].value=e;multiples[selected].value=m;update()});
+    const b=button(money(e*m),()=>{preciseEPS[selected]=e;earnings[selected].value=Number(e.toFixed(inDays?2:6));multiples[selected].value=m;update()});
     b.setAttribute('aria-label',money(e)+' earnings at '+m+' times gives '+money(e*m));
     tr.insertCell().append(b);
   }
@@ -427,6 +454,7 @@ for(const f of inputs){
 }
 el('reset').onclick=()=>{
   selected=1;
+  cases.forEach((c,i)=>{preciseEPS[i]=c[0]});
   for(const f of inputs) f.value=f.defaultValue;
   el('body').closest('details').open=false;
   update();
@@ -436,4 +464,4 @@ update();el('ui').hidden=false;
 </script>
 <p>Try a 20% annual target over one year. At a future price of $168, the most you could pay today to earn that return is $140. Double your share count and the dollar gain doubles, but that $140 limit stays put.</p></section>
 <section id="extra-week"><h2>What an extra week does to the earnings story</h2><p>Imagine your boss gives you a bigger paycheck. Then you check the stub and realize it covers an extra week. Before you celebrate the raise, you’d probably check your hourly rate. I do the same thing with Nvidia’s outlook.</p><p>Nvidia reported $115.844 billion in revenue and $86.676 billion in gross profit for the third quarter. The next quarter has 14 weeks instead of 13. Management’s revenue midpoint is $130 billion, with a projected gross margin of 71% to 72%. <a class="citation" href="#source-results" aria-label="Source 6: Nvidia • Fiscal 2027 third-quarter results and fourth-quarter outlook">[6]</a></p><div class="article-table-wrap" role="region" tabindex="0" aria-label="Quarterly totals and weekly averages in billions of dollars. The forecast uses a 71.5% margin."><table class="article-table"><caption>Quarterly totals and weekly averages in billions of dollars. The forecast uses a 71.5% margin. <a class="citation" href="#source-results" aria-label="Source 6: Nvidia • Fiscal 2027 third-quarter results and fourth-quarter outlook">[6]</a></caption><thead><tr><th scope="col">Measure</th><th scope="col">Q3 actual</th><th scope="col">Q4 midpoint</th></tr></thead><tbody><tr><th scope="row">Weeks</th><td>13</td><td>14</td></tr><tr><th scope="row">Revenue</th><td>$115.84</td><td>$130.00</td></tr><tr><th scope="row">Revenue per week</th><td>$8.91</td><td>$9.29</td></tr><tr><th scope="row">Gross profit</th><td>$86.68</td><td>$92.95</td></tr><tr><th scope="row">Gross profit per week</th><td>$6.67</td><td>$6.64</td></tr></tbody></table></div><p>Quarterly sales rise about 12% in that comparison. Sales per week rise about 4%. A smaller share of each sales dollar remains after the cost of the products, so weekly gross profit comes out a little lower. Operating expenses and taxes still come out later.</p><p>Here’s the number I’d put beside the next earnings release. At a 71.5% gross margin, Nvidia needs about $130.55 billion in sales to match the prior quarter’s weekly gross profit. That’s just $550 million above the midpoint, well inside Nvidia’s forecast range of plus or minus 3%. <a class="citation" href="#source-results" aria-label="Source 6: Nvidia • Fiscal 2027 third-quarter results and fourth-quarter outlook">[6]</a></p><p>At a 72% margin, the same hurdle drops to about $129.64 billion. So Nvidia could hit $130 billion in sales and land on either side of the line. That’s why I’ll check the margin before drawing a conclusion from the sales headline.</p></section>
-<section id="bottom"><h2>What would make me call a bottom?</h2><p>I’d give a bounce more credit if the next pullback held above $124 and buyers then pushed the closing price above $134.39, the December 9 high. Those are reference points. The stock already traded as low as $123.88 on December 11. <a class="citation" href="#source-prices" aria-label="Source 1: Stock Analysis • NVDA daily prices, unadjusted closes">[1]</a></p><ul><li>On earnings day, multiply revenue by the reported gross margin and divide by 14. Compare that result with $6.67 billion per week.</li><li>Check whether delayed projects have secured funding and restarted construction. A new target date alone tells you very little about who will pay.</li><li>Compare updated estimates for the same fiscal year ending January 2028. Switching to a later year can make the multiple look lower without improving the original forecast.</li></ul><p>For a longer holding period, I care more about what happens to the earnings estimate. Say Lisa has a standing plan to buy more at $100. If $14 in earnings still looks reasonable, she’d pay about 7.1 times earnings. If the outlook has fallen to $8, she’d pay 12.5 times.</p><aside class="article-callout"><h3>The question I’d put on Lisa’s buy order</h3><p>If Nvidia hits $100, what happened on the way down? Write down the earnings you expect before you decide what you’re willing to pay.</p></aside></section><section class="source-block" id="sources"><div><p class="eyebrow">Evidence checked 2026-12-12</p><h2>Sources and notes</h2></div><div><ul class="source-list"><li id="source-prices"><span class="source-number">1</span><div><a href="https://stockanalysis.com/stocks/nvda/history/" target="_blank" rel="noopener noreferrer">Stock Analysis • NVDA daily prices, unadjusted closes</a><span class="source-date">Checked 2026-12-12</span></div></li><li id="source-board"><span class="source-number">2</span><div><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm" target="_blank" rel="noopener noreferrer">Nvidia • Board announcement, November 23</a><span class="source-date">Checked 2026-12-12</span></div></li><li id="source-filing"><span class="source-number">3</span><div><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm" target="_blank" rel="noopener noreferrer">Nvidia • Quarterly filing, including Note 10 and risk factors</a><span class="source-date">Checked 2026-12-12</span></div></li><li id="source-project"><span class="source-number">4</span><div><a href="https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/" target="_blank" rel="noopener noreferrer">Reuters • Dell and the Nscale project delay, December 11</a><span class="source-date">Checked 2026-12-12</span></div></li><li id="source-video"><span class="source-number">5</span><div><a href="https://www.youtube.com/watch?v=QPTjA_Ud67w&amp;t=96s" target="_blank" rel="noopener noreferrer">Paul On Money • Earnings inputs and scenario walkthrough, beginning at 1:36</a><span class="source-date">Checked 2026-12-12</span></div></li><li id="source-results"><span class="source-number">6</span><div><a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027" target="_blank" rel="noopener noreferrer">Nvidia • Fiscal 2027 third-quarter results and fourth-quarter outlook</a><span class="source-date">Checked 2026-12-12</span></div></li></ul><p>Prices and estimates reflect the dates cited above. Calculator results are hypothetical and exclude taxes, fees and dividends.</p></div></section><nav aria-label="Related reading"><h2>Related reading</h2><ul><li><a href="/articles/micron-stock-analysis-134-billion-contracts/">Micron Stock Analysis: Can $134B in Contracts Protect MU’s Profits?</a></li></ul></nav></article></main><footer class="foot"><div class="foot-inner"><p class="disclaimer">Educational information only, not financial, tax, legal, or medical advice.</p><p>© 2026 Paul On Money</p><p class="usage-note">Google Analytics uses its standard pseudonymous browser identifier to measure page views and broad article, video, and tool actions. Calculator entries, results, entered text, and health or financial details are not sent.</p></div></footer></div></body></html>
+<section id="bottom"><h2>What would make me call a bottom?</h2><p>I’d give a bounce more credit if the next pullback held above $124 and buyers then pushed the closing price above $134.39, the December 9 high. Those are reference points. The stock already traded as low as $123.88 on December 11. <a class="citation" href="#source-prices" aria-label="Source 1: Stock Analysis • NVDA daily prices, unadjusted closes">[1]</a></p><ul><li>On earnings day, multiply revenue by the reported gross margin and divide by 14. Compare that result with $6.67 billion per week.</li><li>Check whether delayed projects have secured funding and restarted construction. A new target date alone tells you very little about who will pay.</li><li>Compare updated estimates for the same fiscal year ending January 2028. Switching to a later year can make the multiple look lower without improving the original forecast.</li></ul><p>For a longer holding period, I care more about what happens to the earnings estimate. Say Lisa has a standing plan to buy more at $100. If $14 in earnings still looks reasonable, she’d pay about 7.1 times earnings. If the outlook has fallen to $8, she’d pay 12.5 times.</p><aside class="article-callout"><h3>The question I’d put on Lisa’s buy order</h3><p>If Nvidia hits $100, what happened on the way down? Write down the earnings you expect before you decide what you’re willing to pay.</p></aside></section><section class="source-block" id="sources"><div><p class="eyebrow">Evidence checked 2026-12-12</p><h2>Sources and notes</h2></div><div><ul class="source-list"><li id="source-prices"><span class="source-number">1</span><div><a href="https://stockanalysis.com/stocks/nvda/history/" target="_blank" rel="noopener noreferrer">Stock Analysis • NVDA daily prices, unadjusted closes</a><span class="source-date">Checked 2026-12-12</span></div></li><li id="source-board"><span class="source-number">2</span><div><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm" target="_blank" rel="noopener noreferrer">Nvidia • Board announcement, November 23</a><span class="source-date">Checked 2026-12-12</span></div></li><li id="source-filing"><span class="source-number">3</span><div><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm" target="_blank" rel="noopener noreferrer">Nvidia • Quarterly filing, including Note 10 and risk factors</a><span class="source-date">Checked 2026-12-12</span></div></li><li id="source-project"><span class="source-number">4</span><div><a href="https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/" target="_blank" rel="noopener noreferrer">Reuters • Dell and the Nscale project delay, December 11</a><span class="source-date">Checked 2026-12-12</span></div></li><li id="source-video"><span class="source-number">5</span><div><a href="https://www.youtube.com/watch?v=QPTjA_Ud67w&amp;t=96s" target="_blank" rel="noopener noreferrer">Paul On Money • Earnings inputs and scenario walkthrough, beginning at 1:36</a><span class="source-date">Checked 2026-12-12</span></div></li><li id="source-results"><span class="source-number">6</span><div><a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027" target="_blank" rel="noopener noreferrer">Nvidia • Fiscal 2027 third-quarter results and fourth-quarter outlook</a><span class="source-date">Checked 2026-12-12</span></div></li></ul><p>Prices and estimates reflect the dates cited above. Calculator results are hypothetical and exclude taxes, fees and dividends.</p></div></section><nav aria-label="Related reading"><h2>Related reading</h2><ul><li><a href="/articles/oracle-stock-analysis-fully-funded/">Can Oracle’s Fully Funded AI Buildout Pay Off for ORCL Investors?</a></li><li><a href="/articles/micron-stock-analysis-134-billion-contracts/">Micron Stock Analysis: Can $134B in Contracts Protect MU’s Profits?</a></li></ul></nav></article></main><footer class="foot"><div class="foot-inner"><p class="disclaimer">Educational information only, not financial, tax, legal, or medical advice.</p><p>© 2026 Paul On Money</p><p class="usage-note">Google Analytics uses its standard pseudonymous browser identifier to measure page views and broad article, video, and tool actions. Calculator entries, results, entered text, and health or financial details are not sent.</p></div></footer></div></body></html>
