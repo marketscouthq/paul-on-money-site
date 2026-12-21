@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "c402aad3d2b0f954483177b0fea7c4ff7a8176ef82c2a01d6f1d2c22244c2865",
+  "treeSha256": "e870203f8f21276c7c3cb8e328821a99dec1f580bed5f2052f686233ea310962",
   "files": [
     {
       "path": "_headers",
@@ -34,8 +34,8 @@
     },
     {
       "path": "articles/index.html",
-      "bytes": 12586,
-      "sha256": "c8183b22acb999b815e90fbc432ccf6f31b19e174390f8cd15de7702aa9403ef"
+      "bytes": 13963,
+      "sha256": "2c8445e4335c8866f16870b38d84f47cbba58b0fdf6b3121bef89948cb113f6f"
     },
     {
       "path": "articles/micron-stock-analysis-134-billion-contracts/index.html",
@@ -46,6 +46,11 @@
       "path": "articles/oracle-stock-analysis-fully-funded/index.html",
       "bytes": 54009,
       "sha256": "1ff0bc6d9c72523b6355339c3592189b046aa262c8d8913369a402ca5a1b2639"
+    },
+    {
+      "path": "articles/why-is-my-savings-account-interest-so-low/index.html",
+      "bytes": 29614,
+      "sha256": "0bf315f4b053ce5317850ebc8ad321fc9185da0d39e7fe7b52cc1794c34180f3"
     },
     {
       "path": "articles/why-is-nvidia-stock-dropping/index.html",
@@ -293,6 +298,36 @@
       "sha256": "e83ddf7563513dd6e4e62aabab36c4e0f1ba2154009d095b866b5e0e25bcfe14"
     },
     {
+      "path": "assets/savings-maya-1200.webp",
+      "bytes": 213652,
+      "sha256": "b9d5d5ed45e7214fe0fa1c943a9761fe9967ec2688eb6a270baeef322a3484ae"
+    },
+    {
+      "path": "assets/savings-maya-480.webp",
+      "bytes": 45788,
+      "sha256": "380c48090dd3be369a15723fe0f3a700975c4f91da2aa1bb4b77d04a3cb3b0fe"
+    },
+    {
+      "path": "assets/savings-maya-768.webp",
+      "bytes": 99866,
+      "sha256": "7d8685293e8dd1bb66a703a2d3b0ca978c33aa00e87a726514c0d9a5b650dede"
+    },
+    {
+      "path": "assets/savings-maya.png",
+      "bytes": 1592241,
+      "sha256": "b0565e70bc700b57ac8e3cfd7967639ddbc50dd575f5179dd1131eed3e3822aa"
+    },
+    {
+      "path": "assets/savings-poster.webp",
+      "bytes": 202778,
+      "sha256": "0301d210b3871ab5447c3c94358baa30fbecc5d9df83e91e1e9ce400090c2f70"
+    },
+    {
+      "path": "assets/savings-share.png",
+      "bytes": 1496961,
+      "sha256": "7d31553d4af3c96492fca75db9de25a553770baddb30a4f8421f7e5394c60e09"
+    },
+    {
       "path": "calculator-app.mjs",
       "bytes": 28245,
       "sha256": "1f01e6843694136303809fd1d2d2ff25f31982c1440abde90b01dd5341e2b5aa"
@@ -309,18 +344,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 17743,
-      "sha256": "d8e3fda14f6f73a5b0e7ffccfca046cccbb4913f89ef133a74876712237ed28c"
+      "bytes": 18477,
+      "sha256": "071f4a965820697f9a371fc4db4ec71d10f1688c7b7d42338a8e9a7ce20504fc"
     },
     {
       "path": "llms-full.txt",
-      "bytes": 136789,
-      "sha256": "3817f7f713ebedc47984ba08c134bd5e327ffec374cc49e7da1e89cdcd9e35cd"
+      "bytes": 149743,
+      "sha256": "3dd106529102ca80514731cd8682ab36ffcc65e98d9e8fc2a9c472b226b6852e"
     },
     {
       "path": "llms.txt",
-      "bytes": 3471,
-      "sha256": "5d27761f2ed5bb28869cab6d527e6c068b5c5205c28dfb0be5083f083b36b7f9"
+      "bytes": 3797,
+      "sha256": "e95174bb1cf1b1d62ccea49f0f492082d0c8c6487484c3bcae84370f2d7e61d6"
     },
     {
       "path": "robots.txt",
@@ -339,8 +374,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 979,
-      "sha256": "1f37d2d857bea396d5bc15b51c764f9a0fa6f6602937563a59a032f94ae7e96a"
+      "bytes": 1079,
+      "sha256": "b1cd4825013ded532160eefec1087c98a1a34c005d02dd0f41589a9f8adfa06f"
     },
     {
       "path": "tools/health-plan-comparison/index.html",
