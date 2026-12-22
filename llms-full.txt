@@ -30,6 +30,8 @@ Stock analysis
 
 Personal finance
 
+[Personal finance Dec 22, 2026 Is Renting Really Throwing Money Away? Rent vs Buy, With the Math](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/)
+
 [8:21 Personal finance Dec 21, 2026 Why Is My Savings Account Interest So Low? What 0.01% Really Costs](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
 
 [10:51 Stock analysis Dec 16, 2026 Can Oracle’s Fully Funded AI Buildout Pay Off for ORCL Investors?](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/)
@@ -208,6 +210,13 @@ Savings · 6 min read Published December 21, 2026
 
 Why big-bank savings accounts can pay 0.01% while online banks pay far more, what the gap costs on your balance, and five things to check before you move money.
 [Read the full guide →](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
+
+Housing · 9 min read Published December 22, 2026
+
+#### [Is Renting Really Throwing Money Away? Rent vs Buy, With the Math](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/)
+
+Homeowners pay interest, taxes, insurance and upkeep they never get back. A worked $410,000 example, a year-by-year rent vs buy comparison, what flips the answer and a calculator.
+[Read the full guide →](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/)
 
 Educational information only, not financial, tax, legal, or medical advice.
 
@@ -2271,6 +2280,242 @@ Evidence checked 2026-12-21
 
 - 9
 [Federal Reserve: Savings Deposits Frequently Asked Questions (2020 Regulation D change)](https://www.federalreserve.gov/supervisionreg/savings-deposits-frequently-asked-questions.htm) Checked 2026-12-20
+
+Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
+
+Educational information only, not financial, tax, legal, or medical advice.
+
+© 2026 Paul On Money
+
+Google Analytics uses its standard pseudonymous browser identifier to measure page views and broad article, video, and tool actions. Calculator entries, results, entered text, and health or financial details are not sent.
+
+---
+
+## Is Renting Really Throwing Money Away? Rent vs Buy, With the Math | Paul On Money
+
+Canonical URL: https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/
+
+Description: Homeowners pay interest, taxes, insurance and upkeep they never get back. A worked $410,000 example, a year-by-year rent vs buy comparison, what flips the answer and a calculator.
+
+[Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
+Published 2026-12-22
+
+Paul On Money · housing guide
+
+### Is Renting Really Throwing Money Away? Rent vs Buy, With the Math
+
+Homeowners pay interest, taxes, insurance and upkeep they never get back. A worked $410,000 example, a year-by-year rent vs buy comparison, what flips the answer and a calculator.
+
+By [Paul On Money](https://paulonmoney.com/about/)
+
+Image: Illustration of Marisol walking past the house she bought and Theo walking past the same kind of house he rents two streets over.
+
+Marisol buys, Theo rents the same kind of house for $2,000 a month.
+
+Plain answer
+
+No. Rent pays for a place to live, and owners also pay money they never get back: mostly mortgage interest, plus property tax, insurance, upkeep, PMI and closing costs. On a $410,000 home at 7.15%, I estimate those cost about $55,280 in year one, against about $24,200 in rent. Buying can still win. In my base case the renter who invested the difference stayed ahead for 30 years, but at $2,500 rent buying catches up in year 5, and at a 6.0% rate in year 8. It depends mostly on rent, the rate and how long you stay.
+
+#### Is renting really throwing money away?
+
+No. Rent buys you a place to live, the same way part of a mortgage payment does. The better question is how much of what you pay comes back to you later. Renters don’t get their rent back. But homeowners don’t get a big slice of their costs back either.
+
+Start with the first year of a mortgage. On a $410,000 home with 10% down at 7.15%, I estimate $26,266 of the $29,907 you pay the bank in year one is interest. That’s 87.8%. Nearly nine of every ten dollars is interest, and only about $3,640 goes toward the loan itself. [\[1\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-freddie-pmms) [\[2\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-nar-nov-2026)
+
+Buying can still come out ahead. It depends on your rent, how long you stay and the mortgage rate, and the rest of this page shows how much. Everything here is an estimate from one model with stated assumptions. It’s an example, not a forecast for your house.
+
+#### What does an owner pay that never comes back?
+
+Here are the year-one costs for the $410,000 home. I count only money that doesn’t build your wealth. Principal you pay down is savings, so it’s not on the list. The last line is the opportunity cost: what the $53,300 for the down payment and closing costs could have earned if it had been invested at 7% instead. [\[1\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-freddie-pmms) [\[7\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-cfpb-closing) [\[6\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-damodaran)
+
+Table: Estimated year-one costs the owner doesn’t get back, 10% down at 7.15%. Costs from the Paul On Money rent vs buy model, using the assumptions listed below.
+| Cost | Year one |
+| Mortgage interest | $26,266 |
+| Property tax (0.89% of home value) | $3,720 |
+| Home insurance | $2,500 |
+| Maintenance (1% of home value) | $4,180 |
+| PMI (0.7% of the loan, until you owe 80% of the price) | $2,583 |
+| Closing costs (3% of price) | $12,300 |
+| Opportunity cost of the down payment and closing costs | $3,731 |
+| Owner total | $55,280 |
+| Renter: rent plus renters insurance | $24,173 |
+
+The owner’s bill is higher, but there’s an offset. If the home grows 4.3% in a year, that’s about $17,630 on paper, which would leave the owner’s cost around $37,650. That’s an assumption, not a promise, and it shrinks when you pay roughly 6% to sell. So “rent is throwing money away” is half true. The same sentence is half true about a big part of owning.
+
+Month to month, I estimate owning costs about $3,562 in month 1 and about $3,587 by month 12, against about $2,014 for renting. That’s roughly three-quarters more. The example assumes a single filer. Itemized deductions of about $29,986 beat the $16,100 standard deduction, which is worth about $3,055 a year at a 22% bracket. A married couple filing jointly has a $32,200 standard deduction, so the same deduction would be worth nothing. [\[8\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-irs-std)
+
+#### Year by year: the buyer versus a renter who invests the difference
+
+To compare fairly, I follow two single people with the same income, savings and taste in homes. One buys. The other rents a comparable home and invests the down payment and closing costs on day one. Each month, whoever has the lower housing cost invests the difference. At the end, I subtract the 6% selling costs and 15% tax on gains, with the $250,000 single-filer home-sale exclusion for the buyer. [\[9\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-irs-701) [\[10\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-irs-409)
+
+Table: The starting numbers. Items marked secondary come from trade or consumer sites rather than a government or statistical source, so check them against a real quote. [\[2\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-nar-nov-2026) [\[16\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-mpa-down) [\[1\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-freddie-pmms) [\[7\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-cfpb-closing) [\[19\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-clever-commission) [\[17\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-nahb-tax) [\[18\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-nerdwallet-ins) [\[21\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-key-maint) [\[20\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-experian-pmi) [\[11\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-census-acs) [\[22\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-zillow-ris) [\[3\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-bls-cpi) [\[5\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-fhfa-data) [\[4\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-fhfa-news) [\[6\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-damodaran)
+| Input | Base case | Where it comes from |
+| Home price | $410,000 | NAR median existing-home price, November 2026: $409,400 |
+| Down payment | 10% | NAR says first-time buyers’ median is 9% (trade-press report) |
+| Mortgage | 30-year fixed, 7.15% | Freddie Mac average, week of December 17, 2026 |
+| Closing costs / selling costs | 3% / 6% | CFPB range of 2% to 5% to buy; agent surveys near 5.5% plus other costs to sell |
+| Property tax | 0.89% of value | National effective rate (NAHB analysis of Census data) |
+| Insurance / maintenance | $2,500 a year / 1% of value | 2026 consumer-site range; the low end of the 1% to 4% maintenance rule of thumb |
+| PMI | 0.7% of the loan a year | Middle of a 0.46% to 1.5% range |
+| Rent | $2,000 a month, up 3% a year | My judgment between Census-implied $1,741 and Zillow’s $2,243 typical single-family rent; growth from the BLS rent index |
+| Home price growth | 4.3% a year | FHFA index, 1991 to Q3 2026. The last 12 months were only 2.5% |
+| Investment return | 7% a year | My judgment, below the S&P 500’s roughly 10% since 1928 |
+| Filing status | Single | $250,000 home-sale exclusion and $16,100 standard deduction, rising 2.5% a year; a married-joint case is in the table below |
+
+Table: Estimated net worth in this example after selling costs and taxes. Negative means the buyer is behind.
+| Year | Buyer | Renter | Buyer minus renter |
+| 1 | $39,668 | $75,691 | −$36,023 |
+| 3 | $89,409 | $123,702 | −$34,293 |
+| 5 | $143,779 | $176,522 | −$32,743 |
+| 7 | $203,243 | $234,834 | −$31,592 |
+| 10 | $303,131 | $330,315 | −$27,184 |
+| 15 | $493,455 | $520,183 | −$26,728 |
+| 30 | $1,398,609 | $1,573,156 | −$174,547 |
+
+In this example, buying doesn’t catch up within 30 years. The gap is $36,023 in year one, narrows to about $21,237 around year 13, then widens to $174,547 by year 30. The rent is the reason. A $410,000 house that rents for $2,000 a month is cheaper to rent than to own at 7.15%, and a renter who invests the savings stays ahead.
+
+That is one example, not a verdict. Change one input and the answer can flip, which is the next section.
+
+#### What flips the answer?
+
+I changed one input at a time. The break-even is the first year the buyer’s net worth catches the renter’s. Other inputs stay at the base case. Some of these changes help the buyer a lot and some barely move anything.
+
+Table: Break-even year in the Paul On Money model when one input changes. “Falls back” means the buyer catches up, then slips behind again.
+| Change from base | Buyer catches the renter |
+| Base case (rent $2,000, rate 7.15%) | Not within 30 years |
+| Rent $1,750 | Not within 30 years |
+| Rent $2,250 | Year 8 |
+| Rent $2,500 | Year 5 |
+| Mortgage rate 6.0% | Year 8 |
+| Mortgage rate 5.5% | Year 6 |
+| Home price growth 5% | Year 9, then falls back |
+| Home price growth 6% | Year 5 |
+| Rent growth 4% a year | Year 12 |
+| Rent growth 5% a year | Year 10 |
+| Investment return 5% | Year 10 |
+| Investment return 4% | Year 8 |
+| Home +6%, rent $2,250 and rate 6.0% together | Year 3 |
+| Down payment 20% | Year 10, then falls back |
+| Down payment 5%, or maintenance 2%, one at a time | Not within 30 years |
+| Married filing jointly instead of single | Not within 30 years |
+
+The biggest single lever is rent. Buying ties with renting at year 10 when the starting rent is about $2,147 a month at 7.15%, or about $1,901 at a 6.0% rate. Put differently, a 10-year stay ties when a year of rent is about 6.3% of the home’s price at 7.15%, or about 5.6% at 6.0%. Below that, renting and investing came out ahead in this model.
+
+How long you stay matters too. In the base case the gap is $27,184 at year 10, and the NAR 2026 profile puts the median time sellers stayed at 12 years. [\[12\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-nar-profile)
+
+It also explains why you’ll see opposite headlines. Realtor.com said in July 2026 that renting a starter home was cheaper than buying in all 50 of the largest metros, with buying costing $858 a month or 50.6% more. ATTOM found that owning took a smaller share of local wages than renting in 57.7% of counties. They answer different questions. Realtor.com looked at starter homes, asking prices and metros. ATTOM looked at single-family homes against three-bedroom rents with 20% down, across counties. Neither is wrong, and both are averages of places. [\[13\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-realtor-july) [\[14\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-attom)
+
+Rents aren’t moving in one direction either. Apartment List’s asking-rent median fell for a third straight month in November 2026, while the BLS measure of what current tenants pay was up 3.0% over 12 months. [\[15\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-apartment-list) [\[3\]](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/#source-bls-cpi)
+
+#### What if the renter doesn’t invest the difference?
+
+The renter’s lead depends on a habit: putting the monthly savings to work every month, for decades, through bad years. Here’s the same example if the renter invests only the $53,300 lump sum and spends the monthly savings.
+
+Table: Renter invests only the down payment and closing costs; buyer’s net worth from the table above. Estimates after taxes.
+| Year | Renter, lump sum only | Buyer |
+| 5 | $71,538 | $143,779 |
+| 10 | $97,117 | $303,131 |
+| 30 | $352,868 | $1,398,609 |
+
+A mortgage works like forced saving. You pay it whether or not you feel like saving that month. If you know you wouldn’t invest the difference, that’s a real point for buying. Leverage cuts both ways too: 4.3% growth applies to the whole $410,000, not just your $41,000, and it works in reverse if prices fall. Renting also keeps you flexible, with no $12,300 of closing costs and no 6% to sell.
+
+#### Try your own numbers
+
+The calculator starts with the numbers above. Put in your own home price, rent, rate and plans. Tell it how many years you expect to stay and compare the net worth, the break-even year and the year-one costs.
+
+##### Rent vs buy: try your own numbers
+
+The starting numbers are the $410,000 example above. Change any of them. Everything is calculated in your browser and nothing you type is sent anywhere.
+
+Reset to the video assumptions
+
+Held fixed: renters insurance $173 a year, insurance and rent-insurance growth 3% a year, 15% tax on investment gains and on home-sale gain above the exclusion, a 22% rate for the mortgage-interest deduction (used only if itemizing beats the standard deduction), no refinance, no HOA, no moving costs. The renter invests the down payment and closing costs on day one, then whoever has the lower monthly housing cost invests the difference. Estimates, not advice.
+
+It’s a simplified model. It holds your rate and rent growth steady for 30 years, raises the standard deduction 2.5% a year with inflation, and doesn’t include a refinance, state income tax, HOA fees, utilities, price drops, a job move or down-payment help. A refinance if rates fall would favor the buyer.
+
+#### What to check for your city
+
+- Price to rent for a comparable house. Divide a year of rent by the price. In this model, a 10-year stay ties at about 6.3% at a 7.15% rate and about 5.6% at 6.0%.
+
+- Real quotes for your rate, PMI, property tax and insurance. Tax and insurance vary the most by state.
+
+- How long you will really stay, compared with the break-even year.
+
+- Whether you would actually invest the monthly difference, and whether you would itemize deductions.
+
+- How much cash is left after the down payment and closing costs, including an emergency fund.
+
+Rates, rents and prices on this page were checked in December 2026 and will change. The 7.15% mortgage rate is Freddie Mac’s average for the week of December 17, and it is the number most likely to be stale. These are examples, not advice. I’m not a licensed financial professional. I’m sharing my opinions and what I’ve learned. This is education, not personal advice. Do your own research.
+
+Evidence checked 2026-12-21
+
+#### Sources and notes
+
+- 1
+[Freddie Mac Primary Mortgage Market Survey: 30-year fixed average 7.15%, week of December 17, 2026](https://www.freddiemac.com/pmms) Checked 2026-12-21
+
+- 2
+[National Association of Realtors: November 2026 existing-home sales, median price $409,400 (released December 9, 2026)](https://nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november) Checked 2026-12-21
+
+- 3
+[U.S. Bureau of Labor Statistics CPI, November 2026: rent of primary residence up 3.0% over 12 months (released December 10, 2026)](https://www.bls.gov/news.release/archives/cpi_12102026.htm) Checked 2026-12-21
+
+- 4
+[Federal Housing Finance Agency: house prices up 2.5% from Q3 2025 to Q3 2026 (released November 24, 2026)](https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter) Checked 2026-12-21
+
+- 5
+[FHFA House Price Index quarterly data, 1991Q1 to 2026Q3: 4.28% a year compound (Paul On Money calculation from the public dataset)](https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_po_us_and_census.csv) Checked 2026-12-21
+
+- 6
+[Aswath Damodaran, NYU Stern: Historical Returns on Stocks, Bonds and Bills, S&P 500 total return about 10.0% a year, 1928-2025 (Paul On Money calculation from the table)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html) Checked 2026-12-21
+
+- 7
+[Consumer Financial Protection Bureau: closing costs typically 2% to 5% of the purchase price](https://www.consumerfinance.gov/owning-a-home/prepare/figure-out-how-much-you-want-to-spend/) Checked 2026-12-21
+
+- 8
+[IRS: 2026 standard deduction $16,100 single, $32,200 married filing jointly (IR-2025-103)](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill) Checked 2026-12-21
+
+- 9
+[IRS Tax Topic 701: sale of your home, $250,000 / $500,000 gain exclusion](https://www.irs.gov/taxtopics/tc701) Checked 2026-12-21
+
+- 10
+[IRS Tax Topic 409: capital gains and losses, 15% middle long-term rate](https://www.irs.gov/taxtopics/tc409) Checked 2026-12-21
+
+- 11
+[U.S. Census Bureau, American Community Survey 2020-2024: median rent $1,413, median home value $332,700](https://www.census.gov/library/stories/2026/01/housing-costs.html) Checked 2026-12-21
+
+- 12
+[NAR Economists’ Outlook: 2026 Profile of Home Buyers and Sellers, median seller stayed 12 years](https://www.nar.realtor/news/economists-outlook/top-10-takeaways-from-nars-2026-profile-of-home-buyers-and-sellers) Checked 2026-12-21
+
+- 13
+[Realtor.com Rent Report, July 2026: renting a starter home cheaper than buying in all 50 largest metros (read through a press-release reprint, not the Realtor.com page)](https://www.realtor.com/research/july-2026-rent/) Checked 2026-12-21
+
+- 14
+[ATTOM 2026 Rental Affordability Report: owning took a smaller share of local wages than renting in 57.7% of counties (2025 data)](https://www.attomdata.com/news/market-trends/home-sales-prices/2026-rental-affordability-report/) Checked 2026-12-21
+
+- 15
+[Apartment List National Rent Report, November 2026: asking-rent median fell a third straight month](https://www.apartmentlist.com/research/national-rent-data) Checked 2026-12-21
+
+- 16
+[Mortgage Professional America, reporting NAR’s 2026 profile: median first-time-buyer down payment 9% (secondary source)](https://www.mpamag.com/us/mortgage-industry/market-updates/first-time-buyer-share-inches-up-as-cash-purchases-hit-record/596333) Checked 2026-12-21
+
+- 17
+[NAHB analysis of Census data: national effective property tax rate 0.89% (secondary source)](https://eyeonhousing.org/2026/12/property-taxes-by-state-2025/) Checked 2026-12-21
+
+- 18
+[NerdWallet: 2026 homeowners insurance pricing report, about $2,500 to $2,900 a year (secondary source)](https://www.nerdwallet.com/insurance/homeowners/home-insurance-pricing-report-2026) Checked 2026-12-21
+
+- 19
+[Clever Real Estate: agent commission survey, 2026 (secondary source)](https://listwithclever.com/research/average-real-estate-commission-rates/) Checked 2026-12-21
+
+- 20
+[Experian: how much PMI costs, 0.46% to 1.5% of the loan a year (secondary source)](https://www.experian.com/blogs/ask-experian/how-much-does-private-mortgage-insurance-pmi-cost) Checked 2026-12-21
+
+- 21
+[KeyBank: cost of homeownership, 1% to 4% maintenance rule of thumb (secondary source)](https://www.key.com/personal/financial-wellness/articles/cost-of-homeownership.html) Checked 2026-12-21
+
+- 22
+[RISMedia reporting Zillow: typical single-family rent $2,243 a month, month of data not stated (secondary source)](https://www.rismedia.com/?p=480645) Checked 2026-12-21
 
 Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
 

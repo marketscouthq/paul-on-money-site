@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "e870203f8f21276c7c3cb8e328821a99dec1f580bed5f2052f686233ea310962",
+  "treeSha256": "0e75b42232172578c4cb661beb400d0880d436e29370311f636a53045e67eb2e",
   "files": [
     {
       "path": "_headers",
@@ -34,8 +34,8 @@
     },
     {
       "path": "articles/index.html",
-      "bytes": 13963,
-      "sha256": "2c8445e4335c8866f16870b38d84f47cbba58b0fdf6b3121bef89948cb113f6f"
+      "bytes": 15378,
+      "sha256": "bb20da66065d3bb70ab5dae7edf8dc6899c88deaf43e127604a47f43c5a151a4"
     },
     {
       "path": "articles/micron-stock-analysis-134-billion-contracts/index.html",
@@ -46,6 +46,11 @@
       "path": "articles/oracle-stock-analysis-fully-funded/index.html",
       "bytes": 54009,
       "sha256": "1ff0bc6d9c72523b6355339c3592189b046aa262c8d8913369a402ca5a1b2639"
+    },
+    {
+      "path": "articles/rent-vs-buy-is-renting-throwing-money-away/index.html",
+      "bytes": 52443,
+      "sha256": "33e07ae502307cc16491871a12d0b67b4fca3e0ed538b84ea2a1f12e68194b03"
     },
     {
       "path": "articles/why-is-my-savings-account-interest-so-low/index.html",
@@ -298,6 +303,26 @@
       "sha256": "e83ddf7563513dd6e4e62aabab36c4e0f1ba2154009d095b866b5e0e25bcfe14"
     },
     {
+      "path": "assets/rent-vs-buy-hero-1200.webp",
+      "bytes": 98438,
+      "sha256": "3fc12ce27c23fa0f9390f53cdd317f93c49f54d1eea738cccbf8cedcb61ee664"
+    },
+    {
+      "path": "assets/rent-vs-buy-hero-480.webp",
+      "bytes": 28966,
+      "sha256": "8b60d24a4d5997fbd15ce45cf6d3c2f04354567908db099341da5be1ef8d0554"
+    },
+    {
+      "path": "assets/rent-vs-buy-hero-768.webp",
+      "bytes": 55200,
+      "sha256": "e273d546efb5aa498cb33e2b238e90b8ab5736461a98af1cb396274fb3ccbe99"
+    },
+    {
+      "path": "assets/rent-vs-buy-hero.png",
+      "bytes": 906257,
+      "sha256": "edfec29414a3dcb2a5efe7552d22ed49837285c4b019a69524d4ba807bfd1255"
+    },
+    {
       "path": "assets/savings-maya-1200.webp",
       "bytes": 213652,
       "sha256": "b9d5d5ed45e7214fe0fa1c943a9761fe9967ec2688eb6a270baeef322a3484ae"
@@ -344,18 +369,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 18477,
-      "sha256": "071f4a965820697f9a371fc4db4ec71d10f1688c7b7d42338a8e9a7ce20504fc"
+      "bytes": 19081,
+      "sha256": "596deb2225a82adc42e2e165e6b50715657e9674048d10d9573bfaaaf0528f21"
     },
     {
       "path": "llms-full.txt",
-      "bytes": 149743,
-      "sha256": "3dd106529102ca80514731cd8682ab36ffcc65e98d9e8fc2a9c472b226b6852e"
+      "bytes": 171043,
+      "sha256": "0f28a811f22642ba64f2720bf35f2fb2bcee955ef17333c6887d49221fbea2f6"
     },
     {
       "path": "llms.txt",
-      "bytes": 3797,
-      "sha256": "e95174bb1cf1b1d62ccea49f0f492082d0c8c6487484c3bcae84370f2d7e61d6"
+      "bytes": 4142,
+      "sha256": "786cd2326527a328afa59e7b86c62f31db3987b113df7487f58bea208479aa30"
     },
     {
       "path": "robots.txt",
@@ -374,8 +399,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 1079,
-      "sha256": "b1cd4825013ded532160eefec1087c98a1a34c005d02dd0f41589a9f8adfa06f"
+      "bytes": 1180,
+      "sha256": "70cf93e2c433171fabe374b486d0f112c506ae5677929ca6c8541b049ef6b495"
     },
     {
       "path": "tools/health-plan-comparison/index.html",
