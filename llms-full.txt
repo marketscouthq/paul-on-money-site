@@ -30,6 +30,8 @@ Stock analysis
 
 Personal finance
 
+[Personal finance Dec 23, 2026 Credit Card Minimum Payment: 17 Years to Pay Off, or 5?](https://paulonmoney.com/articles/credit-card-minimum-payment/)
+
 [11:53 Personal finance Dec 22, 2026 Is Renting Really Throwing Money Away? Rent vs Buy, With the Math](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/)
 
 [8:21 Personal finance Dec 21, 2026 Why Is My Savings Account Interest So Low? What 0.01% Really Costs](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
@@ -217,6 +219,13 @@ Housing · 9 min read Published December 22, 2026
 
 Homeowners pay interest, taxes, insurance and upkeep they never get back. A worked $410,000 example, a year-by-year rent vs buy comparison, what flips the answer and a calculator.
 [Read the full guide →](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/)
+
+Credit cards · 9 min read Published December 23, 2026
+
+#### [Credit Card Minimum Payment: 17 Years to Pay Off, or 5?](https://paulonmoney.com/articles/credit-card-minimum-payment/)
+
+How a credit card minimum payment is worked out, why paying only the minimum can take 17 years, a payoff calculator, and the ways out with the catch for each.
+[Read the full guide →](https://paulonmoney.com/articles/credit-card-minimum-payment/)
 
 Educational information only, not financial, tax, legal, or medical advice.
 
@@ -2524,6 +2533,229 @@ Evidence checked 2026-12-21
 [RISMedia reporting Zillow: typical single-family rent $2,243 a month, month of data not stated (secondary source)](https://www.rismedia.com/?p=480645) Checked 2026-12-21
 
 Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
+
+Educational information only, not financial, tax, legal, or medical advice.
+
+© 2026 Paul On Money
+
+Google Analytics uses its standard pseudonymous browser identifier to measure page views and broad article, video, and tool actions. Calculator entries, results, entered text, and health or financial details are not sent.
+
+---
+
+## Credit Card Minimum Payment: 17 Years to Pay Off, or 5? | Paul On Money
+
+Canonical URL: https://paulonmoney.com/articles/credit-card-minimum-payment/
+
+Description: How a credit card minimum payment is worked out, why paying only the minimum can take 17 years, a payoff calculator, and the ways out with the catch for each.
+
+[Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
+Published 2026-12-23
+
+Paul On Money · credit card guide
+
+### Credit Card Minimum Payment: 17 Years to Pay Off, or 5?
+
+How a credit card minimum payment is worked out, why paying only the minimum can take 17 years, a payoff calculator, and the ways out with the catch for each.
+
+By [Paul On Money](https://paulonmoney.com/about/)
+
+Image: Cartoon of a worried man labeled 17 years and a smiling woman labeled 5 years, each holding the same credit card, above the words Same $192?
+
+Same card, same debt, same first payment.
+
+Plain answer
+
+Paying only the minimum on a $6,659 balance at 22.36% takes about 17 and a half years and costs about $10,500 in interest, on top of the $6,659. The first minimum is about $192. Keep paying that same $192 every month instead, and the card is paid off in 4 years and 9 months with about $4,150 in interest. The gap comes from the minimum getting smaller as you pay.
+
+#### How long does paying only the minimum take?
+
+On the example here, about 17 and a half years. The example is a $6,659 balance, which is Experian’s average credit card debt per consumer, across all of a person’s cards (March 2026). The rate is 22.36%, the Federal Reserve’s average for card accounts that are being charged interest (August 2026). APR means annual percentage rate: the yearly price of borrowing on the card. [\[1\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-experian) [\[2\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-fed-g19)
+
+Picture two people, Ben and Jess. Each owes $6,659 and stops using the card. Ben sets automatic payments to “minimum”. Jess picks “a fixed amount” and types in $192, the amount of the first minimum. That is the only difference.
+
+Table: Same $6,659 at 22.36%, no new purchases.
+| | Ben: minimum | Jess: $191.91 |
+| First payment | $191.91 | $191.91 |
+| Time to pay off | 210 months | 57 months |
+| Total interest | $10,507.55 | $4,152.32 |
+| Total paid | $17,166.55 | $10,811.32 |
+
+#### How is the minimum payment worked out?
+
+Each bank has its own formula, and it is written in your card agreement. This page uses Chase’s: the larger of $40, or 1% of the balance plus that month’s interest and any late fees. [\[3\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-chase)
+
+Minimum payment (this example)
+The larger of $40, or 1% of the new balance + the month’s interest
+
+In month one, interest is the balance times the APR divided by 12: $124.08. That makes the new balance $6,783.08. One percent of that is $67.83. Add the $124.08 of interest and the minimum is $191.91. Chase works out interest from daily balances. This page adds it once a month to keep the math simple.
+
+So about 65 cents of each dollar in that first payment is interest. Only $67.83 comes off the debt.
+
+Next month you owe a little less, so the bank asks for a little less: $189.96. That feels like a break, but it slows the payoff. A fixed payment does not shrink, so more of it goes to the debt every month.
+
+#### What happens year by year?
+
+For the first year the two look almost the same. The difference piles up later.
+
+Table: Bill and balance at the end of each year shown, $6,659 at 22.36%.
+| Year | Ben’s minimum bill | Ben still owes | Jess still owes |
+| 1 | $171.47 | $5,889.10 | $5,756.22 |
+| 2 | $151.65 | $5,208.24 | $4,629.54 |
+| 3 | $134.11 | $4,606.10 | $3,223.46 |
+| 5 | $104.90 | $3,602.61 | Paid off |
+| 10 | $56.75 | $1,949.04 | Paid off |
+| 15 | $40.00 | $901.35 | Paid off |
+
+Jess makes the last payment, $64.36, in month 57. By then Ben has paid $8,329.33, more than the original debt, and still owes $3,714.99. Near the end of year 13 Ben’s bill reaches the $40 floor and stops shrinking. That steady payment is what finally finishes the debt.
+
+##### Already a few years in?
+
+By month 57 Ben’s minimum is down to $108.16, so going back to $191.91 means finding $83.75 more a month. If Ben does switch then, the remaining $3,714.99 takes 25 more months and $935.92 in interest. Staying on the minimum takes 153 more months and $5,122.23.
+
+#### Try your own numbers
+
+The balance and APR on your statement can go in here. The fixed payment starts at your first minimum until you type a different one. Add an extra amount each month to see how much sooner the card is paid off. Below that, the calculator runs the eight ways out from the video on your numbers. You can change what each one assumes.
+
+##### Minimum payment calculator
+
+The starting numbers are the $6,659 example on this page. Change any of them. Everything is calculated in your browser and nothing you type is sent anywhere.
+
+Change what the 8 ways assume
+
+These start at the video’s figures. The hardship break is only an example, because each card company sets its own terms.
+
+Reset to the example
+
+Assumes no new purchases, no fees except the ones shown, and a card rate that stays the same. Interest is one twelfth of the APR each month. The minimum is the larger of the smallest minimum or the percent of your balance plus that month’s interest. Your card’s formula may differ. Estimates, not advice.
+
+#### The Minimum Payment Warning on your statement
+
+On most credit cards, federal rules require a box on the statement called the Minimum Payment Warning. It shows about how many years the minimum could take and the total you would pay, assuming you stop using the card. In most cases where it would take more than three years, it also shows the monthly payment that would clear the balance in three years. It gives a toll-free number for information about credit counseling. [\[4\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-reg-z)
+
+On the original $6,659, the three-year payment is $255.56 a month. The box rounds to whole years, so for this example it could show 18. Your statement’s figures are the bank’s own estimate and may differ from this page.
+
+Reading the box may not be enough. When one UK lender tested a warning based on the American one, it did not change what people paid. So something has to change, such as a payment setting, or one phone call. [\[5\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-fca-44)
+
+#### Ways out, by situation
+
+All figures use the same $6,659 at 22.36% with no new purchases. Without any change, a fixed $191.91 takes 57 months and $4,152.32 in interest.
+
+##### You can pay today’s minimum, but not much more
+
+One option is to switch automatic payments from “minimum” to a fixed amount equal to today’s minimum. Catch: the bill never gets easier, and the minimum can climb above that number, so it is worth checking now and then.
+
+Another option is to call the card company and ask for a lower rate. In a LendingTree survey published in June 2026, 84% of cardholders who asked said they got one, with an average cut of 6.3 percentage points. At 16.06% with the same $191.91, and assuming the cut lasts until the card is paid off, payoff takes 47 months and $2,353.40. Catch: those are people reporting on themselves, not a promise. [\[7\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-lendingtree)
+
+##### You can’t pay the minimum
+
+One option is to call before missing a payment and ask about a hardship program, with a figure for what you can afford and for how long. Catch: the break ends, so it is worth asking when, and what happens to the card. [\[8\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-cfpb-hardship)
+
+A nonprofit credit counselor can set up a debt management plan: you make one monthly payment, the counselor pays the cards, and rates may drop to 10% or less. Plans usually run 36 to 60 months. Catch: you will probably have to close some or all of your cards, and you'll likely pay a setup fee and a monthly fee. One approach is to ask about the fees first, and whether they can be waived. [\[9\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-nfcc)
+
+Table: A debt management plan at an assumed 10%, with $191.91 a month covering any fee.
+| Monthly fee | Months | Interest plus fees |
+| $0 | 42 | $1,233.67 |
+| $25 | 49 | $2,694.86 |
+| $50 | 60 | $4,822.63 |
+
+With the $50 fee, this example costs $670.31 more than paying $191.91 to the card yourself.
+
+##### Your credit is in decent shape
+
+A personal loan has a set last payment date. Banks averaged 11.90% on 24-month personal loans in the Federal Reserve’s release of December 7, 2026. If that rate applied to a 48-month loan, which is an assumption, the payment would be $175.03 and the interest $1,742.44. Catch: you have to qualify, and some lenders take a fee out of the money, so compare the APR. [\[2\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-fed-g19)
+
+A federal credit union is worth a quote: on most loans it can’t charge more than 18%, a ceiling in effect through September 10, 2027. [\[10\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-ncua)
+
+A 0% balance transfer moves the debt to a new card. Say the offer is 18 months at 0% with a 3% fee ($199.77), and you keep paying $191.91. This assumes approval to move the whole balance. Clearing it within the 18 months takes $381.04 a month. At $191.91, about $3,400 is left when the offer ends. If the new card then charges 22.36%, payoff takes 40 months in all, and the fee and interest together come to $967.14. Catch: approval is not certain, the rate rises after the offer, new purchases may get no grace period, and the old card is now empty and tempting. [\[11\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-cfpb-consolidate)
+
+##### You have some extra money
+
+The average federal tax refund was $3,366 (filing season figures through October 16, 2026). Putting that on the card in month three and then paying $191.91 clears it in 23 months with $984.81 in interest. Catch: using the whole refund leaves nothing for a surprise bill. With no emergency cushion, one approach is to keep some back. [\[12\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-irs)
+
+Paying half, $95.96, every two weeks clears it in about 4 years and 1 month with about $3,470 in interest. Most of the saving comes from the calendar: 26 half payments a year is 13 monthly payments instead of 12, so you need about $192 more a year. Just splitting the same monthly payment in two saves only about $90 in total. Catch: the full minimum still has to arrive by the due date.
+
+Table: Small extras add up.
+| Each month | Months | Interest |
+| Fixed $191.91 | 57 | $4,152.32 |
+| $25 more | 46 | $3,312.57 |
+| $50 more | 39 | $2,766.51 |
+| $100 more | 30 | $2,092.56 |
+
+##### You have more than one card
+
+One approach is to cover every minimum, keep the total paid each month the same, and put everything extra toward the card with the highest rate. That saves the most interest. If a quick win would keep you going, another approach starts with the smallest balance. Either way, when a card is paid off, its payment moves to the next one.
+
+#### When is paying the minimum fine?
+
+In a tight month, paying the minimum on time keeps the account current and avoids a late fee. If an extra payment to the card would leave no money for groceries, that is what the minimum is there for.
+
+On a small balance it matters much less. At $1,000 and 22.36% under this formula, the minimum is the $40 floor, and the card is paid off in 34 months with $358.60 in interest. The trouble is a large balance, where a short-term fallback quietly becomes the plan.
+
+#### What to avoid: debt settlement
+
+Debt settlement companies offer to get your debt reduced for a fee, and may tell you to stop paying in the meantime. Late fees and interest can pile up, your credit can be damaged, and the card company can still sue. This is different from nonprofit credit counseling. [\[13\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-cfpb-settlement) [\[9\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-nfcc)
+
+#### What does this math leave out?
+
+New purchases. While you carry a balance, new purchases usually start collecting interest the day you buy them. [\[14\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-cfpb-purchases)
+
+Real behavior. When UK researchers hid the automatic-minimum option, more people chose a fixed payment. After seven statements, though, the researchers found no significant difference in debt. Automatic payments went up, and the value of manual payments went down. [\[6\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-fca-45)
+
+- Fees, and rate changes. The rate here never changes. Card rates have moved since the August average used here.
+
+- Other banks’ formulas. With a $25 floor instead of $40, this example takes 256 months and $11,135.09 in interest.
+
+- Daily interest. Many cards charge interest daily. On that basis the minimum-only example costs about $10,608.63.
+
+This is general education, not advice for your situation. Your rate, your bank’s formula and your budget will change the numbers.
+
+Evidence checked 2026-12-22
+
+#### Sources and notes
+
+- 1
+[Experian: state of credit cards. Average balance as of March 2026, published July 27, 2026](https://www.experian.com/blogs/ask-experian/state-of-credit-cards/) Checked 2026-12-22
+
+- 2
+[Federal Reserve G.19 Consumer Credit, released December 7, 2026](https://www.federalreserve.gov/releases/g19/current/) Checked 2026-12-22
+
+- 3
+[Chase cardmember agreements (COL00095, COL00096), minimum payment formula, Prime as of September 30, 2026](https://www.chase.com/content/feed/public/creditcards/cma/Chase/COL00095.pdf) Checked 2026-12-22
+
+- 4
+[CFPB: Regulation Z 1026.7(b)(12), repayment disclosures](https://www.consumerfinance.gov/rules-policy/regulations/1026/7/) Checked 2026-12-22
+
+- 5
+[UK Financial Conduct Authority, Occasional Paper 44, July 2018](https://www.fca.org.uk/publication/occasional-papers/occasional-paper-44.pdf) Checked 2026-12-22
+
+- 6
+[UK Financial Conduct Authority, Occasional Paper 45, 2018](https://www.fca.org.uk/publication/occasional-papers/occasional-paper-45.pdf) Checked 2026-12-22
+
+- 7
+[LendingTree survey on asking for a lower APR, June 4, 2026](https://www.lendingtree.com/money-insights/asking-for-lower-apr/) Checked 2026-12-22
+
+- 8
+[CFPB: what to do if you can’t pay your credit card bills, reviewed September 2, 2026](https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-i-cant-pay-my-credit-card-bills-en-1697/) Checked 2026-12-22
+
+- 9
+[NFCC: debt relief programs, updated July 31, 2026](https://www.nfcc.org/blog/debt-relief-programs-the-pros-and-cons-of-each-type/) Checked 2026-12-22
+
+- 10
+[NCUA: loan interest rate ceiling, in effect through September 10, 2027](https://ncua.gov/newsroom/press-release/2026/ncua-board-extends-loan-interest-rate-ceiling) Checked 2026-12-22
+
+- 11
+[CFPB: consolidating credit card debt, reviewed September 2, 2026](https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-about-consolidating-my-credit-card-debt-en-1861/) Checked 2026-12-22
+
+- 12
+[IRS: filing season statistics for the week ending October 16, 2026](https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-oct-16-2026) Checked 2026-12-22
+
+- 13
+[CFPB: credit counseling and debt settlement, October 28, 2026](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-credit-counseling-and-debt-settlement-debt-consolidation-or-credit-repair-en-1449/) Checked 2026-12-22
+
+- 14
+[CFPB: interest on new purchases while carrying a balance, reviewed November 20, 2026](https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/) Checked 2026-12-22
+
+Rates, averages and rules are as of the dates above and can change. Your card agreement and statement have your own numbers. This is general education, not advice for your situation.
 
 Educational information only, not financial, tax, legal, or medical advice.
 
