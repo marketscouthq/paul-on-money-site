@@ -122,6 +122,21 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .article-list-empty{display:grid;grid-template-columns:1fr;gap:12px;align-items:start;padding:25px 0;border-top:1px solid var(--line)}
 .article-list-empty h2{font:800 26px/1.13 Bricolage,system-ui,sans-serif;margin:7px 0}
 .article-list-empty .section-intro{max-width:720px;margin:0}
+.article-finder{max-width:1040px;margin:4px 0 22px}
+.article-finder[hidden],.article-card[hidden]{display:none}
+.article-finder label{display:block;margin-bottom:8px;font-size:14px;font-weight:800}
+.article-search-row{display:flex;gap:10px;max-width:640px}
+.article-search-row input{flex:1;min-width:0;height:50px;padding:0 14px;border:1px solid var(--muted);border-radius:9px;background:#fff;font-size:16px}
+.article-finder button{min-height:44px;border:0;cursor:pointer;font-size:14px;font-weight:800}
+.article-search-row button{padding:0 22px;border-radius:9px;background:var(--sun)}
+.article-topics{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.article-topics button{padding:0 15px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.article-topics button span{font-weight:600;opacity:.75}
+.article-topics button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.article-search-row button:hover,.article-topics button[aria-pressed=false]:hover{background:#ffd66c}
+.article-count{min-height:44px;display:flex;align-items:center;flex-wrap:wrap;gap:0 12px;margin:10px 0 0;font-size:14px;color:var(--muted)}
+.article-count button{padding:0;background:none;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.article-finder :focus-visible{outline-color:#1b65af}
 .feature-figure{margin:0;background:#fff;border:1px solid var(--line);padding:9px 9px 0;box-shadow:5px 5px 0 var(--sun)}
 .feature-figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .feature-figure figcaption{padding:11px 3px;color:var(--muted);font-size:11px}

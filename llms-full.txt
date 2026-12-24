@@ -164,54 +164,30 @@ Companion articles and videos
 
 Each article pairs with a public video when available and links to the sources behind its material claims.
 
-Health plan costs · 15 min read Published October 17, 2026
+Search the articles
 
-#### [HDHP vs PPO: Is the Cheaper Plan Really Cheaper?](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/)
+Search
 
-Compare monthly premiums, covered-care costs, employer HSA money, tax rules, and bill timing before choosing a health plan.
-[Read the full guide →](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/)
+All 9
 
-Health plan networks · 5 min read Published November 16, 2026
+Credit cards 1
 
-#### [HMO vs PPO: Which Rules Can You Live With?](https://paulonmoney.com/articles/hmo-vs-ppo/)
+Housing 1
 
-Compare HMO and PPO networks, specialist referrals, prior approval and total costs. Four practical questions to ask before choosing your health plan.
-[Read the full guide →](https://paulonmoney.com/articles/hmo-vs-ppo/)
+Savings 1
 
-Health accounts · 5 min read Published November 16, 2026
+Stock analysis 3
 
-#### [HSA vs FSA: Which One Makes Sense for You?](https://paulonmoney.com/articles/hsa-vs-fsa/)
+Health plans 3
 
-HSA or FSA? Start with eligibility, then compare tax benefits, rollover rules, access to money and the medical bills you actually expect.
-[Read the full guide →](https://paulonmoney.com/articles/hsa-vs-fsa/)
+Show all articles
 
-Stock analysis · 8 min read Published December 12, 2026
+Credit cards · 9 min read Published December 23, 2026
 
-#### [Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/)
+#### [Credit Card Minimum Payment: 17 Years to Pay Off, or 5?](https://paulonmoney.com/articles/credit-card-minimum-payment/)
 
-Why is Nvidia stock dropping? See what NVDA needs to earn to justify $127.53, compare five price scenarios and check the extra week in Nvidia’s outlook.
-[Read the full guide →](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/)
-
-Stock analysis · 6 min read Published December 14, 2026
-
-#### [Micron Stock Analysis: Can $134B in Contracts Protect MU’s Profits?](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/)
-
-How much of Micron’s profit is protected if memory prices fall? Test MU stock earnings, price floors and valuation with a million-chip example and calculator.
-[Read the full guide →](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/)
-
-Stock analysis · 8 min read Published December 16, 2026
-
-#### [Can Oracle’s Fully Funded AI Buildout Pay Off for ORCL Investors?](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/)
-
-Oracle’s funding plan, $13.3B customer refunds and cash-flow timing explained. Test the earnings and exit multiple needed for an illustrative ORCL return.
-[Read the full guide →](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/)
-
-Savings · 6 min read Published December 21, 2026
-
-#### [Why Is My Savings Account Interest So Low? What 0.01% Really Costs](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
-
-Why big-bank savings accounts can pay 0.01% while online banks pay far more, what the gap costs on your balance, and five things to check before you move money.
-[Read the full guide →](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
+How a credit card minimum payment is worked out, why paying only the minimum can take 17 years, a payoff calculator, and the ways out with the catch for each.
+[Read the full guide →](https://paulonmoney.com/articles/credit-card-minimum-payment/)
 
 Housing · 9 min read Published December 22, 2026
 
@@ -220,12 +196,54 @@ Housing · 9 min read Published December 22, 2026
 Homeowners pay interest, taxes, insurance and upkeep they never get back. A worked $410,000 example, a year-by-year rent vs buy comparison, what flips the answer and a calculator.
 [Read the full guide →](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/)
 
-Credit cards · 9 min read Published December 23, 2026
+Savings · 6 min read Published December 21, 2026
 
-#### [Credit Card Minimum Payment: 17 Years to Pay Off, or 5?](https://paulonmoney.com/articles/credit-card-minimum-payment/)
+#### [Why Is My Savings Account Interest So Low? What 0.01% Really Costs](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
 
-How a credit card minimum payment is worked out, why paying only the minimum can take 17 years, a payoff calculator, and the ways out with the catch for each.
-[Read the full guide →](https://paulonmoney.com/articles/credit-card-minimum-payment/)
+Why big-bank savings accounts can pay 0.01% while online banks pay far more, what the gap costs on your balance, and five things to check before you move money.
+[Read the full guide →](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
+
+Stock analysis · 8 min read Published December 16, 2026
+
+#### [Can Oracle’s Fully Funded AI Buildout Pay Off for ORCL Investors?](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/)
+
+Oracle’s funding plan, $13.3B customer refunds and cash-flow timing explained. Test the earnings and exit multiple needed for an illustrative ORCL return.
+[Read the full guide →](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/)
+
+Stock analysis · 6 min read Published December 14, 2026
+
+#### [Micron Stock Analysis: Can $134B in Contracts Protect MU’s Profits?](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/)
+
+How much of Micron’s profit is protected if memory prices fall? Test MU stock earnings, price floors and valuation with a million-chip example and calculator.
+[Read the full guide →](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/)
+
+Stock analysis · 8 min read Published December 12, 2026
+
+#### [Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/)
+
+Why is Nvidia stock dropping? See what NVDA needs to earn to justify $127.53, compare five price scenarios and check the extra week in Nvidia’s outlook.
+[Read the full guide →](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/)
+
+Health accounts · 5 min read Published November 16, 2026
+
+#### [HSA vs FSA: Which One Makes Sense for You?](https://paulonmoney.com/articles/hsa-vs-fsa/)
+
+HSA or FSA? Start with eligibility, then compare tax benefits, rollover rules, access to money and the medical bills you actually expect.
+[Read the full guide →](https://paulonmoney.com/articles/hsa-vs-fsa/)
+
+Health plan networks · 5 min read Published November 16, 2026
+
+#### [HMO vs PPO: Which Rules Can You Live With?](https://paulonmoney.com/articles/hmo-vs-ppo/)
+
+Compare HMO and PPO networks, specialist referrals, prior approval and total costs. Four practical questions to ask before choosing your health plan.
+[Read the full guide →](https://paulonmoney.com/articles/hmo-vs-ppo/)
+
+Health plan costs · 15 min read Published October 17, 2026
+
+#### [HDHP vs PPO: Is the Cheaper Plan Really Cheaper?](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/)
+
+Compare monthly premiums, covered-care costs, employer HSA money, tax rules, and bill timing before choosing a health plan.
+[Read the full guide →](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/)
 
 Educational information only, not financial, tax, legal, or medical advice.
 
