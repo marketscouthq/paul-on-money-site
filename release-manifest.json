@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "0e75b42232172578c4cb661beb400d0880d436e29370311f636a53045e67eb2e",
+  "treeSha256": "7958feadbd020db6a35cce9e8d5457c037a2451717a64f650a0a4485c6178349",
   "files": [
     {
       "path": "_headers",
@@ -49,8 +49,8 @@
     },
     {
       "path": "articles/rent-vs-buy-is-renting-throwing-money-away/index.html",
-      "bytes": 52443,
-      "sha256": "33e07ae502307cc16491871a12d0b67b4fca3e0ed538b84ea2a1f12e68194b03"
+      "bytes": 54870,
+      "sha256": "fc44a0ebf82920b8c49ad34be1a724c8adc67b091b624536820ef5d48046d340"
     },
     {
       "path": "articles/why-is-my-savings-account-interest-so-low/index.html",
@@ -323,6 +323,11 @@
       "sha256": "edfec29414a3dcb2a5efe7552d22ed49837285c4b019a69524d4ba807bfd1255"
     },
     {
+      "path": "assets/rent-vs-buy-video-thumbnail.webp",
+      "bytes": 98080,
+      "sha256": "d6b597faddf6badae314a7b25ed372871c0a3cef90bf05518b4c41a92c8d7381"
+    },
+    {
       "path": "assets/savings-maya-1200.webp",
       "bytes": 213652,
       "sha256": "b9d5d5ed45e7214fe0fa1c943a9761fe9967ec2688eb6a270baeef322a3484ae"
@@ -369,13 +374,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 19081,
-      "sha256": "596deb2225a82adc42e2e165e6b50715657e9674048d10d9573bfaaaf0528f21"
+      "bytes": 19161,
+      "sha256": "3f3b57659056b90bb34c45bc6101667c246c9700403d49c79ab94d2da6a29675"
     },
     {
       "path": "llms-full.txt",
-      "bytes": 171043,
-      "sha256": "0f28a811f22642ba64f2720bf35f2fb2bcee955ef17333c6887d49221fbea2f6"
+      "bytes": 171279,
+      "sha256": "72369808214c1ed6fba4f07bacb4dafb9bb229ab5c9963bb8e3743af6b59e873"
     },
     {
       "path": "llms.txt",
