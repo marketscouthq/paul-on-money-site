@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "8b3f97200c00b4d8ede97b634a264664a96153e01130eeb942fe16870e04a8c8",
+  "treeSha256": "d213cc11044cb074ff3c59957ac47c8059ec8dc545d181c397caf353d6d4b992",
   "files": [
     {
       "path": "_headers",
@@ -434,8 +434,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 1266,
-      "sha256": "ff3539746e780df58c8cb61de54b53baf4b427817a392396938d49fe2049d0d5"
+      "bytes": 1701,
+      "sha256": "b9ae830cdb9ae879546b30d577218db1c24b07d51045be1353c81dc6b747ca45"
     },
     {
       "path": "tools/health-plan-comparison/index.html",
