@@ -372,8 +372,8 @@ dialog:modal{overscroll-behavior:contain}
 @media(max-width:800px){.meet-paul figure{max-width:280px}
 .meet-paul{grid-template-columns:1fr;gap:26px;padding:18px 0 30px}.about-principles,.artwork-heading,.artwork-grid{grid-template-columns:1fr}.artwork-heading{gap:12px}}
 .paul-topics .about-principles article{display:block}
-.article-hero img[src*="card-minimum-hero"]{aspect-ratio:16/9}
-.article-table.compact{min-width:0}@media(max-width:680px){.article-table.compact th,.article-table.compact td{padding:8px 6px}.article-table.compact tbody th{white-space:normal}}
+.article-hero img[src*="card-minimum-hero"],.article-hero img[src*="retire-500k-hero"]{aspect-ratio:16/9}
+.article-table.compact{min-width:0}@media(max-width:680px){.article-table.compact{font-size:13px}.article-table.compact th,.article-table.compact td{padding:8px 6px}.article-table.compact tbody th{white-space:normal}}
 
 .mast{background:#fff8ec;color:#14213d;border-bottom:1px solid #14213d30;font:500 16px/1.65 Manrope,system-ui,sans-serif}
 .mast .mast-inner,.mast nav,.mast a{display:flex;align-items:center}
