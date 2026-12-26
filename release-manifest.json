@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "dfc724db1da7146e2e008816a2c540dc8937941f2ce675fa6f8009db7330eddb",
+  "treeSha256": "17e2333c875ddd78da49ca54da59dbc72e217d90aba7b96459be093db19c5987",
   "files": [
     {
       "path": "_headers",
@@ -19,8 +19,8 @@
     },
     {
       "path": "articles/credit-card-minimum-payment/index.html",
-      "bytes": 47454,
-      "sha256": "345054e3dc41b6fceba751c1e9189d1bf51126970016c0c8b7d4f82a5f664b00"
+      "bytes": 49786,
+      "sha256": "b2b1239767d50ad578f2b17b7e85d9893cb6ef9919480bd8d4a7598b896df09f"
     },
     {
       "path": "articles/hdhp-vs-ppo-cheaper-plan/index.html",
@@ -101,6 +101,11 @@
       "path": "assets/card-minimum-share.png",
       "bytes": 122720,
       "sha256": "a98d8326add627499d71a177ef07ff13b53f674273bb7b7551dfc07a77a56853"
+    },
+    {
+      "path": "assets/card-minimum-video-thumbnail.webp",
+      "bytes": 114872,
+      "sha256": "7447290307f0942c91300223c03c03a28e2e5ac20a5d434f7d1f63cd462ba746"
     },
     {
       "path": "assets/comparison-diagram.svg",
@@ -404,13 +409,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 19744,
-      "sha256": "ddf9c27cae67124fa4f239d69aa23e8cc97997ad0024b69a69683fa445dad262"
+      "bytes": 19761,
+      "sha256": "ffef07a632a914cca3522cb56bd845185dc7e93bbe51742779da48e9f74b39e9"
     },
     {
       "path": "llms-full.txt",
-      "bytes": 188652,
-      "sha256": "b55218081173f8cc76c2aa84dae2a6221b36774c06a07a2efd094f3e94e59e2a"
+      "bytes": 188832,
+      "sha256": "2ce1b392a3f5a223b0356e513f1ff40f9b777454c8777e7c65e5d03490ee0ce9"
     },
     {
       "path": "llms.txt",
@@ -435,7 +440,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 1701,
-      "sha256": "b9ae830cdb9ae879546b30d577218db1c24b07d51045be1353c81dc6b747ca45"
+      "sha256": "937f29acd235670f8e0e83b540ce1e822108e3d3e9b0c4bd2455a45c7b97f298"
     },
     {
       "path": "tools/health-plan-comparison/index.html",
