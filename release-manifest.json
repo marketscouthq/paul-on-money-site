@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "17e2333c875ddd78da49ca54da59dbc72e217d90aba7b96459be093db19c5987",
+  "treeSha256": "2d6cff59154e2334906dd0f5f8c593257b0928bb98fc19aa8bc52053a1454168",
   "files": [
     {
       "path": "_headers",
@@ -19,8 +19,8 @@
     },
     {
       "path": "articles/credit-card-minimum-payment/index.html",
-      "bytes": 49786,
-      "sha256": "b2b1239767d50ad578f2b17b7e85d9893cb6ef9919480bd8d4a7598b896df09f"
+      "bytes": 49787,
+      "sha256": "17355a84145e2dfa4ba6d668bca8326fd2a3c9c7f671538f92b170e2de55c0a3"
     },
     {
       "path": "articles/hdhp-vs-ppo-cheaper-plan/index.html",
@@ -410,12 +410,12 @@
     {
       "path": "index.html",
       "bytes": 19761,
-      "sha256": "ffef07a632a914cca3522cb56bd845185dc7e93bbe51742779da48e9f74b39e9"
+      "sha256": "b76d6a5490df7ea8244d6d9e6a2d5221f600a655eca2d533ca8696974504fc67"
     },
     {
       "path": "llms-full.txt",
       "bytes": 188832,
-      "sha256": "2ce1b392a3f5a223b0356e513f1ff40f9b777454c8777e7c65e5d03490ee0ce9"
+      "sha256": "bd584b49dcaa5c86669429cc5e3e6c0069454546a602a5901c1ecb3fb993bbaf"
     },
     {
       "path": "llms.txt",
