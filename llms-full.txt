@@ -151,11 +151,11 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 ---
 
-## Blog Articles | Paul On Money
+## Personal Finance and Stock Analysis Articles | Paul On Money
 
 Canonical URL: https://paulonmoney.com/articles/
 
-Description: Public-source companion articles and videos from Paul On Money.
+Description: Plain-English articles on stock analysis, health plans, renting vs buying, savings rates and credit card debt. Each one links its sources, with worked numbers where they help.
 
 [Home](https://paulonmoney.com/) / Blog Articles
 Plain language · public sources
@@ -264,11 +264,11 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 ---
 
-## Free money tools | Paul On Money
+## Free Stock and Health Plan Calculators | Paul On Money
 
 Canonical URL: https://paulonmoney.com/tools/
 
-Description: Free educational money tools from Paul On Money.
+Description: Free calculators to estimate what a stock is worth from its earnings and P/E, or compare a PPO with an HDHP and HSA. Your numbers stay in your browser.
 
 [Home](https://paulonmoney.com/) / Calculators
 Free and browser-based
@@ -712,6 +712,8 @@ Paul On Money · published video
 #### Watch the walkthrough
 
 HDHP vs PPO: Is the Cheaper Plan Really Cheaper?
+
+Prefer to read? See the [full HDHP vs PPO guide](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/).
 
 The player loads when you choose Play. Your calculator entries are not shared with the video.
 
@@ -1437,7 +1439,7 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 ---
 
-## Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash | Paul On Money
+## Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash
 
 Canonical URL: https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/
 
@@ -1695,7 +1697,7 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 ---
 
-## Micron Stock Analysis: Can $134B in Contracts Protect MU’s Profits? | Paul On Money
+## Micron Stock Analysis: Can $134B in Contracts Protect MU’s Profits?
 
 Canonical URL: https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/
 
@@ -1934,7 +1936,7 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 ---
 
-## Can Oracle’s Fully Funded AI Buildout Pay Off for ORCL Investors? | Paul On Money
+## Can Oracle’s Fully Funded AI Buildout Pay Off for ORCL Investors?
 
 Canonical URL: https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/
 
@@ -2157,7 +2159,7 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 ---
 
-## Why Is My Savings Account Interest So Low? What 0.01% Really Costs | Paul On Money
+## Why Is My Savings Account Interest So Low? What 0.01% Really Costs
 
 Canonical URL: https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/
 
@@ -2321,6 +2323,14 @@ Evidence checked 2026-12-21
 
 Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
 
+#### Related reading
+
+- [Can I Retire With $500K? When It Runs Out at 55, 62 and 67](https://paulonmoney.com/articles/can-i-retire-with-500k/)
+
+- [Credit Card Minimum Payment: 17 Years to Pay Off, or 5?](https://paulonmoney.com/articles/credit-card-minimum-payment/)
+
+- [Is Renting Really Throwing Money Away? Rent vs Buy, With the Math](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/)
+
 Educational information only, not financial, tax, legal, or medical advice.
 
 © 2026 Paul On Money
@@ -2329,7 +2339,7 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 ---
 
-## Is Renting Really Throwing Money Away? Rent vs Buy, With the Math | Paul On Money
+## Is Renting Really Throwing Money Away? Rent vs Buy, With the Math
 
 Canonical URL: https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/
 
@@ -2563,6 +2573,14 @@ Evidence checked 2026-12-21
 
 Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
 
+#### Related reading
+
+- [Can I Retire With $500K? When It Runs Out at 55, 62 and 67](https://paulonmoney.com/articles/can-i-retire-with-500k/)
+
+- [Credit Card Minimum Payment: 17 Years to Pay Off, or 5?](https://paulonmoney.com/articles/credit-card-minimum-payment/)
+
+- [Why Is My Savings Account Interest So Low? What 0.01% Really Costs](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
+
 Educational information only, not financial, tax, legal, or medical advice.
 
 © 2026 Paul On Money
@@ -2571,7 +2589,7 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 ---
 
-## Credit Card Minimum Payment: 17 Years to Pay Off, or 5? | Paul On Money
+## Credit Card Minimum Payment: 17 Years to Pay Off, or 5?
 
 Canonical URL: https://paulonmoney.com/articles/credit-card-minimum-payment/
 
@@ -2792,6 +2810,14 @@ Evidence checked 2026-12-22
 
 Rates, averages and rules are as of the dates above and can change. Your card agreement and statement have your own numbers. This is general education, not advice for your situation.
 
+#### Related reading
+
+- [Can I Retire With $500K? When It Runs Out at 55, 62 and 67](https://paulonmoney.com/articles/can-i-retire-with-500k/)
+
+- [Is Renting Really Throwing Money Away? Rent vs Buy, With the Math](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/)
+
+- [Why Is My Savings Account Interest So Low? What 0.01% Really Costs](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
+
 Educational information only, not financial, tax, legal, or medical advice.
 
 © 2026 Paul On Money
@@ -2800,7 +2826,7 @@ Google Analytics uses its standard pseudonymous browser identifier to measure pa
 
 ---
 
-## Can I Retire With $500K? When It Runs Out at 55, 62 and 67 | Paul On Money
+## Can I Retire With $500K? When It Runs Out at 55, 62 and 67
 
 Canonical URL: https://paulonmoney.com/articles/can-i-retire-with-500k/
 
@@ -3041,6 +3067,14 @@ Evidence checked 2026-12-25
 [Congressional Research Service: required minimum distribution rules](https://www.congress.gov/crs-product/IF12750) Checked 2026-12-25
 
 Benefits, premiums and tax rules are as of the dates above and can change. The examples use one steady growth rate, and real markets do not work that way. This is general education, not advice for your situation.
+
+#### Related reading
+
+- [Credit Card Minimum Payment: 17 Years to Pay Off, or 5?](https://paulonmoney.com/articles/credit-card-minimum-payment/)
+
+- [Is Renting Really Throwing Money Away? Rent vs Buy, With the Math](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/)
+
+- [Why Is My Savings Account Interest So Low? What 0.01% Really Costs](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
 
 Educational information only, not financial, tax, legal, or medical advice.
 
