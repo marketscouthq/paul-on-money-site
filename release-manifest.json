@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "05bc714a54c3fdcc7c3bea703a54febe4848fc5a35b0847ced218c07a87959e9",
+  "treeSha256": "5ff65f94328e29a974d4b4bbc3a1a6413b5ebbbea80ec353e502eba8edab5ddf",
   "files": [
     {
       "path": "_headers",
@@ -24,58 +24,58 @@
     },
     {
       "path": "articles/can-i-retire-with-500k/index.html",
-      "bytes": 44132,
-      "sha256": "3063f3e2c6a7f89a978c761970b10041218d1e246c199203f8c0dab6d2661ea3"
+      "bytes": 47438,
+      "sha256": "c423d01a9d0a1e2acc2777fe1e5f3cdfbab014f457381c767412a54b1c618404"
     },
     {
       "path": "articles/credit-card-minimum-payment/index.html",
-      "bytes": 50443,
-      "sha256": "6d6b98e36671d96d310fba2eafe681130cf6d20bc81f336a29afe78bc2687821"
+      "bytes": 54190,
+      "sha256": "dfbea8c150a02605262e934f79cf6834e9747bdc36cf78addaa232027c427d3d"
     },
     {
       "path": "articles/hdhp-vs-ppo-cheaper-plan/index.html",
-      "bytes": 53051,
-      "sha256": "efe00777d66e2b28f75c6736f13237809af426ce51cda81d80ee9e79d8b42039"
+      "bytes": 56754,
+      "sha256": "baac383737657b1acdee9580a86fefb443d3b6df07ebd217f53e60bebc52f08a"
     },
     {
       "path": "articles/hmo-vs-ppo/index.html",
-      "bytes": 25764,
-      "sha256": "06ad3ceefd8e094218ab8cb80f7e76e111effc65dab58000328950d987765de0"
+      "bytes": 30091,
+      "sha256": "de05052a087ea33ce886145b1de6d0c3789ab180a478e55964b7f07e59220ea5"
     },
     {
       "path": "articles/hsa-vs-fsa/index.html",
-      "bytes": 23369,
-      "sha256": "23bea9c63def3a3ebbc16b440641e2ba5eb111937c4fa04c21bd1ff39e3322fb"
+      "bytes": 28628,
+      "sha256": "aee6f004228bd054b5879425cd31505f8d89b82cd963b134b79bcba09c646205"
     },
     {
       "path": "articles/index.html",
-      "bytes": 37440,
-      "sha256": "4ba78ca1b856dec5a3d474fbfb0e0bdde90ce7ee88a04e4b416a290a2ad06949"
+      "bytes": 37937,
+      "sha256": "e5b07794162cbe538ec76cd25b14fd1642d4cf7ad5898d6c7c14e6fa8e2d4cfe"
     },
     {
       "path": "articles/micron-stock-analysis-134-billion-contracts/index.html",
-      "bytes": 52739,
-      "sha256": "07304a9f19263a66c51a20ef8b3102688754b1f534c55a4e69536ab954978b50"
+      "bytes": 60307,
+      "sha256": "1858d6f0ddc260e5814a23ec2c87a9518b05e5fb72cb88b5c53a25ea00e50619"
     },
     {
       "path": "articles/oracle-stock-analysis-fully-funded/index.html",
-      "bytes": 54205,
-      "sha256": "c3c3ee7800913496f509b4003f555dc000d654e74b21976de91f1ca3c82e9df8"
+      "bytes": 58221,
+      "sha256": "5443520870af750ef5df9656c547baaea5d085f512b5aefb9eb9701bd3ec790c"
     },
     {
       "path": "articles/rent-vs-buy-is-renting-throwing-money-away/index.html",
-      "bytes": 55511,
-      "sha256": "5d5e80b8e30ab28414819144222489d6a682defd6592001b5b69f290ddeeee11"
+      "bytes": 59138,
+      "sha256": "12ed942aa50706ecd27188898ded74cd022ed34492fd4fa23c52135aa7613426"
     },
     {
       "path": "articles/why-is-my-savings-account-interest-so-low/index.html",
-      "bytes": 30256,
-      "sha256": "61983b94c63945dd63635e365eb14ed727df8bf683aa55c5b5b507ec42bd8cee"
+      "bytes": 33632,
+      "sha256": "9ff4070cd17759413aefbeda8031d238db45f439792c5032ce0f4d5d18c42883"
     },
     {
       "path": "articles/why-is-nvidia-stock-dropping/index.html",
-      "bytes": 54329,
-      "sha256": "bfcdfa62e602abf2c4671b49f8bb775ee87535fcb7ccafc77321251d39a9cad1"
+      "bytes": 58721,
+      "sha256": "9f75b994d36f38b80ffda1586c0a96fe22273400d30d63ce2c2f79e459874d28"
     },
     {
       "path": "assets/bill-timing.svg",
@@ -459,8 +459,8 @@
     },
     {
       "path": "llms-full.txt",
-      "bytes": 208998,
-      "sha256": "df7bf19f925b7e623d508d920cf03d5285b82d2115f6c5793294261c9b13264c"
+      "bytes": 229308,
+      "sha256": "4fe915244affc14be674f50286f2ee797ba9b492531183423345455c9af3ec92"
     },
     {
       "path": "llms.txt",
@@ -485,7 +485,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 1811,
-      "sha256": "2a44ba0e163f18e961fee89fda627e0f0d39f5b3515b6c6947b638a3491caaa4"
+      "sha256": "fd5214e21b63f48e8a83540799e922f3b20c21a0173defc099c9fe600bce8fcb"
     },
     {
       "path": "tools/health-plan-comparison/index.html",

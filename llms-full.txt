@@ -186,70 +186,70 @@ Health plans 3
 
 Show all articles
 
-Retirement · 8 min read Published December 25, 2026
+Retirement · 9 min read Published December 25, 2026
 
 #### [Can I Retire With $500K? When It Runs Out at 55, 62 and 67](https://paulonmoney.com/articles/can-i-retire-with-500k/)
 
 See how long $500,000 lasts if you stop working at 55, 62 or 67, at different spending levels, with Social Security and health insurance. Free calculator.
 [Read the full guide →](https://paulonmoney.com/articles/can-i-retire-with-500k/)
 
-Credit cards · 9 min read Published December 23, 2026
+Credit cards · 10 min read Published December 23, 2026
 
 #### [Credit Card Minimum Payment: 17 Years to Pay Off, or 5?](https://paulonmoney.com/articles/credit-card-minimum-payment/)
 
 How a credit card minimum payment is worked out, why paying only the minimum can take 17 years, a payoff calculator, and the ways out with the catch for each.
 [Read the full guide →](https://paulonmoney.com/articles/credit-card-minimum-payment/)
 
-Housing · 9 min read Published December 22, 2026
+Housing · 10 min read Published December 22, 2026
 
 #### [Is Renting Really Throwing Money Away? Rent vs Buy, With the Math](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/)
 
 Homeowners pay interest, taxes, insurance and upkeep they never get back. A worked $410,000 example, a year-by-year rent vs buy comparison, what flips the answer and a calculator.
 [Read the full guide →](https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-money-away/)
 
-Savings · 6 min read Published December 21, 2026
+Savings · 7 min read Published December 21, 2026
 
 #### [Why Is My Savings Account Interest So Low? What 0.01% Really Costs](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
 
 Why big-bank savings accounts can pay 0.01% while online banks pay far more, what the gap costs on your balance, and five things to check before you move money.
 [Read the full guide →](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/)
 
-Stock analysis · 8 min read Published December 16, 2026
+Stock analysis · 9 min read Published December 16, 2026
 
 #### [Can Oracle’s Fully Funded AI Buildout Pay Off for ORCL Investors?](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/)
 
 Oracle’s funding plan, $13.3B customer refunds and cash-flow timing explained. Test the earnings and exit multiple needed for an illustrative ORCL return.
 [Read the full guide →](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/)
 
-Stock analysis · 6 min read Published December 14, 2026
+Stock analysis · 8 min read Published December 14, 2026
 
 #### [Micron Stock Analysis: Can $134B in Contracts Protect MU’s Profits?](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/)
 
 How much of Micron’s profit is protected if memory prices fall? Test MU stock earnings, price floors and valuation with a million-chip example and calculator.
 [Read the full guide →](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/)
 
-Stock analysis · 8 min read Published December 12, 2026
+Stock analysis · 9 min read Published December 12, 2026
 
 #### [Why Is Nvidia Stock Dropping? NVDA Stock Forecast After a 47% Crash](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/)
 
 Why is Nvidia stock dropping? See what NVDA needs to earn to justify $127.53, compare five price scenarios and check the extra week in Nvidia’s outlook.
 [Read the full guide →](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/)
 
-Health accounts · 5 min read Published November 16, 2026
+Health accounts · 6 min read Published November 16, 2026
 
 #### [HSA vs FSA: Which One Makes Sense for You?](https://paulonmoney.com/articles/hsa-vs-fsa/)
 
 HSA or FSA? Start with eligibility, then compare tax benefits, rollover rules, access to money and the medical bills you actually expect.
 [Read the full guide →](https://paulonmoney.com/articles/hsa-vs-fsa/)
 
-Health plan networks · 5 min read Published November 16, 2026
+Health plan networks · 6 min read Published November 16, 2026
 
 #### [HMO vs PPO: Which Rules Can You Live With?](https://paulonmoney.com/articles/hmo-vs-ppo/)
 
 Compare HMO and PPO networks, specialist referrals, prior approval and total costs. Four practical questions to ask before choosing your health plan.
 [Read the full guide →](https://paulonmoney.com/articles/hmo-vs-ppo/)
 
-Health plan costs · 15 min read Published October 17, 2026
+Health plan costs · 16 min read Published October 17, 2026
 
 #### [HDHP vs PPO: Is the Cheaper Plan Really Cheaper?](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/)
 
@@ -748,7 +748,7 @@ Canonical URL: https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/
 Description: Compare monthly premiums, covered-care costs, employer HSA money, tax rules, and bill timing before choosing a health plan.
 
 [Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
-Published 2026-10-17
+Published 2026-10-17 · Updated 2026-12-26
 
 Paul On Money · health-plan guide
 
@@ -1024,7 +1024,25 @@ Enter your premiums, deductible, coinsurance, covered-care estimate, and confirm
 
 The cheaper plan is the one that fits your premiums, care, doctors, employer HSA money, tax eligibility, and bill timing—not the one with the friendliest label. Compare a lower-use year, a middle-use case, and a high-cost year. Then check whether you can pay an early bill before HSA money arrives.
 
-Evidence checked 2026-10-17
+#### Common questions
+
+##### Can a high-deductible health plan be a PPO?
+
+Yes. PPO describes the network of doctors, and HDHP describes the deductible and yearly limits, so one plan can be both. Check the network and the deductible separately, because neither label tells you the other. [\[3\]](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/#source-ppo) [\[4\]](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/#source-hdhp)
+
+##### Do high-deductible health plans have copays?
+
+Usually not at first. You generally pay the full price of care, including most prescriptions, until you reach the deductible. After that, the plan may charge a copay or a percentage. Preventive care, such as checkups and screenings, can be covered before the deductible. Your Summary of Benefits and Coverage lists the details. [\[6\]](https://paulonmoney.com/articles/hdhp-vs-ppo-cheaper-plan/#source-irs-969)
+
+##### When does a high-deductible health plan make sense?
+
+In this example it won at both ends: by $940 with $3,000 of care and by $1,700 with $40,000. The PPO won in the middle, by $300 at $15,000. It also only works if you can pay an early bill before the HSA money arrives.
+
+##### Is an HDHP or PPO better for pregnancy?
+
+Neither one always wins. Get a price estimate for the delivery and run it through both plans, because in this example the PPO costs less at $15,000 of care and the HDHP costs less at $40,000. Check that the hospital and doctors are in network, and whether the bills could fall across two plan years.
+
+Evidence checked 2026-10-17 · updates checked 2026-12-26
 
 #### Sources and notes
 
@@ -1084,7 +1102,7 @@ Canonical URL: https://paulonmoney.com/articles/hmo-vs-ppo/
 Description: Compare HMO and PPO networks, specialist referrals, prior approval and total costs. Four practical questions to ask before choosing your health plan.
 
 [Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
-Published 2026-11-16
+Published 2026-11-16 · Updated 2026-12-26
 
 Paul On Money · health-plan guide
 
@@ -1212,7 +1230,25 @@ Pick the rules you can live with. Then check the actual price of living with the
 
 I'm not a licensed financial professional. I'm sharing my opinions and what I've learned. Do your own research.
 
-Evidence checked 2026-11-16
+#### Common questions
+
+##### Is an HMO or PPO cheaper?
+
+PPOs tend to cost more than the average plan, but that does not settle it for yours. In KFF’s 2026 survey of employers, the average PPO cost $10,272 a year for one person, against $9,804 across all plan types. That counts what the employer pays too, so look at the amount that comes out of your own paycheck. [\[16\]](https://paulonmoney.com/articles/hmo-vs-ppo/#source-kff-2026)
+
+##### Does an HMO need a referral to see a specialist?
+
+Often, yes. Many HMOs want you to see your primary care doctor first, and the plan may not pay if you skip that step. A PPO usually lets you go straight to a specialist, though some care can still need the insurer’s approval. [\[3\]](https://paulonmoney.com/articles/hmo-vs-ppo/#source-referral) [\[2\]](https://paulonmoney.com/articles/hmo-vs-ppo/#source-plan-types)
+
+##### Can you use an HMO out of state?
+
+For an emergency, generally yes. For routine care, usually only if the plan has network doctors there, and many HMOs are built around a local service area. If you travel often or have a child at school in another state, ask the plan before you enroll. [\[2\]](https://paulonmoney.com/articles/hmo-vs-ppo/#source-plan-types)
+
+##### Can you have an HSA with an HMO?
+
+Yes, if that HMO is also an HSA-qualified high-deductible plan and you meet the other IRS rules. HMO only describes the network. Look for the words “HSA-eligible” in the plan documents, or ask your benefits team. [\[17\]](https://paulonmoney.com/articles/hmo-vs-ppo/#source-irs-969)
+
+Evidence checked 2026-11-16 · updates checked 2026-12-26
 
 #### Sources and notes
 
@@ -1261,6 +1297,12 @@ Evidence checked 2026-11-16
 - 15
 [HealthCare.gov: Out-of-pocket maximum/limit glossary](https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/) Checked 2026-11-16
 
+- 16
+[KFF: 2026 Employer Health Benefits Survey, average premiums by plan type](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/) Checked 2026-12-26
+
+- 17
+[IRS Publication 969: Health Savings Accounts and Other Tax-Favored Health Plans](https://www.irs.gov/publications/p969) Checked 2026-12-26
+
 Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
 
 #### Related reading
@@ -1284,7 +1326,7 @@ Canonical URL: https://paulonmoney.com/articles/hsa-vs-fsa/
 Description: HSA or FSA? Start with eligibility, then compare tax benefits, rollover rules, access to money and the medical bills you actually expect.
 
 [Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
-Published 2026-11-16
+Published 2026-11-16 · Updated 2026-12-26
 
 Paul On Money · health-plan guide
 
@@ -1392,7 +1434,25 @@ Bottom line: eligibility first, bills and cash flow second, tax benefits after t
 
 I'm not a licensed financial professional. I'm sharing my opinions and what I've learned. Do your own research.
 
-Evidence checked 2026-11-16
+#### Common questions
+
+##### Can you have an HSA and an FSA at the same time?
+
+Usually not with a regular health FSA, because it generally blocks HSA contributions. A limited-purpose FSA, which mostly covers dental and vision, can go with an HSA. A spouse’s regular FSA can block you too, so check that before you contribute. [\[1\]](https://paulonmoney.com/articles/hsa-vs-fsa/#source-irs-969) [\[12\]](https://paulonmoney.com/articles/hsa-vs-fsa/#source-irs-spouse)
+
+##### Do HSA and FSA funds roll over?
+
+HSA money rolls over every year with no limit. FSA money generally has to be used within the plan year. Your employer may let you carry some over, up to $680 from 2026 or $700 from 2027, or give you up to two and a half extra months. It can’t offer both, and it can offer neither. [\[10\]](https://paulonmoney.com/articles/hsa-vs-fsa/#source-irs-2027-fsa) [\[5\]](https://paulonmoney.com/articles/hsa-vs-fsa/#source-healthcare-fsa)
+
+##### Do HSA and FSA cover the same things?
+
+Mostly. Both can pay for eligible medical costs such as deductibles, copays and prescriptions, and neither one generally pays insurance premiums. The bigger differences are who can have one and what happens to money you don’t use. [\[5\]](https://paulonmoney.com/articles/hsa-vs-fsa/#source-healthcare-fsa) [\[1\]](https://paulonmoney.com/articles/hsa-vs-fsa/#source-irs-969)
+
+##### Can you use an HSA or FSA for a gym membership?
+
+Usually not. The IRS treats a gym membership for general health as a personal cost. It can count if it is only for treating a specific disease a doctor has diagnosed, such as obesity or heart disease, or for a prescribed physical therapy plan. [\[11\]](https://paulonmoney.com/articles/hsa-vs-fsa/#source-irs-gym)
+
+Evidence checked 2026-11-16 · updates checked 2026-12-26
 
 #### Sources and notes
 
@@ -1423,6 +1483,15 @@ Evidence checked 2026-11-16
 - 9
 [HealthCare.gov: Premium glossary](https://www.healthcare.gov/glossary/premium/) Checked 2026-11-16
 
+- 10
+[IRS: tax inflation adjustments for tax year 2027, health FSA limit $3,500](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts) Checked 2026-12-26
+
+- 11
+[IRS: medical expenses related to nutrition, wellness and general health](https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health) Checked 2026-12-26
+
+- 12
+[IRS Revenue Ruling 2004-45: HSAs with a health FSA, including a spouse’s](https://www.irs.gov/pub/irs-drop/rr-04-45.pdf) Checked 2026-12-26
+
 Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
 
 #### Related reading
@@ -1446,7 +1515,7 @@ Canonical URL: https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/
 Description: Why is Nvidia stock dropping? See what NVDA needs to earn to justify $127.53, compare five price scenarios and check the extra week in Nvidia’s outlook.
 
 [Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
-Published 2026-12-12
+Published 2026-12-12 · Updated 2026-12-26
 
 Paul On Money · stock analysis
 
@@ -1647,6 +1716,8 @@ At a 72% margin, the same hurdle drops to about $129.64 billion. So Nvidia could
 
 I’d give a bounce more credit if the next pullback held above $124 and buyers then pushed the closing price above $134.39, the December 9 high. Those are reference points. The stock already traded as low as $123.88 on December 11. [\[1\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-prices)
 
+Here’s what happened next. The next pullback didn’t hold above $124. Nvidia closed at $119.22 on December 15. Two days later it closed at $137.77, above $134.39, and it finished December 24 at $141.83. So the price failed the first half of that test and then passed the second. That isn’t the clean signal I described. The earnings questions below are still open. [\[7\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-prices-later)
+
 - On earnings day, multiply revenue by the reported gross margin and divide by 14. Compare that result with $6.67 billion per week.
 
 - Check whether delayed projects have secured funding and restarted construction. A new target date alone tells you very little about who will pay.
@@ -1659,7 +1730,25 @@ For a longer holding period, I care more about what happens to the earnings esti
 
 If Nvidia hits $100, what happened on the way down? Write down the earnings you expect before you decide what you’re willing to pay.
 
-Evidence checked 2026-12-12
+#### Common questions
+
+##### Can Nvidia stock recover?
+
+It can, but the climb is bigger than the fall. Going from $127.53, the December 11, 2026 close, back to October’s $239.24 takes a gain of about 88%. If Nvidia earns the $16.42 analysts expected for the year ending January 2028, buyers would have to pay about 14.6 times earnings to get there. [\[1\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-prices) [\[5\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-video)
+
+##### Does Nvidia stock pay dividends?
+
+Yes, a small one. Nvidia said it would pay $0.25 a share on December 23, 2026. At that pace it is $1 a year, or about 0.8% on the $127.53 close from December 11. On 100 shares, that is $100 a year. [\[6\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-results) [\[1\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-prices)
+
+##### Will Nvidia stock keep dropping?
+
+Nobody knows. What you can do is test how bad it could get. In the harshest example here, earnings fall to $8, buyers pay 9 times that, and the stock is $72. There’s no guarantee it would stop there.
+
+##### Can Nvidia stock reach $500?
+
+At the $16.42 analysts expected for the year ending January 2028, $500 would mean paying about 30 times earnings. At 17 times, it would take about $29.41 a share in earnings. That is the math, not a forecast. [\[5\]](https://paulonmoney.com/articles/why-is-nvidia-stock-dropping/#source-video)
+
+Evidence checked 2026-12-12 · updates checked 2026-12-26
 
 #### Sources and notes
 
@@ -1680,6 +1769,9 @@ Evidence checked 2026-12-12
 
 - 6
 [Nvidia • Fiscal 2027 third-quarter results and fourth-quarter outlook](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027) Checked 2026-12-12
+
+- 7
+[Yahoo Finance • NVDA daily prices, December 14 to 24, 2026](https://finance.yahoo.com/quote/NVDA/history/) Checked 2026-12-26
 
 Prices and estimates reflect the dates cited above. Calculator results are hypothetical and exclude taxes, fees and dividends.
 
@@ -1704,7 +1796,7 @@ Canonical URL: https://paulonmoney.com/articles/micron-stock-analysis-134-billio
 Description: How much of Micron’s profit is protected if memory prices fall? Test MU stock earnings, price floors and valuation with a million-chip example and calculator.
 
 [Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
-Published 2026-12-14
+Published 2026-12-14 · Updated 2026-12-26
 
 Paul On Money · stock analysis
 
@@ -1784,9 +1876,11 @@ At September 3, Micron reported about $134 billion in remaining performance obli
 
 Micron expected about a quarter of that amount to turn into revenue over the following 12 months. A quarter of $134 billion is $33.5 billion. The company expected to recognize the full amount within five years. Neither figure tells us what manufacturing those chips will cost. [\[1\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-annual)
 
-On September 30, Micron’s CFO put the updated total at about $150 billion. I’m using the earlier figure for the timing calculation because that’s the one Micron paired with a 12-month estimate. [\[2\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-call) [\[1\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-annual)
+On September 30, Micron’s CFO put the updated total at about $150 billion. I used the earlier figure for the timing calculation because the $150 billion didn’t come with a 12-month estimate. [\[2\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-call) [\[1\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-annual)
 
-Management estimated that 26 strategic deals would cover more than 35% of revenue through 2030. Even within those deals, about a quarter of expected revenue would be repriced periodically at market rates. We can’t turn that into a percentage of MU earnings that’s safe. [\[2\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-call)
+The total has grown since. At December 3, Micron reported about $172 billion and again expected about a quarter of it to become revenue within 12 months. A quarter of $172 billion is $43 billion. [\[8\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-q1-remarks) [\[9\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-q1-filing)
+
+In September, management estimated that 26 strategic deals would cover more than 35% of revenue through 2030. Even within those deals, about a quarter of expected revenue would be repriced periodically at market rates. We can’t turn that into a percentage of MU earnings that’s safe. By December 3, Micron had signed 29 deals, up from 26. [\[2\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-call) [\[8\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-q1-remarks)
 
 The strongest case for Micron is what management thinks it can earn even at the floor. In December, CEO Sanjay Mehrotra said margins there would beat earlier cycle peaks. He also said prices had already climbed above the ceilings on some early agreements. The customer gets to send that email, too. [\[3\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-ubs)
 
@@ -1796,13 +1890,17 @@ I got the timing wrong in my August video. I said $22 billion in deposits would 
 
 Micron received $12.747 billion in customer deposits during fiscal 2026 and recorded that cash under financing. Meet the purchase minimum and you get your deposit back. Fall short and Micron may keep some or all of it. Nearly all repayments are scheduled for 2029 through 2031. [\[1\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-annual)
 
-One easy way to count the money twice is to add the deposits to the $134 billion. That total already includes about $13 billion in contract liabilities, mostly customer deposits. [\[1\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-annual)
+Another $13.7 billion in customer deposits arrived in the first quarter of fiscal 2027. [\[8\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-q1-remarks)
+
+One easy way to count the money twice is to add the deposits to the $134 billion. That September total already includes about $13 billion in contract liabilities, mostly customer deposits. [\[1\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-annual)
 
 #### What happens to MU stock if earnings fall?
 
 In the video, I offer you $100 for a share earning $10 a year. That’s 10 times earnings. Cut earnings to $5 and my offer suddenly costs me 20 times earnings. If I insist on paying 10 times, I’m offering $50. Our agreement covered your chips. You’ll want to check the fine print for your stock.
 
 Try the same exercise at a hypothetical $750 purchase price. Micron earned $75.52 per diluted share on an adjusted basis in fiscal 2026. I rounded that to $75 for the middle example. The bear and bull cases change both earnings and the multiple. The middle three rows hold the multiple steady. These December 14 scenarios are illustrations, not live quotes or company forecasts. [\[5\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-results)
+
+One update since then. Micron earned $39.93 a share, adjusted, in its first quarter of fiscal 2027 and forecast about $43.50 for the second. Together that’s about $83 in half a year, so none of the earnings figures below is a forecast for fiscal 2027. Read them as a test of a later year, after memory prices fall. Even the $100 bull case is below the current pace. That’s why the calculator says fiscal 2028, the year ending around the end of August 2028. [\[6\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-mu-q1)
 
 Table: Five hypothetical MU outcomes for 10 shares purchased at $750 each, excluding dividends, fees and taxes
 | Scenario | Annual EPS | P/E | Per share | Gain or loss |
@@ -1884,21 +1982,40 @@ To isolate the earnings risk, change Base EPS from $75 to $50 and leave the mult
 
 Want a 20% gain on $750? You need a $900 sale price. At 10×, that takes $90 in annual earnings per share. At 8×, you need $112.50. That’s the question I’d ask before calling MU cheap. Which earnings figure am I counting on, and for how long? These examples exclude dividends, fees and taxes.
 
-#### What I’m listening for on December 17
+#### What did Micron’s December 17 earnings answer?
 
-Micron guided to about 86.25% adjusted gross margin for fiscal Q1 2027. I’d like to hear what has to happen to keep it there. [\[5\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-results) [\[6\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-date)
+Micron had guided to about 86.25% adjusted gross margin for fiscal Q1 2027. It reported 87.0%, on record revenue of $63.61 billion, and forecast about 87% again for the second quarter. Before the report I had three questions. Here’s what the results and the earnings call said about each. [\[5\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-results) [\[6\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-mu-q1) [\[8\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-q1-remarks)
 
-- Are customers ordering above their minimums? Extra orders would give me more confidence that customers are putting those chips to work.
+- Are customers ordering above their minimums? Partly answered. Micron said contract customers are asking for more DRAM in 2028 than before, and that it expects revenue to end up well above the minimums. It didn’t say how much customers are buying above them today.
 
-- Did the floors move up along with the ceilings? A higher ceiling helps in a boom. A higher floor matters when buyers start forwarding cheaper quotes.
+- Did the floors move up along with the ceilings? On the newer deals, yes. CEO Sanjay Mehrotra said they have higher floors and higher ceilings. He didn’t say how much higher, and that doesn’t tell us whether the floors on older deals changed.
 
-- What drove the change in gross margin? Lower production costs and a richer mix of products can lift margins even if the contracts didn’t help at all.
+- What drove the change in gross margin? There wasn’t much of one. It was flat from the quarter before, because higher prices and a richer mix of products offset higher costs. That helps while prices rise. It doesn’t show what happens when they fall.
 
+[\[8\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-q1-remarks) [\[10\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-q1-call)
 I have more faith in the first truck leaving the factory. I’ll have more faith in the second when the customer calls to order another load instead of offering me 40,000 square feet of climate-controlled storage.
 
 I use these examples for education. They aren’t personal investment advice.
 
-Evidence checked 2026-12-14
+#### Common questions
+
+##### Is Micron stock overvalued?
+
+On recent profits it doesn’t look expensive. The catch is whether those profits last. Micron earned $75.52 a share, adjusted, in fiscal 2026, and $39.93 in just the quarter reported December 17, 2026. At a hypothetical $750 a share, that is about 10 times fiscal 2026 earnings. If annual earnings fell to $50, the same price would be 15 times. [\[5\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-results) [\[6\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-mu-q1)
+
+##### Can Micron stock reach $1,000?
+
+It already has. Micron hit a high of $1,255 on June 25, 2026, before falling back. To hold $1,000, it needs about $100 a share in annual earnings if buyers pay 10 times earnings, or $125 if they pay 8 times. That shows what has to be true. It is not a prediction. [\[7\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-mu-high)
+
+##### Does Micron stock pay a dividend?
+
+Yes, a small one. On December 17, 2026, Micron declared a quarterly dividend of $0.15 a share, payable January 13, 2027. At that pace it is $0.60 a year, or $6 on 10 shares. Dividends can be changed or stopped. [\[6\]](https://paulonmoney.com/articles/micron-stock-analysis-134-billion-contracts/#source-mu-q1)
+
+##### Can Micron stock recover after a drop?
+
+It can, but the starting price matters. In the example here, going from $500 back to $750 takes a 50% gain, even though the drop was only a third. What drives it is whether earnings hold up when memory prices fall.
+
+Evidence checked 2026-12-14 · updates checked 2026-12-26
 
 #### Sources and notes
 
@@ -1918,7 +2035,19 @@ Evidence checked 2026-12-14
 [Micron fiscal Q4 results and fiscal Q1 2027 guidance](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/) Checked 2026-12-14
 
 - 6
-[Micron investor relations • December earnings announcement](https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/) Checked 2026-12-14
+[Micron fiscal Q1 2027 results, December 17, 2026 (press release via Yahoo Finance)](https://finance.yahoo.com/technology/articles/micron-technology-inc-reports-record-210100143.html) Checked 2026-12-26
+
+- 7
+[TradingView: MU all-time high, $1,255.00 on June 25, 2026](https://www.tradingview.com/symbols/NASDAQ-MU/) Checked 2026-12-26
+
+- 8
+[Micron fiscal Q1 2027 prepared remarks, December 17, 2026](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf) Checked 2026-12-26
+
+- 9
+[Micron Form 10-Q for the quarter ended December 3, 2026](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) Checked 2026-12-26
+
+- 10
+[Micron fiscal Q1 2027 earnings call, December 17, 2026 • Questions and answers, transcript via TradingKey](https://www.tradingkey.com/news/transcripts/262353513) Checked 2026-12-26
 
 Prices and estimates reflect the dates cited above. Calculator results are hypothetical and exclude taxes, fees and dividends.
 
@@ -1943,7 +2072,7 @@ Canonical URL: https://paulonmoney.com/articles/oracle-stock-analysis-fully-fund
 Description: Oracle’s funding plan, $13.3B customer refunds and cash-flow timing explained. Test the earnings and exit multiple needed for an illustrative ORCL return.
 
 [Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
-Published 2026-12-16
+Published 2026-12-16 · Updated 2026-12-26
 
 Paul On Money · stock analysis
 
@@ -2124,7 +2253,25 @@ My practical takeaway: keep three lines in your notes—cash earned from service
 
 I’m not a licensed financial professional. I’m sharing my opinions and what I’ve learned. These examples are educational, not personal investment advice. Do your own research.
 
-Evidence checked 2026-12-15
+#### Common questions
+
+##### Does Oracle stock pay dividends?
+
+Yes. In December 2026 Oracle declared a quarterly dividend of $0.50 a share, payable January 25, 2027. At that pace it is $2 a year, or about 1.9% on the $106.56 price from December 15, 2026. Dividends can be changed or stopped. [\[1\]](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/#source-results) [\[5\]](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/#source-quote)
+
+##### How much debt does Oracle have?
+
+Oracle reported $134.851 billion of borrowings at November 30, 2026, with $9.924 billion of that classified as current. Its “fully funded” plan leaves out refinancing the debt it already has. [\[2\]](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/#source-filing) [\[1\]](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/#source-results)
+
+##### Can Oracle pay its debt?
+
+It has been leaning on more than its own profits while it builds. In the first half of fiscal 2027, Oracle’s operations brought in $29.510 billion, including $11.867 billion from customers paying early. It spent $59.324 billion on property and equipment. The rest has to come from cash on hand, borrowing, new shares or supplier financing. Watch whether that gap shrinks. [\[2\]](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/#source-filing)
+
+##### Can Oracle stock reach $300?
+
+Take management’s $21 earnings target for fiscal 2030. A $300 share price would need buyers to pay about 14.3 times those earnings. At 12 times, $21 of earnings gives $252. Missing the target or a lower multiple would bring both numbers down. [\[4\]](https://paulonmoney.com/articles/oracle-stock-analysis-fully-funded/#source-slides)
+
+Evidence checked 2026-12-15 · updates checked 2026-12-26
 
 #### Sources and notes
 
@@ -2166,7 +2313,7 @@ Canonical URL: https://paulonmoney.com/articles/why-is-my-savings-account-intere
 Description: Why big-bank savings accounts can pay 0.01% while online banks pay far more, what the gap costs on your balance, and five things to check before you move money.
 
 [Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
-Published 2026-12-21
+Published 2026-12-21 · Updated 2026-12-26
 
 Paul On Money · savings guide
 
@@ -2194,15 +2341,15 @@ Mostly because your bank doesn’t have to pay more. Money that sits in a basic 
 
 APY, or annual percentage yield, is what you’d earn in a year if the rate held, including interest on your interest. At 0.01% APY, $10,000 earns $1 in a year. Not per month. For the year.
 
-For a yardstick, the FDIC puts the national average savings rate at 0.39% as of November 16, 2026. That’s $39 on the same $10,000. And on December 17, 2026, one online bank was posting 3.35% APY, or $335 a year if the rate stayed put. [\[1\]](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/#source-fdic-rates)
+For a yardstick, the FDIC puts the national average savings rate at 0.43% as of December 21, 2026. That’s $43 on the same $10,000. And on December 17, 2026, one online bank was posting 3.35% APY, or $335 a year if the rate stayed put. [\[1\]](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/#source-fdic-rates)
 
 Table: Interest earned with rates held steady, no deposits or withdrawals, no fees, interest left in the account. Five-year figures compound once a year. Real savings rates change.
-| Balance | 0.01% for 1 year | 0.39% for 1 year | 3.35% for 1 year | 3.35% for 5 years |
-| $5,000 | $0.50 | $19.50 | $167.50 | $895.52 |
-| $10,000 | $1.00 | $39.00 | $335.00 | $1,791.05 |
-| $25,000 | $2.50 | $97.50 | $837.50 | $4,477.62 |
+| Balance | 0.01% for 1 year | 0.43% for 1 year | 3.35% for 1 year | 3.35% for 5 years |
+| $5,000 | $0.50 | $21.50 | $167.50 | $895.52 |
+| $10,000 | $1.00 | $43.00 | $335.00 | $1,791.05 |
+| $25,000 | $2.50 | $107.50 | $837.50 | $4,477.62 |
 
-Over five years on $10,000, that’s about $5 at 0.01%, about $197 at the November national average and about $1,791 at 3.35%. Same money, same insurance, very different results. Rates move, so treat those as an example, not a forecast.
+Over five years on $10,000, that’s about $5 at 0.01%, about $217 at the December national average and about $1,791 at 3.35%. Same money, same insurance, very different results. Rates move, so treat those as an example, not a forecast.
 
 #### Why doesn’t my bank have to pay more?
 
@@ -2290,12 +2437,30 @@ Sometimes it does. A branch down the street, cash deposits, one app for checking
 
 Rates here were checked in December 2026 and will change. They’re examples, not a recommendation of any bank. I’m not a licensed financial professional. I’m sharing my opinions and what I’ve learned. This is education, not personal advice. Do your own research.
 
-Evidence checked 2026-12-21
+#### Common questions
+
+##### Is savings account interest taxable?
+
+Yes. The IRS counts bank interest as taxable income in the year you can take it out. The bank should send a Form 1099-INT if it paid you $10 or more, but you have to report smaller amounts too. [\[10\]](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/#source-irs-interest)
+
+##### Can a high-yield savings account lose money?
+
+Not from the market, because it isn’t an investment. If the bank fails, FDIC insurance covers up to $250,000 per depositor, per bank, per ownership category. Fees can still shrink a small balance, and prices can rise faster than your interest. [\[5\]](https://paulonmoney.com/articles/why-is-my-savings-account-interest-so-low/#source-fdic-insurance)
+
+##### Do high-yield savings account rates change?
+
+Yes. The rate is variable, so the bank can change it, and online rates tend to follow rates across the economy. The 3.35% in this article was one bank’s rate in December 2026. Check yours a few times a year.
+
+##### Is savings interest monthly or yearly?
+
+The rate you see, the APY, is for a full year. Many banks add the interest every month, so each payment is about a twelfth of it. On $10,000 at 3.35%, that is $335 a year, or about $28 a month.
+
+Evidence checked 2026-12-21 · updates checked 2026-12-26
 
 #### Sources and notes
 
 - 1
-[FDIC: National Rates and Rate Caps (savings 0.39%, as of November 16, 2026)](https://www.fdic.gov/national-rates-and-rate-caps) Checked 2026-12-21
+[FDIC: National Rates and Rate Caps (savings 0.43%, as of December 21, 2026)](https://www.fdic.gov/national-rates-and-rate-caps) Checked 2026-12-26
 
 - 2
 [Federal Reserve: Implementation Note issued December 9, 2026 (interest on reserve balances 4.15%)](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm) Checked 2026-12-21
@@ -2320,6 +2485,9 @@ Evidence checked 2026-12-21
 
 - 9
 [Federal Reserve: Savings Deposits Frequently Asked Questions (2020 Regulation D change)](https://www.federalreserve.gov/supervisionreg/savings-deposits-frequently-asked-questions.htm) Checked 2026-12-20
+
+- 10
+[IRS Topic 403: interest received](https://www.irs.gov/taxtopics/tc403) Checked 2026-12-26
 
 Tax thresholds are year-specific. Recheck IRS guidance for the calendar year you contribute and your own plan documents before enrolling.
 
@@ -2346,7 +2514,7 @@ Canonical URL: https://paulonmoney.com/articles/rent-vs-buy-is-renting-throwing-
 Description: Homeowners pay interest, taxes, insurance and upkeep they never get back. A worked $410,000 example, a year-by-year rent vs buy comparison, what flips the answer and a calculator.
 
 [Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
-Published 2026-12-22
+Published 2026-12-22 · Updated 2026-12-26
 
 Paul On Money · housing guide
 
@@ -2499,14 +2667,32 @@ It’s a simplified model. It holds your rate and rent growth steady for 30 year
 
 - How much cash is left after the down payment and closing costs, including an emergency fund.
 
-Rates, rents and prices on this page were checked in December 2026 and will change. The 7.15% mortgage rate is Freddie Mac’s average for the week of December 17, and it is the number most likely to be stale. These are examples, not advice. I’m not a licensed financial professional. I’m sharing my opinions and what I’ve learned. This is education, not personal advice. Do your own research.
+Rates, rents and prices on this page were checked in December 2026 and will change. The 7.15% mortgage rate is Freddie Mac’s average for the week of December 17, and it is the number most likely to be stale. A week later the average was 7.21%, which makes owning cost a little more than shown here. Put today’s rate in the calculator. These are examples, not advice. I’m not a licensed financial professional. I’m sharing my opinions and what I’ve learned. This is education, not personal advice. Do your own research.
 
-Evidence checked 2026-12-21
+#### Common questions
+
+##### Is it cheaper to rent or buy a house right now?
+
+Month to month, renting is cheaper in this example: about $2,014 against $3,562 to own a $410,000 home at 7.15%. Over many years it can flip. At $2,500 rent, buying catches up in year 5.
+
+##### When is it better to rent vs buy a home?
+
+Renting tends to win when rent is low for the price of the home, or when you may move soon. In this model, buying catches up in year 8 at $2,250 rent and in year 5 at $2,500. At $2,000 rent and a 7.15% rate, it doesn’t catch up within 30 years.
+
+##### How do you calculate rent vs buy?
+
+For a quick check, divide a year of rent by the home’s price. In this model a 10-year stay ties at about 6.3% with a 7.15% mortgage, or 5.6% at 6.0%. Below that, renting and investing the difference came out ahead. A full comparison also counts taxes, upkeep, selling costs and what the down payment could have earned.
+
+##### Why can renting be better than buying?
+
+Because owning has big costs too, and a renter can invest what they don’t spend. In year one here, owning costs about $55,280, including one-time closing costs, against $24,173 for renting. If the home grows 4.3%, that gives the owner about $17,630 back on paper. Renting only wins if the renter really invests the difference.
+
+Evidence checked 2026-12-21 · updates checked 2026-12-26
 
 #### Sources and notes
 
 - 1
-[Freddie Mac Primary Mortgage Market Survey: 30-year fixed average 7.15%, week of December 17, 2026](https://www.freddiemac.com/pmms) Checked 2026-12-21
+[Freddie Mac Primary Mortgage Market Survey: 30-year fixed average 7.15%, week of December 17, 2026; 7.21%, week of December 24, 2026](https://www.freddiemac.com/pmms) Checked 2026-12-26
 
 - 2
 [National Association of Realtors: November 2026 existing-home sales, median price $409,400 (released December 9, 2026)](https://nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november) Checked 2026-12-21
@@ -2596,7 +2782,7 @@ Canonical URL: https://paulonmoney.com/articles/credit-card-minimum-payment/
 Description: How a credit card minimum payment is worked out, why paying only the minimum can take 17 years, a payoff calculator, and the ways out with the catch for each.
 
 [Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
-Published 2026-12-23
+Published 2026-12-23 · Updated 2026-12-26
 
 Paul On Money · credit card guide
 
@@ -2762,7 +2948,25 @@ Real behavior. When UK researchers hid the automatic-minimum option, more people
 
 This is general education, not advice for your situation. Your rate, your bank’s formula and your budget will change the numbers.
 
-Evidence checked 2026-12-22
+#### Common questions
+
+##### Is the minimum payment just interest?
+
+Not quite, but it is mostly interest at first. In this example the first $191.91 payment has $124.08 of interest in it, and only $67.83 comes off the debt.
+
+##### Does paying the minimum stop interest?
+
+No. Paying the minimum on time avoids a late fee, but the rest of the balance keeps collecting interest. New purchases can start collecting interest right away too, because you usually need to pay the full balance to keep the grace period. [\[14\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-cfpb-purchases)
+
+##### Does paying only the minimum hurt your credit score?
+
+Paying on time helps, and payment history is the number one factor in most scores. The balance you keep can still hurt, because scores also look at how much of your limit you are using. The CFPB says many experts recommend staying under 30%. [\[15\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-cfpb-score)
+
+##### Why did my minimum payment go up?
+
+Usually because the balance or the rate went up, or a late fee was added. Under Chase’s formula, for example, the minimum is the larger of $40, or 1% of the balance plus that month’s interest and any late fees. Your card agreement has your bank’s version. [\[3\]](https://paulonmoney.com/articles/credit-card-minimum-payment/#source-chase)
+
+Evidence checked 2026-12-22 · updates checked 2026-12-26
 
 #### Sources and notes
 
@@ -2808,6 +3012,9 @@ Evidence checked 2026-12-22
 - 14
 [CFPB: interest on new purchases while carrying a balance, reviewed November 20, 2026](https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/) Checked 2026-12-22
 
+- 15
+[CFPB: how to get and keep a good credit score](https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/) Checked 2026-12-26
+
 Rates, averages and rules are as of the dates above and can change. Your card agreement and statement have your own numbers. This is general education, not advice for your situation.
 
 #### Related reading
@@ -2833,7 +3040,7 @@ Canonical URL: https://paulonmoney.com/articles/can-i-retire-with-500k/
 Description: See how long $500,000 lasts if you stop working at 55, 62 or 67, at different spending levels, with Social Security and health insurance. Free calculator.
 
 [Home](https://paulonmoney.com/) / [Blog Articles](https://paulonmoney.com/articles/) / Article
-Published 2026-12-25
+Published 2026-12-25 · Updated 2026-12-26
 
 Paul On Money · retirement guide
 
@@ -2999,7 +3206,25 @@ Start with your combined bills. Write down when each Social Security check start
 
 Leave your house out of the $500,000 unless you have a plan to turn it into spending money. This is general education, not advice for your situation.
 
-Evidence checked 2026-12-25
+#### Common questions
+
+##### What age can you retire with $500K?
+
+It depends on your bills. This example has $3,500 a month in bills, Social Security, and savings that grow 3% a year faster than prices. Stopping at 55 runs out at 73, stopping at 62 lasts to 93, and stopping at 67 still leaves money at 100. Working from 55 to 58 moves the first one from 73 to 85.
+
+##### Is $500K enough to retire with Social Security?
+
+At 67 it is in this example. A $2,170 check covers part of the $3,500 in monthly bills, so savings only have to pay $1,330. At 62 the check is $1,519. Savings have to pay $1,981 a month, plus about $388 for health insurance until 65, and the money runs out at 93.
+
+##### Can I retire with $500K and no debt?
+
+No debt helps because it lowers your monthly bills, and that matters a lot here. For someone who stops at 62, cutting bills from $3,500 to $3,200 a month moves the run-out age from 93 to 104. You still have to pay for housing costs, taxes and health insurance.
+
+##### Is it better to retire at 62 or 67?
+
+On money alone, 67. In this example, someone with $500,000 who stops and claims at 62 runs out at 93. Someone with the same $500,000 at 67 still has $432,905 at 100. Those five years have a value too, so the question is whether your bills are low enough to buy them.
+
+Evidence checked 2026-12-25 · updates checked 2026-12-26
 
 #### Sources and notes
 
