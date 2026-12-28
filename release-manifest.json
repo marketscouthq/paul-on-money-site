@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "df0096dc88085eceece1ba7c64ad1c4b07e91d0f3b86d9e472afb4f0f1abc307",
+  "treeSha256": "a92505f1c9dd5460b76449a6ed6e7509964041ea6dddc229b182d71681fe0bdc",
   "files": [
     {
       "path": "_headers",
@@ -24,8 +24,8 @@
     },
     {
       "path": "articles/can-i-retire-with-500k/index.html",
-      "bytes": 47409,
-      "sha256": "862aeb32b8c880592a122954c1b594f917e38177bd9bf10852f3f7558379b38c"
+      "bytes": 49730,
+      "sha256": "3a6d7db96cfc1bdb9a406380cfa2e9712db3330bbe8a6dfa71b0927e0d20d243"
     },
     {
       "path": "articles/credit-card-minimum-payment/index.html",
@@ -428,6 +428,11 @@
       "sha256": "9f8fd49a92b093e38ee7ec213fb744f9bc347d5b4182858eb5e0b601347323cf"
     },
     {
+      "path": "assets/retire-500k-video-thumbnail.webp",
+      "bytes": 92434,
+      "sha256": "1b015cbff73556c319950f8f6c253edd12bb6f20a8297e01b58a82b41d59f09e"
+    },
+    {
       "path": "assets/savings-maya-1200.webp",
       "bytes": 213652,
       "sha256": "b9d5d5ed45e7214fe0fa1c943a9761fe9967ec2688eb6a270baeef322a3484ae"
@@ -484,13 +489,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 21168,
-      "sha256": "11e467a9606334a8b2d3df21470091e8c060b69a913878eff18251adc2c7a4b2"
+      "bytes": 21064,
+      "sha256": "7daf3982ff07d0a96314d662f7e5265beae40e9ea89855f32ef59c6de9e98b93"
     },
     {
       "path": "llms-full.txt",
-      "bytes": 252788,
-      "sha256": "c6c1f7123e217cf4611d679a09e6242905e069a3876078d0945464efc640537d"
+      "bytes": 252954,
+      "sha256": "17f21608b97ba2b958a60556698e36317cc036dd6f63974f9fed23b4e7ccab69"
     },
     {
       "path": "llms.txt",
@@ -515,7 +520,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 1924,
-      "sha256": "f97aa30b6ddc444435b572c8002b5d489116e66e159f7ac48137f94f93421b60"
+      "sha256": "98fc2bcbbe6bdc2b0f23585e30a372764f3bf758b6b81bccba55cb5b305c99ee"
     },
     {
       "path": "tools/health-plan-comparison/index.html",
