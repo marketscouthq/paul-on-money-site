@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "4b526cabd4b800d5c1b4a088603bff3e8cd6936636d562585cc619915e4e8dd1",
+  "treeSha256": "f747f16422bcb7c814f0aaf0fc921c2d2f934c7a40000297eb5bc2e13e75a332",
   "files": [
     {
       "path": "_headers",
@@ -10,12 +10,12 @@
     {
       "path": "404.html",
       "bytes": 4271,
-      "sha256": "bc441b32a926c854440a124e61b218a1e6547a115713cf169e33d81733704a61"
+      "sha256": "fcdf35cc9b71c963f5b685740b970e1e403dcccfc77720ad859fbd9a814f1b4b"
     },
     {
       "path": "about/index.html",
       "bytes": 10107,
-      "sha256": "0321093ae50293d7b82975390d758aac7d3986c26e1669371cae4bf59a4f7c2e"
+      "sha256": "2d79a7eaa81a158749b1e478833c9e71f87f0f7d096cbef68036056686398657"
     },
     {
       "path": "analytics.mjs",
@@ -23,69 +23,74 @@
       "sha256": "8910d92dfe8b3cb359d0c2b83269fe97b0908dcd801c7ab04a92a43a5c22159d"
     },
     {
+      "path": "articles/building-wealth-at-40/index.html",
+      "bytes": 55806,
+      "sha256": "3915eacd7b627c80b3917d4ba3c3fae12d3d05da4a8ee8213a8ec5ed2a1faa19"
+    },
+    {
       "path": "articles/can-i-retire-with-500k/index.html",
-      "bytes": 49702,
-      "sha256": "847e12f37e7242c3cfc874c22f049b393eb93d400b60bd7c1bb610fbf2376f69"
+      "bytes": 49583,
+      "sha256": "5b8435c3a6f260b4eaf0c9e050a2028e4f699e2367534b657b22f50776caf1ca"
     },
     {
       "path": "articles/credit-card-minimum-payment/index.html",
-      "bytes": 54133,
-      "sha256": "65444d5c18c1177ab212947863c34bd88ac3b8206a282d72b9ace57467d78e8d"
+      "bytes": 54129,
+      "sha256": "f9feed1a65f05c0aa6567e4d4bc1620954b5a84014f8d31a653092dd650aeb39"
     },
     {
       "path": "articles/hdhp-vs-ppo-cheaper-plan/index.html",
       "bytes": 56754,
-      "sha256": "bcddaf50b16abee50874bcd9906fe6219bc1165fd2caca27f5992c298f7ebecf"
+      "sha256": "7fc5cde99ddb83792abedb1021699c7d85fb43dfea40d8201765057e7b069edc"
     },
     {
       "path": "articles/hmo-vs-ppo/index.html",
       "bytes": 30091,
-      "sha256": "45de0f5406700b7af7015580ce08b0f65218ed31982454608da37a1f8e66c53c"
+      "sha256": "a8e22a5711bc38d86df6b4e5df1c47c320949a802c9ab085f812ba043b7c32ab"
     },
     {
       "path": "articles/how-to-retire-starting-with-0/index.html",
-      "bytes": 64051,
-      "sha256": "a486a54dbcd7f0f8d20eaf6eba5dff0b0da2c5fb656939bb4cb142c0beb6287d"
+      "bytes": 63932,
+      "sha256": "324366dca3cd6bbdf34c7260ca68f10d72af23543c080c92bb48719e8f89243f"
     },
     {
       "path": "articles/hsa-vs-fsa/index.html",
       "bytes": 28628,
-      "sha256": "e3d91094a7da34c412a0058576d08522034f8daebdea1f01b71e11076501caeb"
+      "sha256": "a39e259e140953ec2d850df4e044de6f25ce654ff4cf4bd447b11df38ac03b27"
     },
     {
       "path": "articles/index.html",
-      "bytes": 44972,
-      "sha256": "90ccd10ebd3ee5546b16a5b40273ea2f4728c767d83efefa4ce86e12e11bcd7b"
+      "bytes": 48308,
+      "sha256": "c581712bec062fcf1c106e777f140897d2e1eb9db55a2732f16bb1adea03e9a9"
     },
     {
       "path": "articles/micron-stock-analysis-134-billion-contracts/index.html",
       "bytes": 60307,
-      "sha256": "8e6e9d41714d5a3cab2129d4a7364754aef5d2a1ed38001fde1d5d3340b192e8"
+      "sha256": "75ed1520d1f3e1993c4ee88a70703b6b6b67863d55183e3f8e6de494be85fa0d"
     },
     {
       "path": "articles/oracle-stock-analysis-fully-funded/index.html",
       "bytes": 58221,
-      "sha256": "840b17edc54c74ec03876afe7f78f62b72896f4d124e7286dc517ff34ad71be2"
+      "sha256": "6bca10b4975330928139b19fac9dca0c3c1ffd8cd06b8798ec59e4b76bc288ac"
     },
     {
       "path": "articles/rent-vs-buy-is-renting-throwing-money-away/index.html",
-      "bytes": 59106,
-      "sha256": "8524bc2e6c5c85c54d10b987651abb8d42d899e4f5fe39eb0b66138c95f1021d"
+      "bytes": 59102,
+      "sha256": "0ddaccf3f50ece77600183707e7779c7b20a59e243a366532ec10f295683e480"
     },
     {
       "path": "articles/why-are-cars-so-expensive/index.html",
-      "bytes": 50960,
-      "sha256": "8928908716fe4aa3014c73658dd7f620191a146be5fe8fe2968e99833f2be59d"
+      "bytes": 50954,
+      "sha256": "59ad5e9e8d8179063ba8bff5287f4ebf1280f5982ff9068cc178c7a967eb56f2"
     },
     {
       "path": "articles/why-is-my-savings-account-interest-so-low/index.html",
-      "bytes": 33600,
-      "sha256": "d9a1a2245ee2a13f9994a297803d5470f94ad1b541293e564a4a6c073e1da819"
+      "bytes": 33596,
+      "sha256": "144c03021d2c305c180c302edac745168fa36960245fcab622db9e709d4502b3"
     },
     {
       "path": "articles/why-is-nvidia-stock-dropping/index.html",
       "bytes": 58721,
-      "sha256": "d651e2fde7dffdbc464c2f9a3d9873efd4ce1e881e96f162b182945eb2bf0d48"
+      "sha256": "55f771e1ac42fe9006b1ef3e6868a2082c572da190f0993d8ea1d05fa7a5ad33"
     },
     {
       "path": "assets/bill-timing.svg",
@@ -493,6 +498,31 @@
       "sha256": "7d31553d4af3c96492fca75db9de25a553770baddb30a4f8421f7e5394c60e09"
     },
     {
+      "path": "assets/start-at-40-hero-1200.webp",
+      "bytes": 61228,
+      "sha256": "e08dfff9e5f7b709e7fba2e25bea6ba91a069d2fdeb394b0e1fd18247ebfbce6"
+    },
+    {
+      "path": "assets/start-at-40-hero-480.webp",
+      "bytes": 21176,
+      "sha256": "84bc9a7601a1756ba4ba14a10da562b8a440afa547a142e7afc95e12a998f22e"
+    },
+    {
+      "path": "assets/start-at-40-hero-768.webp",
+      "bytes": 36840,
+      "sha256": "beb6374e30e75c58cad8415e1cb8aa7751b7d23024675782fbf1f8b653828d48"
+    },
+    {
+      "path": "assets/start-at-40-hero.png",
+      "bytes": 752347,
+      "sha256": "8fe6ba5882844989d85b48b9240acec97123afe1c3d2962ef13f244933168435"
+    },
+    {
+      "path": "assets/start-at-40-share.png",
+      "bytes": 669515,
+      "sha256": "8a7048087c9048244521f6e2fd92e6dde2169ef843660ef15bdca2926c4da8c3"
+    },
+    {
       "path": "calculator-app.mjs",
       "bytes": 28245,
       "sha256": "1f01e6843694136303809fd1d2d2ff25f31982c1440abde90b01dd5341e2b5aa"
@@ -514,23 +544,23 @@
     },
     {
       "path": "feed.xml",
-      "bytes": 6608,
-      "sha256": "d17adfcee5e6323c483005178dcaa43993ecabf43fd4a61d81db9bf52abac968"
+      "bytes": 7100,
+      "sha256": "4e9230700fe074e8836de48cbc7e4e8d6c1a2e2b63e2a6685adbb025bf34fc3e"
     },
     {
       "path": "index.html",
-      "bytes": 21660,
-      "sha256": "88a4e19341f37d2846713ac3b14fffd4bc4d18f3c04c0eb84a61b09c99ff8255"
+      "bytes": 22232,
+      "sha256": "4afb1ea1b04eaecf46be149e44e8d1a38b7c9643eaae3bdfdaee75dd2ea11e67"
     },
     {
       "path": "llms-full.txt",
-      "bytes": 285787,
-      "sha256": "28f85a215811cb3cbc6ad301027a149862e857860e9f6875686a602d6168edc2"
+      "bytes": 312660,
+      "sha256": "178a86dc95f859f7f96fc13b5990b3beaaf4d527f616f21b959d3496a9a63e60"
     },
     {
       "path": "llms.txt",
-      "bytes": 5416,
-      "sha256": "6e299dd141176578cf40a7e7698e40933be02eda6f0305e0c6461a62b3e5c293"
+      "bytes": 5680,
+      "sha256": "ddc1ad3cc96ff751c6134c38218e06377858fec54d9a179c4516727ab02e4aff"
     },
     {
       "path": "robots.txt",
@@ -539,8 +569,8 @@
     },
     {
       "path": "site.css",
-      "bytes": 42441,
-      "sha256": "d1541a736098e00855852d541b36c91c4aa29582de79d9c2d0c6495362b2ab2f"
+      "bytes": 42484,
+      "sha256": "f3c2dfcd85fd381d89b55c05c9123a170749414d89098c49e783a6f12c876f39"
     },
     {
       "path": "site.js",
@@ -549,23 +579,23 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 2041,
-      "sha256": "c39a0da368bce6625f0f58a34cd0dc903019156c348f83c1333998753567e7df"
+      "bytes": 2150,
+      "sha256": "649a327767b5ef7917c617b7272b32acf194b1d1facb847e62facc9087f993c9"
     },
     {
       "path": "tools/health-plan-comparison/index.html",
       "bytes": 42095,
-      "sha256": "1f3af39e30a0aa96e0b08db6a6e49144a39ae69121414b77c9f6557f67dee645"
+      "sha256": "4ec63e11a5ef61d74a65fc4298d4c681be01dcccd79dd73f97e8fcdceb19cfbb"
     },
     {
       "path": "tools/index.html",
       "bytes": 6553,
-      "sha256": "ca6facda4cff16b1b423f9a4f88bdaf3fa2e8332468cf336ce2b14805122ff81"
+      "sha256": "a6c34da3b798c149b1e4ee6c47362dc237b7aa15bdb042bc76f85f209c880cd9"
     },
     {
       "path": "tools/stock-valuation/index.html",
       "bytes": 31902,
-      "sha256": "f6e251b745c7e15b7ff32d7f955f92c2ef9a42b16801d487e558cf7678e62444"
+      "sha256": "9cd1f470a50f0477fb33c3ba0ce9d626913a2c7e7652b8047054614c1eab6e17"
     }
   ]
 }
