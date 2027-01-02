@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "treeSha256": "f747f16422bcb7c814f0aaf0fc921c2d2f934c7a40000297eb5bc2e13e75a332",
+  "treeSha256": "187db7504259f94f80dc51ee7fc8182e40549a9089f8c200d590db93fae3793a",
   "files": [
     {
       "path": "_headers",
@@ -49,8 +49,8 @@
     },
     {
       "path": "articles/how-to-retire-starting-with-0/index.html",
-      "bytes": 63932,
-      "sha256": "324366dca3cd6bbdf34c7260ca68f10d72af23543c080c92bb48719e8f89243f"
+      "bytes": 66252,
+      "sha256": "04e1ecd5356999216b493c87cf364d1118fdd6bbcd3c26c35ec0b6a09eb1f38a"
     },
     {
       "path": "articles/hsa-vs-fsa/index.html",
@@ -79,8 +79,8 @@
     },
     {
       "path": "articles/why-are-cars-so-expensive/index.html",
-      "bytes": 50954,
-      "sha256": "59ad5e9e8d8179063ba8bff5287f4ebf1280f5982ff9068cc178c7a967eb56f2"
+      "bytes": 53262,
+      "sha256": "491abecf7b33182853363d7453c6a5e0325e6855f9fc3f338660e5f9d0ded63e"
     },
     {
       "path": "articles/why-is-my-savings-account-interest-so-low/index.html",
@@ -241,6 +241,11 @@
       "path": "assets/hmo-vs-ppo-video-thumbnail.webp",
       "bytes": 53046,
       "sha256": "f4100c61890644b02a8c95f6914efd68f9c474a2c624577b2e6ef15a877aef76"
+    },
+    {
+      "path": "assets/how-to-retire-starting-with-0-video.webp",
+      "bytes": 78900,
+      "sha256": "0fd8f1c149c92d2808e860c220fc3b5d069298237be32ffca9345f8aa9d27f80"
     },
     {
       "path": "assets/hsa-vs-fsa-hero-1200.webp",
@@ -523,6 +528,11 @@
       "sha256": "8a7048087c9048244521f6e2fd92e6dde2169ef843660ef15bdca2926c4da8c3"
     },
     {
+      "path": "assets/why-are-cars-so-expensive-video.webp",
+      "bytes": 115992,
+      "sha256": "36c16400eb90fac9665d79631f938539f63aca2989541307180292b4f0bd02f3"
+    },
+    {
       "path": "calculator-app.mjs",
       "bytes": 28245,
       "sha256": "1f01e6843694136303809fd1d2d2ff25f31982c1440abde90b01dd5341e2b5aa"
@@ -549,13 +559,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 22232,
-      "sha256": "4afb1ea1b04eaecf46be149e44e8d1a38b7c9643eaae3bdfdaee75dd2ea11e67"
+      "bytes": 22350,
+      "sha256": "a2909c14efde1d652ddc7c72f45b4ec2fdf2a1f708dc01f839ba0a17e3908032"
     },
     {
       "path": "llms-full.txt",
-      "bytes": 312660,
-      "sha256": "178a86dc95f859f7f96fc13b5990b3beaaf4d527f616f21b959d3496a9a63e60"
+      "bytes": 313087,
+      "sha256": "3ab30dbe6e6aaff36e15d34b3e31275941722985cefbf7fb46fc0386d03f126c"
     },
     {
       "path": "llms.txt",
@@ -580,7 +590,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 2150,
-      "sha256": "649a327767b5ef7917c617b7272b32acf194b1d1facb847e62facc9087f993c9"
+      "sha256": "c0f12e03a04567fab84681306f720e96894e8b6df3ac9174f7451ffff649dce3"
     },
     {
       "path": "tools/health-plan-comparison/index.html",
